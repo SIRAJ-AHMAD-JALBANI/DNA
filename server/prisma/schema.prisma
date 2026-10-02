@@ -1,0 +1,160 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            Int       @id @default(autoincrement())
+  name          String
+  email         String    @unique
+  passwordHash  String
+  role          Role      @default(READER)
+  status        UserStatus @default(PENDING)
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  scholarProfile ScholarProfile?
+  articles      Article[]
+}
+
+enum Role {
+  READER
+  SCHOLAR
+  ADMIN
+}
+
+enum UserStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+model ScholarProfile {
+  id                Int      @id @default(autoincrement())
+  userId            Int      @unique
+  institution       String?
+  expertise         String?
+  bio               String?
+  photoUrl          String?
+  orcid             String?
+  linkedinUrl       String?
+  verificationProof String?
+  approvalStatus    ApprovalStatus @default(PENDING)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  user              User     @relation(fields: [userId], references: [id])
+}
+
+enum ApprovalStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+model Category {
+  id          Int       @id @default(autoincrement())
+  name        String    @unique
+  slug        String    @unique
+  description String?
+  articles    Article[]
+  createdAt   DateTime  @default(now())
+}
+
+model Tag {
+  id        Int       @id @default(autoincrement())
+  name      String    @unique
+  slug      String    @unique
+  articles  Article[]
+}
+
+model Article {
+  id              Int       @id @default(autoincrement())
+  title           String
+  slug            String    @unique
+  excerpt         String?
+  content         String
+  status          ArticleStatus @default(DRAFT)
+  featuredImage   String?
+  seoTitle        String?
+  seoDescription  String?
+  authorId        Int
+  categoryId      Int?
+  publishedAt     DateTime?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+  author          User      @relation(fields: [authorId], references: [id])
+  category        Category? @relation(fields: [categoryId], references: [id])
+  tags            Tag[]
+  comments        Comment[]
+}
+
+enum ArticleStatus {
+  DRAFT
+  SUBMITTED
+  PUBLISHED
+  ARCHIVED
+}
+
+model Video {
+  id              Int       @id @default(autoincrement())
+  title           String
+  description     String?
+  sourceType      VideoSourceType @default(YOUTUBE)
+  youtubeUrl      String?
+  cloudflareVideoId String?
+  thumbnailUrl    String?
+  status          VideoStatus @default(DRAFT)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+enum VideoSourceType {
+  YOUTUBE
+  CLOUDFLARE
+}
+
+enum VideoStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+model Comment {
+  id        Int       @id @default(autoincrement())
+  articleId  Int
+  name      String
+  email     String
+  content   String
+  status    CommentStatus @default(PENDING)
+  createdAt DateTime @default(now())
+  article   Article @relation(fields: [articleId], references: [id])
+}
+
+enum CommentStatus {
+  PENDING
+  APPROVED
+  REJECTED
+}
+
+model NewsletterSubscriber {
+  id            Int       @id @default(autoincrement())
+  email         String    @unique
+  consent       Boolean   @default(false)
+  status        SubscriberStatus @default(ACTIVE)
+  subscribedAt  DateTime  @default(now())
+}
+
+enum SubscriberStatus {
+  ACTIVE
+  UNSUBSCRIBED
+}
+
+model SiteSetting {
+  id        Int       @id @default(autoincrement())
+  key       String    @unique
+  value     String
+  updatedAt DateTime  @updatedAt
+}
