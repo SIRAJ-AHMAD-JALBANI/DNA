@@ -16,6 +16,7 @@ function SiteLayout({ children }) {
           <NavLink to="/articles">Articles</NavLink>
           <NavLink to="/videos">Videos</NavLink>
           <NavLink to="/scholars">For scholars</NavLink>
+          <NavLink to="/research">Research Lab</NavLink>
           <NavLink to="/admin">Admin</NavLink>
         </nav>
       </header>

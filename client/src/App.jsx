@@ -122,6 +122,7 @@ function App() {
           <Link to="/articles">Articles</Link>
           <Link to="/videos">Videos</Link>
           <Link to="/scholars">For scholars</Link>
+          <Link to="/research">Research Lab</Link>
           <Link to="/admin">Admin</Link>
         </nav>
       </header>

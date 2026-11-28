@@ -12,6 +12,7 @@ import VideosPage from './pages/VideosPage.jsx'
 import VideoPage from './pages/VideoPage.jsx'
 import ScholarsDirectoryPage from './pages/ScholarsDirectoryPage.jsx'
 import ScholarProfilePage from './pages/ScholarProfilePage.jsx'
+import ResearchPage from './pages/ResearchPage.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -27,6 +28,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/scholars/apply" element={<ScholarsPage />} />
         <Route path="/scholars/:id" element={<ScholarProfilePage />} />
         <Route path="/admin" element={<AdminPage />} />
+        <Route path="/research" element={<ResearchPage />} />
         <Route path="/articles/:slug" element={<ArticlePage />} />
       </Routes>
     </BrowserRouter>

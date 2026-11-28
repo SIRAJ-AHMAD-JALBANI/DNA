@@ -1,0 +1,11 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+.env
+server/.env
+.DS_Store
+client/dist/
+server/storage/originals/*
+server/storage/recovered/*
+!server/storage/originals/.gitkeep
+!server/storage/recovered/.gitkeep

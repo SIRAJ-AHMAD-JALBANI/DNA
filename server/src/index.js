@@ -6,6 +6,8 @@ const bcrypt = require('bcryptjs');
 const jwt = require('jsonwebtoken');
 const { z } = require('zod');
 const sanitizeHtml = require('sanitize-html');
+const multer = require('multer');
+const { createResearchRouter } = require('./research/router');
 
 const app = express();
 const prisma = new PrismaClient();
@@ -492,6 +494,26 @@ app.get('/api/test', (req, res) => {
   res.json({ message: 'DNA as Data Storage API is live.' });
 });
 
-app.listen(PORT, () => {
-  console.log(`Server running on http://localhost:${PORT}`);
+app.use('/api/research', createResearchRouter(prisma));
+
+app.use((error, req, res, next) => {
+  if (error?.code === 'LIMIT_FILE_SIZE') {
+    return res.status(413).json({ error: 'The maximum supported upload size is 10 MB.' });
+  }
+  if (error?.code === 'LIMIT_FILE_COUNT' || error?.code === 'LIMIT_UNEXPECTED_FILE') {
+    return res.status(400).json({ error: 'Upload exactly one supported file.' });
+  }
+  if (error instanceof multer.MulterError) {
+    return res.status(400).json({ error: error.message });
+  }
+  console.error(error);
+  res.status(error.status || 500).json({ error: error.message || 'Unexpected server error.' });
 });
+
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`Server running on http://localhost:${PORT}`);
+  });
+}
+
+module.exports = { app, prisma };

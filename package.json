@@ -1,0 +1,24 @@
+{
+  "name": "dna",
+  "version": "1.0.0",
+  "description": "DNA as Data Storage platform",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm --prefix client run dev -- --host 0.0.0.0\" \"npm --prefix server run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "dna",
+    "blog",
+    "react",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "concurrently": "^10.0.5"
+  }
+}

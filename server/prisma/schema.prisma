@@ -18,6 +18,110 @@ model User {
   updatedAt     DateTime  @updatedAt
   scholarProfile ScholarProfile?
   articles      Article[]
+  researchExperiments ResearchExperiment[]
+  uploadedFiles UploadedFile[]
+}
+
+model ResearchExperiment {
+  id              Int                @id @default(autoincrement())
+  publicId        String             @unique @default(cuid())
+  name            String?
+  ownerId         Int
+  status          ExperimentStatus   @default(PENDING)
+  algorithmName   String             @default("BASIC_DNA")
+  randomSeed      Int?
+  configuration   Json               @default("{}")
+  errorCode       String?
+  errorMessage    String?
+  startedAt       DateTime?
+  completedAt     DateTime?
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+  owner           User               @relation(fields: [ownerId], references: [id], onDelete: Restrict)
+  uploadedFile    UploadedFile?
+  encodingJob     EncodingJob?
+  recoveryResult  RecoveryResult?
+
+  @@index([ownerId, createdAt])
+  @@index([status, createdAt])
+}
+
+model UploadedFile {
+  id               Int               @id @default(autoincrement())
+  experimentId     Int               @unique
+  ownerId          Int
+  originalName     String
+  mimeType         String
+  detectedMimeType String
+  sizeBytes        BigInt
+  sha256           String            @db.Char(64)
+  storageKey       String            @unique
+  uploadStatus     UploadStatus      @default(UPLOADED)
+  createdAt        DateTime          @default(now())
+  experiment       ResearchExperiment @relation(fields: [experimentId], references: [id], onDelete: Cascade)
+  owner            User              @relation(fields: [ownerId], references: [id], onDelete: Restrict)
+
+  @@index([ownerId, createdAt])
+}
+
+model EncodingJob {
+  id                 Int                @id @default(autoincrement())
+  experimentId       Int                @unique
+  status             EncodingStatus     @default(PENDING)
+  mappingJson        Json
+  chunkSize          Int
+  originalByteLength BigInt
+  originalBitLength  BigInt
+  paddingLength      Int                @default(0)
+  sequenceCount      Int                @default(0)
+  encodingTimeMs     Int?
+  errorCode          String?
+  errorMessage       String?
+  startedAt          DateTime?
+  completedAt        DateTime?
+  createdAt          DateTime           @default(now())
+  updatedAt          DateTime           @updatedAt
+  experiment         ResearchExperiment  @relation(fields: [experimentId], references: [id], onDelete: Cascade)
+  chunks             DNAChunk[]
+
+  @@index([status, createdAt])
+}
+
+model DNAChunk {
+  id                    Int         @id @default(autoincrement())
+  encodingJobId         Int
+  chunkIndex            Int
+  sequenceId            String
+  sequence              String
+  nucleotideOffset      Int
+  nucleotideLength      Int
+  originalByteOffset    BigInt
+  originalByteLength    Int
+  paddingLength         Int         @default(0)
+  gcPercent             Float?
+  createdAt             DateTime    @default(now())
+  encodingJob           EncodingJob @relation(fields: [encodingJobId], references: [id], onDelete: Cascade)
+
+  @@unique([encodingJobId, chunkIndex])
+  @@unique([encodingJobId, sequenceId])
+  @@index([encodingJobId, chunkIndex])
+}
+
+model RecoveryResult {
+  id                Int               @id @default(autoincrement())
+  experimentId      Int               @unique
+  success           Boolean           @default(false)
+  reasonCode        String
+  reasonMessage     String
+  originalSizeBytes BigInt
+  recoveredSizeBytes BigInt?
+  originalSha256    String            @db.Char(64)
+  recoveredSha256   String?           @db.Char(64)
+  recoveredStorageKey String?         @unique
+  decodingTimeMs    Int?
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+  experiment        ResearchExperiment @relation(fields: [experimentId], references: [id], onDelete: Cascade)
 }
 
 enum Role {
@@ -150,6 +254,26 @@ model NewsletterSubscriber {
 enum SubscriberStatus {
   ACTIVE
   UNSUBSCRIBED
+}
+
+enum ExperimentStatus {
+  PENDING
+  RUNNING
+  COMPLETED
+  FAILED
+  CANCELLED
+}
+
+enum UploadStatus {
+  UPLOADED
+  FAILED
+}
+
+enum EncodingStatus {
+  PENDING
+  RUNNING
+  COMPLETED
+  FAILED
 }
 
 model SiteSetting {
