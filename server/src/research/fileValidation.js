@@ -25,6 +25,23 @@ function detectMagicType(buffer) {
   return null;
 }
 
+function validateTextContent(buffer) {
+  if (buffer.length === 0) return true;
+  try {
+    const text = new TextDecoder('utf-8', { fatal: true }).decode(buffer);
+    for (const character of text) {
+      const code = character.charCodeAt(0);
+      if (code === 0 || (code < 32 && code !== 9 && code !== 10 && code !== 13)) {
+        throw badRequest('The text file contains invalid control characters.');
+      }
+    }
+    return true;
+  } catch (error) {
+    if (error.status === 400) throw error;
+    throw badRequest('The text file is not valid UTF-8.');
+  }
+}
+
 function validateUpload(file) {
   if (!file || !Buffer.isBuffer(file.buffer)) throw badRequest('A file is required.');
   if (file.buffer.length > 10 * 1024 * 1024) throw badRequest('The maximum supported upload size is 10 MB.');
@@ -42,10 +59,10 @@ function validateUpload(file) {
       throw badRequest('File signature does not match the declared file type.');
     }
   } else {
-    if (file.buffer.includes(0) && extension !== '.zip') throw badRequest('The text file contains invalid binary data.');
+    validateTextContent(file.buffer);
   }
 
   return { extension, mimeType, detectedMimeType: magicType || mimeType };
 }
 
-module.exports = { validateUpload, allowedFormats, detectMagicType };
+module.exports = { validateUpload, allowedFormats, detectMagicType, validateTextContent };

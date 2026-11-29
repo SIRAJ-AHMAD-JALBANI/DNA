@@ -3,11 +3,14 @@ const express = require('express');
 const cors = require('cors');
 const { PrismaClient } = require('@prisma/client');
 const bcrypt = require('bcryptjs');
-const jwt = require('jsonwebtoken');
 const { z } = require('zod');
 const sanitizeHtml = require('sanitize-html');
 const multer = require('multer');
+const { rateLimit } = require('express-rate-limit');
 const { createResearchRouter } = require('./research/router');
+const { requireJwtSecret, signAuthToken, verifyAuthToken, getAuthToken } = require('./auth');
+
+requireJwtSecret();
 
 const app = express();
 const prisma = new PrismaClient();
@@ -18,6 +21,31 @@ app.use(cors({
   credentials: true,
 }));
 app.use(express.json());
+
+const apiRateLimit = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  limit: 300,
+  standardHeaders: 'draft-8',
+  legacyHeaders: false,
+  skip: (req) => req.method === 'OPTIONS',
+  message: { error: 'Too many requests. Please try again later.' },
+});
+const authenticationRateLimit = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  limit: 10,
+  standardHeaders: 'draft-8',
+  legacyHeaders: false,
+  skipSuccessfulRequests: true,
+  message: { error: 'Too many sign-in attempts. Please try again later.' },
+});
+const registrationRateLimit = rateLimit({
+  windowMs: 60 * 60 * 1000,
+  limit: 5,
+  standardHeaders: 'draft-8',
+  legacyHeaders: false,
+  message: { error: 'Too many scholar applications from this address. Please try again later.' },
+});
+app.use('/api', apiRateLimit);
 
 const authSchema = z.object({
   email: z.string().email(),
@@ -74,11 +102,7 @@ const videoTopics = [
 ];
 
 function createToken(user) {
-  return jwt.sign(
-    { sub: user.id, role: user.role },
-    process.env.JWT_SECRET || 'development-only-secret',
-    { expiresIn: '7d' },
-  );
+  return signAuthToken(user);
 }
 
 function setAuthCookie(res, token) {
@@ -87,9 +111,7 @@ function setAuthCookie(res, token) {
 }
 
 function getToken(req) {
-  const cookieHeader = req.headers.cookie || '';
-  const tokenCookie = cookieHeader.split(';').map((cookie) => cookie.trim()).find((cookie) => cookie.startsWith('dna_token='));
-  return tokenCookie ? tokenCookie.slice('dna_token='.length) : null;
+  return getAuthToken(req);
 }
 
 function requireAuth(req, res, next) {
@@ -97,7 +119,7 @@ function requireAuth(req, res, next) {
   if (!token) return res.status(401).json({ error: 'Authentication required.' });
 
   try {
-    req.auth = jwt.verify(token, process.env.JWT_SECRET || 'development-only-secret');
+    req.auth = verifyAuthToken(token);
     next();
   } catch {
     res.status(401).json({ error: 'Your session is invalid or expired.' });
@@ -143,7 +165,7 @@ function getVideoEmbed(video) {
   return youtubeId ? `https://www.youtube.com/embed/${youtubeId}` : null;
 }
 
-app.post('/api/auth/register-scholar', async (req, res) => {
+app.post('/api/auth/register-scholar', registrationRateLimit, async (req, res) => {
   const result = scholarSignupSchema.safeParse(req.body);
   if (!result.success) return res.status(400).json({ error: 'Please provide valid scholar details.', details: result.error.flatten().fieldErrors });
 
@@ -174,7 +196,7 @@ app.post('/api/auth/register-scholar', async (req, res) => {
   }
 });
 
-app.post('/api/auth/login', async (req, res) => {
+app.post('/api/auth/login', authenticationRateLimit, async (req, res) => {
   const result = authSchema.safeParse(req.body);
   if (!result.success) return res.status(400).json({ error: 'Enter a valid email and password.' });
 

@@ -8,58 +8,63 @@ datasource db {
 }
 
 model User {
-  id            Int       @id @default(autoincrement())
-  name          String
-  email         String    @unique
-  passwordHash  String
-  role          Role      @default(READER)
-  status        UserStatus @default(PENDING)
-  createdAt     DateTime  @default(now())
-  updatedAt     DateTime  @updatedAt
-  scholarProfile ScholarProfile?
-  articles      Article[]
+  id                  Int                  @id @default(autoincrement())
+  name                String
+  email               String               @unique
+  passwordHash        String
+  role                Role                 @default(READER)
+  status              UserStatus           @default(PENDING)
+  createdAt           DateTime             @default(now())
+  updatedAt           DateTime             @updatedAt
+  scholarProfile      ScholarProfile?
+  articles            Article[]
   researchExperiments ResearchExperiment[]
-  uploadedFiles UploadedFile[]
+  researchEvaluations ResearchEvaluation[]
+  uploadedFiles       UploadedFile[]
 }
 
 model ResearchExperiment {
-  id              Int                @id @default(autoincrement())
-  publicId        String             @unique @default(cuid())
-  name            String?
-  ownerId         Int
-  status          ExperimentStatus   @default(PENDING)
-  algorithmName   String             @default("BASIC_DNA")
-  randomSeed      Int?
-  configuration   Json               @default("{}")
-  errorCode       String?
-  errorMessage    String?
-  startedAt       DateTime?
-  completedAt     DateTime?
-  createdAt       DateTime          @default(now())
-  updatedAt       DateTime          @updatedAt
-  owner           User               @relation(fields: [ownerId], references: [id], onDelete: Restrict)
-  uploadedFile    UploadedFile?
-  encodingJob     EncodingJob?
-  recoveryResult  RecoveryResult?
+  id                 Int                 @id @default(autoincrement())
+  publicId           String              @unique @default(cuid())
+  name               String?
+  ownerId            Int
+  status             ExperimentStatus    @default(PENDING)
+  algorithmName      String              @default("BASIC_DNA")
+  randomSeed         Int?
+  configuration      Json                @default("{}")
+  errorCode          String?
+  errorMessage       String?
+  startedAt          DateTime?
+  completedAt        DateTime?
+  createdAt          DateTime            @default(now())
+  updatedAt          DateTime            @updatedAt
+  owner              User                @relation(fields: [ownerId], references: [id], onDelete: Restrict)
+  uploadedFile       UploadedFile?
+  encodingJob        EncodingJob?
+  recoveryResult     RecoveryResult?
+  errorSimulations   ErrorSimulation[]
+  algorithmRuns      AlgorithmRun[]
+  performanceMetrics PerformanceMetric[]
+  evaluationTrials   EvaluationTrial[]
 
   @@index([ownerId, createdAt])
   @@index([status, createdAt])
 }
 
 model UploadedFile {
-  id               Int               @id @default(autoincrement())
-  experimentId     Int               @unique
+  id               Int                @id @default(autoincrement())
+  experimentId     Int                @unique
   ownerId          Int
   originalName     String
   mimeType         String
   detectedMimeType String
   sizeBytes        BigInt
-  sha256           String            @db.Char(64)
-  storageKey       String            @unique
-  uploadStatus     UploadStatus      @default(UPLOADED)
-  createdAt        DateTime          @default(now())
+  sha256           String             @db.Char(64)
+  storageKey       String             @unique
+  uploadStatus     UploadStatus       @default(UPLOADED)
+  createdAt        DateTime           @default(now())
   experiment       ResearchExperiment @relation(fields: [experimentId], references: [id], onDelete: Cascade)
-  owner            User              @relation(fields: [ownerId], references: [id], onDelete: Restrict)
+  owner            User               @relation(fields: [ownerId], references: [id], onDelete: Restrict)
 
   @@index([ownerId, createdAt])
 }
@@ -70,6 +75,8 @@ model EncodingJob {
   status             EncodingStatus     @default(PENDING)
   mappingJson        Json
   chunkSize          Int
+  constraintConfig   Json?
+  constraintReport   Json?
   originalByteLength BigInt
   originalBitLength  BigInt
   paddingLength      Int                @default(0)
@@ -81,47 +88,213 @@ model EncodingJob {
   completedAt        DateTime?
   createdAt          DateTime           @default(now())
   updatedAt          DateTime           @updatedAt
-  experiment         ResearchExperiment  @relation(fields: [experimentId], references: [id], onDelete: Cascade)
+  experiment         ResearchExperiment @relation(fields: [experimentId], references: [id], onDelete: Cascade)
   chunks             DNAChunk[]
 
   @@index([status, createdAt])
 }
 
 model DNAChunk {
-  id                    Int         @id @default(autoincrement())
-  encodingJobId         Int
-  chunkIndex            Int
-  sequenceId            String
-  sequence              String
-  nucleotideOffset      Int
-  nucleotideLength      Int
-  originalByteOffset    BigInt
-  originalByteLength    Int
-  paddingLength         Int         @default(0)
-  gcPercent             Float?
-  createdAt             DateTime    @default(now())
-  encodingJob           EncodingJob @relation(fields: [encodingJobId], references: [id], onDelete: Cascade)
+  id                 Int                    @id @default(autoincrement())
+  encodingJobId      Int
+  chunkIndex         Int
+  sequenceId         String
+  sequence           String
+  nucleotideOffset   Int
+  nucleotideLength   Int
+  originalByteOffset BigInt
+  originalByteLength Int
+  paddingLength      Int                    @default(0)
+  gcPercent          Float?
+  homopolymerMax     Int?
+  isValid            Boolean                @default(true)
+  validationJson     Json?
+  createdAt          DateTime               @default(now())
+  encodingJob        EncodingJob            @relation(fields: [encodingJobId], references: [id], onDelete: Cascade)
+  simulationChunks   ErrorSimulationChunk[]
 
   @@unique([encodingJobId, chunkIndex])
   @@unique([encodingJobId, sequenceId])
   @@index([encodingJobId, chunkIndex])
 }
 
+model ErrorSimulation {
+  id                    Int                    @id @default(autoincrement())
+  experimentId          Int
+  seed                  Int
+  errorTypes            Json
+  substitutionRate      Float                  @default(0)
+  insertionRate         Float                  @default(0)
+  deletionRate          Float                  @default(0)
+  dropoutRate           Float                  @default(0)
+  chunkCount            Int
+  inputNucleotideCount  Int
+  outputNucleotideCount Int
+  substitutionCount     Int                    @default(0)
+  insertionCount        Int                    @default(0)
+  deletionCount         Int                    @default(0)
+  droppedStrandCount    Int                    @default(0)
+  executionTimeMs       Int
+  createdAt             DateTime               @default(now())
+  experiment            ResearchExperiment     @relation(fields: [experimentId], references: [id], onDelete: Cascade)
+  chunks                ErrorSimulationChunk[]
+
+  @@index([experimentId, createdAt])
+}
+
+model ErrorSimulationChunk {
+  id                    Int             @id @default(autoincrement())
+  simulationId          Int
+  dnaChunkId            Int
+  corruptedSequence     String
+  isDropped             Boolean         @default(false)
+  inputNucleotideCount  Int
+  outputNucleotideCount Int
+  substitutionCount     Int             @default(0)
+  insertionCount        Int             @default(0)
+  deletionCount         Int             @default(0)
+  createdAt             DateTime        @default(now())
+  simulation            ErrorSimulation @relation(fields: [simulationId], references: [id], onDelete: Cascade)
+  dnaChunk              DNAChunk        @relation(fields: [dnaChunkId], references: [id], onDelete: Cascade)
+
+  @@unique([simulationId, dnaChunkId])
+  @@index([dnaChunkId])
+}
+
+model AlgorithmRun {
+  id                  Int                 @id @default(autoincrement())
+  experimentId        Int
+  algorithmName       String
+  status              AlgorithmRunStatus  @default(PENDING)
+  configuration       Json
+  statistics          Json                @default("{}")
+  success             Boolean             @default(false)
+  reasonCode          String              @default("QUEUED")
+  reasonMessage       String              @default("Queued for research worker processing.")
+  originalByteLength  BigInt
+  recoveredByteLength BigInt?
+  encodedByteLength   BigInt              @default(0)
+  originalSha256      String              @db.Char(64)
+  recoveredSha256     String?             @db.Char(64)
+  storageOverhead     Float               @default(0)
+  encodingTimeMs      Float               @default(0)
+  simulationTimeMs    Float               @default(0)
+  decodingTimeMs      Float               @default(0)
+  recoveredStorageKey String?             @unique
+  errorCode           String?
+  errorMessage        String?
+  startedAt           DateTime?
+  completedAt         DateTime?
+  createdAt           DateTime            @default(now())
+  updatedAt           DateTime            @updatedAt
+  experiment          ResearchExperiment  @relation(fields: [experimentId], references: [id], onDelete: Cascade)
+  correctionAttempts  CorrectionAttempt[]
+  performanceMetrics  PerformanceMetric[]
+
+  @@index([experimentId, createdAt])
+  @@index([algorithmName, success, createdAt])
+}
+
+model ResearchEvaluation {
+  id                  Int                      @id @default(autoincrement())
+  publicId            String                   @unique @default(cuid())
+  ownerId             Int
+  status              ResearchEvaluationStatus @default(PENDING)
+  configuration       Json
+  workload            Json
+  plannedTrialCount   Int
+  completedTrialCount Int                      @default(0)
+  failedTrialCount    Int                      @default(0)
+  unsupportedCount    Int                      @default(0)
+  summary             Json?
+  startedAt           DateTime?
+  completedAt         DateTime?
+  createdAt           DateTime                 @default(now())
+  updatedAt           DateTime                 @updatedAt
+  owner               User                     @relation(fields: [ownerId], references: [id], onDelete: Restrict)
+  trials              EvaluationTrial[]
+
+  @@index([ownerId, createdAt])
+  @@index([status, createdAt])
+}
+
+model EvaluationTrial {
+  id               Int                   @id @default(autoincrement())
+  evaluationId     Int
+  experimentId     Int
+  trialIndex       Int
+  method           String
+  conditionKey     String
+  condition        Json
+  configuration    Json
+  channelSeed      Int
+  algorithmSeed    Int
+  attemptCount     Int                   @default(0)
+  status           EvaluationTrialStatus @default(PENDING)
+  reasonCode       String?
+  reasonMessage    String?
+  originalSha256   String?               @db.Char(64)
+  recoveredSha256  String?               @db.Char(64)
+  metrics          Json?
+  details          Json?
+  startedAt        DateTime?
+  completedAt      DateTime?
+  createdAt        DateTime              @default(now())
+  updatedAt        DateTime              @updatedAt
+  evaluation       ResearchEvaluation    @relation(fields: [evaluationId], references: [id], onDelete: Cascade)
+  experiment       ResearchExperiment    @relation(fields: [experimentId], references: [id], onDelete: Cascade)
+
+  @@unique([evaluationId, experimentId, method, conditionKey, trialIndex])
+  @@index([evaluationId, status, createdAt])
+  @@index([experimentId, createdAt])
+}
+
+model CorrectionAttempt {
+  id               Int          @id @default(autoincrement())
+  algorithmRunId   Int
+  codewordIndex    Int
+  success          Boolean
+  correctedSymbols Int          @default(0)
+  erasureCount     Int          @default(0)
+  errorMessage     String?
+  createdAt        DateTime     @default(now())
+  algorithmRun     AlgorithmRun @relation(fields: [algorithmRunId], references: [id], onDelete: Cascade)
+
+  @@unique([algorithmRunId, codewordIndex])
+  @@index([algorithmRunId, success])
+}
+
+model PerformanceMetric {
+  id             Int                @id @default(autoincrement())
+  experimentId   Int
+  algorithmRunId Int
+  metricName     String
+  value          Float
+  unit           String
+  details        Json?
+  measuredAt     DateTime           @default(now())
+  experiment     ResearchExperiment @relation(fields: [experimentId], references: [id], onDelete: Cascade)
+  algorithmRun   AlgorithmRun       @relation(fields: [algorithmRunId], references: [id], onDelete: Cascade)
+
+  @@unique([algorithmRunId, metricName])
+  @@index([experimentId, metricName, measuredAt])
+}
+
 model RecoveryResult {
-  id                Int               @id @default(autoincrement())
-  experimentId      Int               @unique
-  success           Boolean           @default(false)
-  reasonCode        String
-  reasonMessage     String
-  originalSizeBytes BigInt
-  recoveredSizeBytes BigInt?
-  originalSha256    String            @db.Char(64)
-  recoveredSha256   String?           @db.Char(64)
-  recoveredStorageKey String?         @unique
-  decodingTimeMs    Int?
-  createdAt         DateTime          @default(now())
-  updatedAt         DateTime          @updatedAt
-  experiment        ResearchExperiment @relation(fields: [experimentId], references: [id], onDelete: Cascade)
+  id                  Int                @id @default(autoincrement())
+  experimentId        Int                @unique
+  success             Boolean            @default(false)
+  reasonCode          String
+  reasonMessage       String
+  originalSizeBytes   BigInt
+  recoveredSizeBytes  BigInt?
+  originalSha256      String             @db.Char(64)
+  recoveredSha256     String?            @db.Char(64)
+  recoveredStorageKey String?            @unique
+  decodingTimeMs      Int?
+  createdAt           DateTime           @default(now())
+  updatedAt           DateTime           @updatedAt
+  experiment          ResearchExperiment @relation(fields: [experimentId], references: [id], onDelete: Cascade)
 }
 
 enum Role {
@@ -137,8 +310,8 @@ enum UserStatus {
 }
 
 model ScholarProfile {
-  id                Int      @id @default(autoincrement())
-  userId            Int      @unique
+  id                Int            @id @default(autoincrement())
+  userId            Int            @unique
   institution       String?
   expertise         String?
   bio               String?
@@ -147,9 +320,9 @@ model ScholarProfile {
   linkedinUrl       String?
   verificationProof String?
   approvalStatus    ApprovalStatus @default(PENDING)
-  createdAt         DateTime @default(now())
-  updatedAt         DateTime @updatedAt
-  user              User     @relation(fields: [userId], references: [id])
+  createdAt         DateTime       @default(now())
+  updatedAt         DateTime       @updatedAt
+  user              User           @relation(fields: [userId], references: [id])
 }
 
 enum ApprovalStatus {
@@ -168,31 +341,31 @@ model Category {
 }
 
 model Tag {
-  id        Int       @id @default(autoincrement())
-  name      String    @unique
-  slug      String    @unique
-  articles  Article[]
+  id       Int       @id @default(autoincrement())
+  name     String    @unique
+  slug     String    @unique
+  articles Article[]
 }
 
 model Article {
-  id              Int       @id @default(autoincrement())
-  title           String
-  slug            String    @unique
-  excerpt         String?
-  content         String
-  status          ArticleStatus @default(DRAFT)
-  featuredImage   String?
-  seoTitle        String?
-  seoDescription  String?
-  authorId        Int
-  categoryId      Int?
-  publishedAt     DateTime?
-  createdAt       DateTime @default(now())
-  updatedAt       DateTime @updatedAt
-  author          User      @relation(fields: [authorId], references: [id])
-  category        Category? @relation(fields: [categoryId], references: [id])
-  tags            Tag[]
-  comments        Comment[]
+  id             Int           @id @default(autoincrement())
+  title          String
+  slug           String        @unique
+  excerpt        String?
+  content        String
+  status         ArticleStatus @default(DRAFT)
+  featuredImage  String?
+  seoTitle       String?
+  seoDescription String?
+  authorId       Int
+  categoryId     Int?
+  publishedAt    DateTime?
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+  author         User          @relation(fields: [authorId], references: [id])
+  category       Category?     @relation(fields: [categoryId], references: [id])
+  tags           Tag[]
+  comments       Comment[]
 }
 
 enum ArticleStatus {
@@ -203,16 +376,16 @@ enum ArticleStatus {
 }
 
 model Video {
-  id              Int       @id @default(autoincrement())
-  title           String
-  description     String?
-  sourceType      VideoSourceType @default(YOUTUBE)
-  youtubeUrl      String?
+  id                Int             @id @default(autoincrement())
+  title             String
+  description       String?
+  sourceType        VideoSourceType @default(YOUTUBE)
+  youtubeUrl        String?
   cloudflareVideoId String?
-  thumbnailUrl    String?
-  status          VideoStatus @default(DRAFT)
-  createdAt       DateTime @default(now())
-  updatedAt       DateTime @updatedAt
+  thumbnailUrl      String?
+  status            VideoStatus     @default(DRAFT)
+  createdAt         DateTime        @default(now())
+  updatedAt         DateTime        @updatedAt
 }
 
 enum VideoSourceType {
@@ -227,14 +400,14 @@ enum VideoStatus {
 }
 
 model Comment {
-  id        Int       @id @default(autoincrement())
-  articleId  Int
+  id        Int           @id @default(autoincrement())
+  articleId Int
   name      String
   email     String
   content   String
   status    CommentStatus @default(PENDING)
-  createdAt DateTime @default(now())
-  article   Article @relation(fields: [articleId], references: [id])
+  createdAt DateTime      @default(now())
+  article   Article       @relation(fields: [articleId], references: [id])
 }
 
 enum CommentStatus {
@@ -244,11 +417,11 @@ enum CommentStatus {
 }
 
 model NewsletterSubscriber {
-  id            Int       @id @default(autoincrement())
-  email         String    @unique
-  consent       Boolean   @default(false)
-  status        SubscriberStatus @default(ACTIVE)
-  subscribedAt  DateTime  @default(now())
+  id           Int              @id @default(autoincrement())
+  email        String           @unique
+  consent      Boolean          @default(false)
+  status       SubscriberStatus @default(ACTIVE)
+  subscribedAt DateTime         @default(now())
 }
 
 enum SubscriberStatus {
@@ -276,9 +449,31 @@ enum EncodingStatus {
   FAILED
 }
 
+enum AlgorithmRunStatus {
+  PENDING
+  RUNNING
+  COMPLETED
+  FAILED
+}
+
+enum ResearchEvaluationStatus {
+  PENDING
+  RUNNING
+  COMPLETED
+  FAILED
+}
+
+enum EvaluationTrialStatus {
+  PENDING
+  RUNNING
+  COMPLETED
+  FAILED
+  UNSUPPORTED
+}
+
 model SiteSetting {
-  id        Int       @id @default(autoincrement())
-  key       String    @unique
+  id        Int      @id @default(autoincrement())
+  key       String   @unique
   value     String
-  updatedAt DateTime  @updatedAt
+  updatedAt DateTime @updatedAt
 }

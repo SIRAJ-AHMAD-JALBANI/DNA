@@ -4,10 +4,11 @@
   "description": "DNA as Data Storage platform",
   "main": "index.js",
   "scripts": {
-    "dev": "concurrently \"npm --prefix client run dev -- --host 0.0.0.0\" \"npm --prefix server run dev\"",
+    "dev": "concurrently \"npm --prefix client run dev -- --host 0.0.0.0\" \"npm --prefix server run dev\" \"npm --prefix server run worker\"",
     "build": "npm --prefix client run build",
     "start": "npm --prefix server run start",
-    "test": "echo \"No tests yet\""
+    "start:worker": "npm --prefix server run worker",
+    "test": "npm --prefix server test"
   },
   "keywords": [
     "dna",
