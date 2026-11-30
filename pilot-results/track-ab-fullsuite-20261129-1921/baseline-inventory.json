@@ -1,0 +1,407 @@
+{
+  "capturedAt": "2026-11-29T14:25:17.002Z",
+  "experimentCount": 7,
+  "evaluationCount": 5,
+  "experiments": [
+    {
+      "publicId": "cmx1v5uhj00011155yeu0vfdm",
+      "createdAt": "2026-11-29T13:17:14.263Z",
+      "file": {
+        "name": "dna-store-pilot-fixture.txt",
+        "sizeBytes": 48,
+        "sha256": "e7245590d3ad53a67b11e2efa624d6c1fe84bb0af63e166aa2023cf32c5db987",
+        "uploadStatus": "UPLOADED"
+      }
+    },
+    {
+      "publicId": "cmx1vuz2z0001ojg8ya6row36",
+      "createdAt": "2026-11-29T13:36:46.619Z",
+      "file": {
+        "name": "txt-1k.txt",
+        "sizeBytes": 1024,
+        "sha256": "59f6eca8af804f18204f125fbf5b8437bac9b03cddbb251a79fa28e8c65cf448",
+        "uploadStatus": "UPLOADED"
+      }
+    },
+    {
+      "publicId": "cmx1vuz410003ojg87rc76jhh",
+      "createdAt": "2026-11-29T13:36:46.657Z",
+      "file": {
+        "name": "txt-10k.txt",
+        "sizeBytes": 10240,
+        "sha256": "af8c1ab6a224aaf47178bd7a9755085f3bbc507bbd1c68137398da4507e3104a",
+        "uploadStatus": "UPLOADED"
+      }
+    },
+    {
+      "publicId": "cmx1vuz550005ojg8ifuj1w9i",
+      "createdAt": "2026-11-29T13:36:46.697Z",
+      "file": {
+        "name": "txt-100k.txt",
+        "sizeBytes": 102400,
+        "sha256": "da296235008148a49d298ade4147c28d546427633a74cd3e33cfb78bff6a509f",
+        "uploadStatus": "UPLOADED"
+      }
+    },
+    {
+      "publicId": "cmx1vuz5s0007ojg8s1pyhtrs",
+      "createdAt": "2026-11-29T13:36:46.720Z",
+      "file": {
+        "name": "csv-1k.csv",
+        "sizeBytes": 1024,
+        "sha256": "dfc2ed097d065f35c927ca8eede9fe4abe265789e919e30b256a0aafee06e3a0",
+        "uploadStatus": "UPLOADED"
+      }
+    },
+    {
+      "publicId": "cmx1vuz6a0009ojg8z0y65qxk",
+      "createdAt": "2026-11-29T13:36:46.738Z",
+      "file": {
+        "name": "csv-10k.csv",
+        "sizeBytes": 10240,
+        "sha256": "7ce81aaa569bb73ad47ed08ce459266a08f531062e97188e53d3d991472813f5",
+        "uploadStatus": "UPLOADED"
+      }
+    },
+    {
+      "publicId": "cmx1vuz77000bojg8dachwr3i",
+      "createdAt": "2026-11-29T13:36:46.771Z",
+      "file": {
+        "name": "csv-100k.csv",
+        "sizeBytes": 102400,
+        "sha256": "f93adb58b43aa64fd906bffa213f8a530a7a24fe891e5d89abc6bf4b235e21fe",
+        "uploadStatus": "UPLOADED"
+      }
+    }
+  ],
+  "evaluations": [
+    {
+      "publicId": "cmx1v65d300031155ktssix9o",
+      "status": "COMPLETED",
+      "plannedTrialCount": 60,
+      "completedTrialCount": 40,
+      "failedTrialCount": 0,
+      "unsupportedCount": 20,
+      "trialRows": 60,
+      "createdAt": "2026-11-29T13:17:28.348Z",
+      "configuration": {
+        "methods": [
+          "BASELINE",
+          "REED_SOLOMON",
+          "FOUNTAIN",
+          "CAAR"
+        ],
+        "options": {
+          "caarSafetyFactor": 1.5,
+          "fountainOverhead": 1.5,
+          "fountainSymbolSize": 64,
+          "caarMaximumOverhead": 5,
+          "caarMinimumOverhead": 0.1,
+          "reedSolomonParityLength": 16
+        },
+        "conditions": [
+          {
+            "label": "substitution 0%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:0",
+            "requestedRate": 0,
+            "requestedRatePercent": 0
+          },
+          {
+            "label": "substitution 1%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:1",
+            "requestedRate": 0.01,
+            "requestedRatePercent": 1
+          },
+          {
+            "label": "substitution 5%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:5",
+            "requestedRate": 0.05,
+            "requestedRatePercent": 5
+          }
+        ],
+        "masterSeed": 20261129,
+        "trialCount": 5,
+        "constraints": {
+          "maxGcPercent": 60,
+          "minGcPercent": 40,
+          "maxHomopolymerLength": 3
+        },
+        "experimentPublicIds": [
+          "cmx1v5uhj00011155yeu0vfdm"
+        ]
+      }
+    },
+    {
+      "publicId": "cmx1vw9ez000dojg8mprnx2v7",
+      "status": "COMPLETED",
+      "plannedTrialCount": 720,
+      "completedTrialCount": 720,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 720,
+      "createdAt": "2026-11-29T13:37:46.627Z",
+      "configuration": {
+        "methods": [
+          "BASELINE",
+          "REED_SOLOMON"
+        ],
+        "options": {
+          "caarSafetyFactor": 1.5,
+          "fountainOverhead": 1.5,
+          "fountainSymbolSize": 64,
+          "caarMaximumOverhead": 5,
+          "caarMinimumOverhead": 0.1,
+          "reedSolomonParityLength": 16
+        },
+        "conditions": [
+          {
+            "label": "substitution 0%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:0",
+            "requestedRate": 0,
+            "requestedRatePercent": 0
+          },
+          {
+            "label": "substitution 0.25%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:0.25",
+            "requestedRate": 0.0025,
+            "requestedRatePercent": 0.25
+          },
+          {
+            "label": "substitution 1%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:1",
+            "requestedRate": 0.01,
+            "requestedRatePercent": 1
+          },
+          {
+            "label": "substitution 5%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:5",
+            "requestedRate": 0.05,
+            "requestedRatePercent": 5
+          }
+        ],
+        "masterSeed": 20261129,
+        "trialCount": 30,
+        "constraints": {
+          "maxGcPercent": 60,
+          "minGcPercent": 40,
+          "maxHomopolymerLength": 3
+        },
+        "experimentPublicIds": [
+          "cmx1vuz2z0001ojg8ya6row36",
+          "cmx1vuz410003ojg87rc76jhh",
+          "cmx1vuz550005ojg8ifuj1w9i"
+        ]
+      }
+    },
+    {
+      "publicId": "cmx1wjl6s000fojg8bvg08twx",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 360,
+      "createdAt": "2026-11-29T13:55:54.999Z",
+      "configuration": {
+        "methods": [
+          "BASELINE",
+          "FOUNTAIN",
+          "CAAR"
+        ],
+        "options": {
+          "caarSafetyFactor": 1.5,
+          "fountainOverhead": 1.5,
+          "fountainSymbolSize": 64,
+          "caarMaximumOverhead": 5,
+          "caarMinimumOverhead": 0.1,
+          "reedSolomonParityLength": 16
+        },
+        "conditions": [
+          {
+            "label": "dropout 0%",
+            "channelType": "DROPOUT",
+            "conditionKey": "DROPOUT:0",
+            "requestedRate": 0,
+            "requestedRatePercent": 0
+          },
+          {
+            "label": "dropout 5%",
+            "channelType": "DROPOUT",
+            "conditionKey": "DROPOUT:5",
+            "requestedRate": 0.05,
+            "requestedRatePercent": 5
+          },
+          {
+            "label": "dropout 20%",
+            "channelType": "DROPOUT",
+            "conditionKey": "DROPOUT:20",
+            "requestedRate": 0.2,
+            "requestedRatePercent": 20
+          },
+          {
+            "label": "dropout 50%",
+            "channelType": "DROPOUT",
+            "conditionKey": "DROPOUT:50",
+            "requestedRate": 0.5,
+            "requestedRatePercent": 50
+          }
+        ],
+        "masterSeed": 20261129,
+        "trialCount": 30,
+        "constraints": {
+          "maxGcPercent": 60,
+          "minGcPercent": 40,
+          "maxHomopolymerLength": 3
+        },
+        "experimentPublicIds": [
+          "cmx1vuz5s0007ojg8s1pyhtrs"
+        ]
+      }
+    },
+    {
+      "publicId": "cmx1wjld1000hojg83rimapir",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 360,
+      "createdAt": "2026-11-29T13:55:55.221Z",
+      "configuration": {
+        "methods": [
+          "BASELINE",
+          "FOUNTAIN",
+          "CAAR"
+        ],
+        "options": {
+          "caarSafetyFactor": 1.5,
+          "fountainOverhead": 1.5,
+          "fountainSymbolSize": 64,
+          "caarMaximumOverhead": 5,
+          "caarMinimumOverhead": 0.1,
+          "reedSolomonParityLength": 16
+        },
+        "conditions": [
+          {
+            "label": "dropout 0%",
+            "channelType": "DROPOUT",
+            "conditionKey": "DROPOUT:0",
+            "requestedRate": 0,
+            "requestedRatePercent": 0
+          },
+          {
+            "label": "dropout 5%",
+            "channelType": "DROPOUT",
+            "conditionKey": "DROPOUT:5",
+            "requestedRate": 0.05,
+            "requestedRatePercent": 5
+          },
+          {
+            "label": "dropout 20%",
+            "channelType": "DROPOUT",
+            "conditionKey": "DROPOUT:20",
+            "requestedRate": 0.2,
+            "requestedRatePercent": 20
+          },
+          {
+            "label": "dropout 50%",
+            "channelType": "DROPOUT",
+            "conditionKey": "DROPOUT:50",
+            "requestedRate": 0.5,
+            "requestedRatePercent": 50
+          }
+        ],
+        "masterSeed": 20261129,
+        "trialCount": 30,
+        "constraints": {
+          "maxGcPercent": 60,
+          "minGcPercent": 40,
+          "maxHomopolymerLength": 3
+        },
+        "experimentPublicIds": [
+          "cmx1vuz6a0009ojg8z0y65qxk"
+        ]
+      }
+    },
+    {
+      "publicId": "cmx1wjlir000jojg80dzq6h9e",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 360,
+      "createdAt": "2026-11-29T13:55:55.430Z",
+      "configuration": {
+        "methods": [
+          "BASELINE",
+          "FOUNTAIN",
+          "CAAR"
+        ],
+        "options": {
+          "caarSafetyFactor": 1.5,
+          "fountainOverhead": 1.5,
+          "fountainSymbolSize": 64,
+          "caarMaximumOverhead": 5,
+          "caarMinimumOverhead": 0.1,
+          "reedSolomonParityLength": 16
+        },
+        "conditions": [
+          {
+            "label": "dropout 0%",
+            "channelType": "DROPOUT",
+            "conditionKey": "DROPOUT:0",
+            "requestedRate": 0,
+            "requestedRatePercent": 0
+          },
+          {
+            "label": "dropout 5%",
+            "channelType": "DROPOUT",
+            "conditionKey": "DROPOUT:5",
+            "requestedRate": 0.05,
+            "requestedRatePercent": 5
+          },
+          {
+            "label": "dropout 20%",
+            "channelType": "DROPOUT",
+            "conditionKey": "DROPOUT:20",
+            "requestedRate": 0.2,
+            "requestedRatePercent": 20
+          },
+          {
+            "label": "dropout 50%",
+            "channelType": "DROPOUT",
+            "conditionKey": "DROPOUT:50",
+            "requestedRate": 0.5,
+            "requestedRatePercent": 50
+          }
+        ],
+        "masterSeed": 20261129,
+        "trialCount": 30,
+        "constraints": {
+          "maxGcPercent": 60,
+          "minGcPercent": 40,
+          "maxHomopolymerLength": 3
+        },
+        "experimentPublicIds": [
+          "cmx1vuz77000bojg8dachwr3i"
+        ]
+      }
+    }
+  ],
+  "priorFixtureHashes": {
+    "txt-1k.txt": "59f6eca8af804f18204f125fbf5b8437bac9b03cddbb251a79fa28e8c65cf448",
+    "txt-10k.txt": "af8c1ab6a224aaf47178bd7a9755085f3bbc507bbd1c68137398da4507e3104a",
+    "txt-100k.txt": "da296235008148a49d298ade4147c28d546427633a74cd3e33cfb78bff6a509f",
+    "csv-1k.csv": "dfc2ed097d065f35c927ca8eede9fe4abe265789e919e30b256a0aafee06e3a0",
+    "csv-10k.csv": "7ce81aaa569bb73ad47ed08ce459266a08f531062e97188e53d3d991472813f5",
+    "csv-100k.csv": "f93adb58b43aa64fd906bffa213f8a530a7a24fe891e5d89abc6bf4b235e21fe"
+  }
+}

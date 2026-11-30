@@ -1,0 +1,89 @@
+{
+  "evaluationPublicId": "cmx1vw9ez000dojg8mprnx2v7",
+  "configuration": {
+    "methods": [
+      "BASELINE",
+      "REED_SOLOMON"
+    ],
+    "options": {
+      "caarSafetyFactor": 1.5,
+      "fountainOverhead": 1.5,
+      "fountainSymbolSize": 64,
+      "caarMaximumOverhead": 5,
+      "caarMinimumOverhead": 0.1,
+      "reedSolomonParityLength": 16
+    },
+    "conditions": [
+      {
+        "label": "substitution 0%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:0",
+        "requestedRate": 0,
+        "requestedRatePercent": 0
+      },
+      {
+        "label": "substitution 0.25%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:0.25",
+        "requestedRate": 0.0025,
+        "requestedRatePercent": 0.25
+      },
+      {
+        "label": "substitution 1%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:1",
+        "requestedRate": 0.01,
+        "requestedRatePercent": 1
+      },
+      {
+        "label": "substitution 5%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:5",
+        "requestedRate": 0.05,
+        "requestedRatePercent": 5
+      }
+    ],
+    "masterSeed": 20261129,
+    "trialCount": 30,
+    "constraints": {
+      "maxGcPercent": 60,
+      "minGcPercent": 40,
+      "maxHomopolymerLength": 3
+    },
+    "experimentPublicIds": [
+      "cmx1vuz2z0001ojg8ya6row36",
+      "cmx1vuz410003ojg87rc76jhh",
+      "cmx1vuz550005ojg8ifuj1w9i"
+    ]
+  },
+  "workload": {
+    "methodCount": 2,
+    "datasetCount": 3,
+    "conditionCount": 4,
+    "plannedTrialCount": 720,
+    "trialsPerCondition": 30,
+    "maximumInputMiBRead": 26.015625,
+    "maximumInputBytesRead": 27279360,
+    "unsupportedTrialCount": 0
+  },
+  "datasets": [
+    {
+      "path": "txt-1k.txt",
+      "experimentPublicId": "cmx1vuz2z0001ojg8ya6row36",
+      "sizeBytes": 1024,
+      "sha256": "59f6eca8af804f18204f125fbf5b8437bac9b03cddbb251a79fa28e8c65cf448"
+    },
+    {
+      "path": "txt-10k.txt",
+      "experimentPublicId": "cmx1vuz410003ojg87rc76jhh",
+      "sizeBytes": 10240,
+      "sha256": "af8c1ab6a224aaf47178bd7a9755085f3bbc507bbd1c68137398da4507e3104a"
+    },
+    {
+      "path": "txt-100k.txt",
+      "experimentPublicId": "cmx1vuz550005ojg8ifuj1w9i",
+      "sizeBytes": 102400,
+      "sha256": "da296235008148a49d298ade4147c28d546427633a74cd3e33cfb78bff6a509f"
+    }
+  ]
+}

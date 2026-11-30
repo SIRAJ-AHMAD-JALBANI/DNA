@@ -1,0 +1,1662 @@
+[
+  {
+    "experimentId": 147,
+    "datasetPublicId": "cmx2wfrdo0001l5hysmexf3or",
+    "datasetSizeBytes": 1091,
+    "method": "BASELINE",
+    "conditionKey": "DROPOUT:0",
+    "condition": {
+      "label": "dropout 0%",
+      "channelType": "DROPOUT",
+      "requestedRate": 0,
+      "requestedRatePercent": 0
+    },
+    "plannedTrialCount": 10,
+    "attemptedTrialCount": 10,
+    "failedTrialCount": 0,
+    "unsupportedTrialCount": 0,
+    "successfulRecoveryCount": 10,
+    "exactReconstructionCount": 10,
+    "decodeCompletedCount": 10,
+    "recoverySuccessRate": 1,
+    "recoverySuccessWilson95": {
+      "lower": 0.7224672001371107,
+      "upper": 0.9999999999999999,
+      "confidenceLevel": 0.95,
+      "method": "WILSON_SCORE"
+    },
+    "exactReconstructionRate": 1,
+    "exactReconstructionWilson95": {
+      "lower": 0.7224672001371107,
+      "upper": 0.9999999999999999,
+      "confidenceLevel": 0.95,
+      "method": "WILSON_SCORE"
+    },
+    "decodeCompletionRate": 1,
+    "decodeCompletionWilson95": {
+      "lower": 0.7224672001371107,
+      "upper": 0.9999999999999999,
+      "confidenceLevel": 0.95,
+      "method": "WILSON_SCORE"
+    },
+    "metricSampleCounts": {
+      "requestedErrorRate": 10,
+      "bitErrorRate": 0,
+      "bitErasureRate": 10,
+      "nucleotideErrorRate": 10,
+      "realizedErrorCount": 10,
+      "substitutionCount": 10,
+      "insertionCount": 10,
+      "deletionCount": 10,
+      "droppedStrandCount": 10,
+      "droppedNucleotideCount": 10,
+      "inputNucleotideCount": 10,
+      "outputNucleotideCount": 10,
+      "encodedNucleotideCount": 10,
+      "encodedPayloadByteCount": 10,
+      "originalByteCount": 10,
+      "gcApplicableStrandCount": 10,
+      "gcCompliantStrandCount": 10,
+      "homopolymerCompliantStrandCount": 10,
+      "encodedStrandCount": 10,
+      "caarFixedEncodedStrandCount": 0,
+      "dnaBitEquivalentStorageOverheadPercent": 10,
+      "nucleotideExpansionFactor": 10,
+      "redundancyOverheadPercent": 10,
+      "gcCompliancePercent": 10,
+      "homopolymerCompliancePercent": 10,
+      "encodingTimeMs": 10,
+      "decodingTimeMs": 10,
+      "recoveryTimeMs": 10,
+      "heapUsedDeltaBytes": 0,
+      "rssDeltaBytes": 0,
+      "realizedErrorRate": 10,
+      "caarAdaptiveDnaBitEquivalentStorageOverheadPercent": 0,
+      "caarFixedDnaBitEquivalentStorageOverheadPercent": 0,
+      "caarAdaptiveRedundancyOverheadPercent": 0,
+      "caarFixedRedundancyOverheadPercent": 0,
+      "caarRecoveryDifference": 0,
+      "caarStorageOverheadDifferencePercent": 0,
+      "caarRedundancyOverheadDifferencePercent": 0,
+      "caarAdaptiveGcCompliancePercent": 0,
+      "caarFixedGcCompliancePercent": 0,
+      "caarAdaptiveHomopolymerCompliancePercent": 0,
+      "caarFixedHomopolymerCompliancePercent": 0,
+      "caarSelectedAdaptiveOverhead": 0,
+      "caarFixedRealizedErrorRate": 0,
+      "caarFixedRealizedErrorCount": 0,
+      "caarFixedInputNucleotideCount": 0,
+      "caarFixedOutputNucleotideCount": 0,
+      "caarFixedDroppedStrandCount": 0,
+      "caarFixedDroppedNucleotideCount": 0,
+      "caarFixedNucleotideErrorRate": 0,
+      "fixedBaselineOverhead": 0,
+      "processWideHeapUsedDeltaBytes": 10,
+      "processWideRssDeltaBytes": 10
+    },
+    "binaryMetricSampleCounts": {
+      "recoverySuccess": 10,
+      "exactFileReconstruction": 10,
+      "decodeCompletion": 10,
+      "caarAdaptiveRecoverySuccess": 0,
+      "caarFixedRecoverySuccess": 0
+    },
+    "caarAdaptiveSuccessCount": 0,
+    "caarAdaptiveRecoveryRate": null,
+    "caarAdaptiveRecoveryWilson95": null,
+    "caarFixedSuccessCount": 0,
+    "caarFixedRecoveryRate": null,
+    "caarFixedRecoveryWilson95": null,
+    "caarAdaptiveOnlySuccessCount": 0,
+    "caarFixedOnlySuccessCount": 0,
+    "caarBothSuccessCount": 0,
+    "caarBothFailedCount": 0,
+    "caarPairedSuccessRateDifference": null,
+    "caarPairedSuccessRateDifferenceConfidenceInterval95": null,
+    "caarPairedSuccessRateDifferenceIntervalStatus": "NOT_ESTIMATED_PAIRED_BINARY",
+    "metrics": {
+      "requestedErrorRate": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "bitErrorRate": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "bitErasureRate": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "nucleotideErrorRate": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "realizedErrorCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "substitutionCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "insertionCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "deletionCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "droppedStrandCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "droppedNucleotideCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "inputNucleotideCount": {
+        "sampleCount": 10,
+        "mean": 4364,
+        "standardDeviation": 0,
+        "minimum": 4364,
+        "maximum": 4364,
+        "median": 4364,
+        "confidenceInterval95": {
+          "lower": 4364,
+          "upper": 4364,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "outputNucleotideCount": {
+        "sampleCount": 10,
+        "mean": 4364,
+        "standardDeviation": 0,
+        "minimum": 4364,
+        "maximum": 4364,
+        "median": 4364,
+        "confidenceInterval95": {
+          "lower": 4364,
+          "upper": 4364,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodedNucleotideCount": {
+        "sampleCount": 10,
+        "mean": 4364,
+        "standardDeviation": 0,
+        "minimum": 4364,
+        "maximum": 4364,
+        "median": 4364,
+        "confidenceInterval95": {
+          "lower": 4364,
+          "upper": 4364,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodedPayloadByteCount": {
+        "sampleCount": 10,
+        "mean": 1091,
+        "standardDeviation": 0,
+        "minimum": 1091,
+        "maximum": 1091,
+        "median": 1091,
+        "confidenceInterval95": {
+          "lower": 1091,
+          "upper": 1091,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "originalByteCount": {
+        "sampleCount": 10,
+        "mean": 1091,
+        "standardDeviation": 0,
+        "minimum": 1091,
+        "maximum": 1091,
+        "median": 1091,
+        "confidenceInterval95": {
+          "lower": 1091,
+          "upper": 1091,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "gcApplicableStrandCount": {
+        "sampleCount": 10,
+        "mean": 2,
+        "standardDeviation": 0,
+        "minimum": 2,
+        "maximum": 2,
+        "median": 2,
+        "confidenceInterval95": {
+          "lower": 2,
+          "upper": 2,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "gcCompliantStrandCount": {
+        "sampleCount": 10,
+        "mean": 1,
+        "standardDeviation": 0,
+        "minimum": 1,
+        "maximum": 1,
+        "median": 1,
+        "confidenceInterval95": {
+          "lower": 1,
+          "upper": 1,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "homopolymerCompliantStrandCount": {
+        "sampleCount": 10,
+        "mean": 2,
+        "standardDeviation": 0,
+        "minimum": 2,
+        "maximum": 2,
+        "median": 2,
+        "confidenceInterval95": {
+          "lower": 2,
+          "upper": 2,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodedStrandCount": {
+        "sampleCount": 10,
+        "mean": 2,
+        "standardDeviation": 0,
+        "minimum": 2,
+        "maximum": 2,
+        "median": 2,
+        "confidenceInterval95": {
+          "lower": 2,
+          "upper": 2,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedEncodedStrandCount": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "dnaBitEquivalentStorageOverheadPercent": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "nucleotideExpansionFactor": {
+        "sampleCount": 10,
+        "mean": 4,
+        "standardDeviation": 0,
+        "minimum": 4,
+        "maximum": 4,
+        "median": 4,
+        "confidenceInterval95": {
+          "lower": 4,
+          "upper": 4,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "redundancyOverheadPercent": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "gcCompliancePercent": {
+        "sampleCount": 10,
+        "mean": 50,
+        "standardDeviation": 0,
+        "minimum": 50,
+        "maximum": 50,
+        "median": 50,
+        "confidenceInterval95": {
+          "lower": 50,
+          "upper": 50,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "homopolymerCompliancePercent": {
+        "sampleCount": 10,
+        "mean": 100,
+        "standardDeviation": 0,
+        "minimum": 100,
+        "maximum": 100,
+        "median": 100,
+        "confidenceInterval95": {
+          "lower": 100,
+          "upper": 100,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodingTimeMs": {
+        "sampleCount": 10,
+        "mean": 0.7958532,
+        "standardDeviation": 0.19052856309622218,
+        "minimum": 0.653474,
+        "maximum": 1.144409,
+        "median": 0.6975225,
+        "confidenceInterval95": {
+          "lower": 0.6595667457293442,
+          "upper": 0.9321396542706559,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "decodingTimeMs": {
+        "sampleCount": 10,
+        "mean": 0.3988862,
+        "standardDeviation": 0.07489192812283281,
+        "minimum": 0.334143,
+        "maximum": 0.586505,
+        "median": 0.3777705,
+        "confidenceInterval95": {
+          "lower": 0.345315464087826,
+          "upper": 0.45245693591217406,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "recoveryTimeMs": {
+        "sampleCount": 10,
+        "mean": 2.1085442,
+        "standardDeviation": 0.41623626013941223,
+        "minimum": 1.648634,
+        "maximum": 3.021179,
+        "median": 2.014461,
+        "confidenceInterval95": {
+          "lower": 1.8108074034198989,
+          "upper": 2.406280996580101,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "heapUsedDeltaBytes": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "rssDeltaBytes": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "realizedErrorRate": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptiveDnaBitEquivalentStorageOverheadPercent": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarFixedDnaBitEquivalentStorageOverheadPercent": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarAdaptiveRedundancyOverheadPercent": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarFixedRedundancyOverheadPercent": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarRecoveryDifference": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null,
+        "confidenceInterval95Status": "NOT_ESTIMATED_PAIRED_BINARY"
+      },
+      "caarStorageOverheadDifferencePercent": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarRedundancyOverheadDifferencePercent": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarAdaptiveGcCompliancePercent": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarFixedGcCompliancePercent": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarAdaptiveHomopolymerCompliancePercent": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarFixedHomopolymerCompliancePercent": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarSelectedAdaptiveOverhead": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarFixedRealizedErrorRate": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarFixedRealizedErrorCount": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarFixedInputNucleotideCount": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarFixedOutputNucleotideCount": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarFixedDroppedStrandCount": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarFixedDroppedNucleotideCount": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "caarFixedNucleotideErrorRate": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "fixedBaselineOverhead": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "processWideHeapUsedDeltaBytes": {
+        "sampleCount": 10,
+        "mean": 1037571.2,
+        "standardDeviation": 90417.4829269453,
+        "minimum": 922064,
+        "maximum": 1112856,
+        "median": 1099480,
+        "confidenceInterval95": {
+          "lower": 972894.9228479613,
+          "upper": 1102247.4771520386,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "processWideRssDeltaBytes": {
+        "sampleCount": 10,
+        "mean": 39321.6,
+        "standardDeviation": 124345.81724207694,
+        "minimum": 0,
+        "maximum": 393216,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": -49623.8592,
+          "upper": 128267.05919999999,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      }
+    },
+    "caarPairedTrialCount": 0,
+    "caarRecoveryDifference": {
+      "sampleCount": 0,
+      "mean": null,
+      "standardDeviation": null,
+      "minimum": null,
+      "maximum": null,
+      "median": null,
+      "confidenceInterval95": null,
+      "confidenceInterval95Status": "NOT_ESTIMATED_PAIRED_BINARY"
+    },
+    "caarStorageOverheadDifferencePercent": {
+      "sampleCount": 0,
+      "mean": null,
+      "standardDeviation": null,
+      "minimum": null,
+      "maximum": null,
+      "median": null,
+      "confidenceInterval95": null
+    },
+    "caarRedundancyOverheadDifferencePercent": {
+      "sampleCount": 0,
+      "mean": null,
+      "standardDeviation": null,
+      "minimum": null,
+      "maximum": null,
+      "median": null,
+      "confidenceInterval95": null
+    }
+  },
+  {
+    "experimentId": 147,
+    "datasetPublicId": "cmx2wfrdo0001l5hysmexf3or",
+    "datasetSizeBytes": 1091,
+    "method": "CAAR",
+    "conditionKey": "DROPOUT:0",
+    "condition": {
+      "label": "dropout 0%",
+      "channelType": "DROPOUT",
+      "requestedRate": 0,
+      "requestedRatePercent": 0
+    },
+    "plannedTrialCount": 10,
+    "attemptedTrialCount": 10,
+    "failedTrialCount": 0,
+    "unsupportedTrialCount": 0,
+    "successfulRecoveryCount": 0,
+    "exactReconstructionCount": 0,
+    "decodeCompletedCount": 0,
+    "recoverySuccessRate": 0,
+    "recoverySuccessWilson95": {
+      "lower": 0,
+      "upper": 0.2775327998628892,
+      "confidenceLevel": 0.95,
+      "method": "WILSON_SCORE"
+    },
+    "exactReconstructionRate": 0,
+    "exactReconstructionWilson95": {
+      "lower": 0,
+      "upper": 0.2775327998628892,
+      "confidenceLevel": 0.95,
+      "method": "WILSON_SCORE"
+    },
+    "decodeCompletionRate": 0,
+    "decodeCompletionWilson95": {
+      "lower": 0,
+      "upper": 0.2775327998628892,
+      "confidenceLevel": 0.95,
+      "method": "WILSON_SCORE"
+    },
+    "metricSampleCounts": {
+      "requestedErrorRate": 10,
+      "bitErrorRate": 0,
+      "bitErasureRate": 10,
+      "nucleotideErrorRate": 10,
+      "realizedErrorCount": 10,
+      "substitutionCount": 10,
+      "insertionCount": 10,
+      "deletionCount": 10,
+      "droppedStrandCount": 10,
+      "droppedNucleotideCount": 10,
+      "inputNucleotideCount": 10,
+      "outputNucleotideCount": 10,
+      "encodedNucleotideCount": 10,
+      "encodedPayloadByteCount": 10,
+      "originalByteCount": 10,
+      "gcApplicableStrandCount": 10,
+      "gcCompliantStrandCount": 10,
+      "homopolymerCompliantStrandCount": 10,
+      "encodedStrandCount": 10,
+      "caarFixedEncodedStrandCount": 10,
+      "dnaBitEquivalentStorageOverheadPercent": 10,
+      "nucleotideExpansionFactor": 10,
+      "redundancyOverheadPercent": 10,
+      "gcCompliancePercent": 10,
+      "homopolymerCompliancePercent": 10,
+      "encodingTimeMs": 10,
+      "decodingTimeMs": 10,
+      "recoveryTimeMs": 10,
+      "heapUsedDeltaBytes": 0,
+      "rssDeltaBytes": 0,
+      "realizedErrorRate": 10,
+      "caarAdaptiveDnaBitEquivalentStorageOverheadPercent": 10,
+      "caarFixedDnaBitEquivalentStorageOverheadPercent": 10,
+      "caarAdaptiveRedundancyOverheadPercent": 10,
+      "caarFixedRedundancyOverheadPercent": 10,
+      "caarRecoveryDifference": 10,
+      "caarStorageOverheadDifferencePercent": 10,
+      "caarRedundancyOverheadDifferencePercent": 10,
+      "caarAdaptiveGcCompliancePercent": 10,
+      "caarFixedGcCompliancePercent": 10,
+      "caarAdaptiveHomopolymerCompliancePercent": 10,
+      "caarFixedHomopolymerCompliancePercent": 10,
+      "caarSelectedAdaptiveOverhead": 10,
+      "caarFixedRealizedErrorRate": 10,
+      "caarFixedRealizedErrorCount": 10,
+      "caarFixedInputNucleotideCount": 10,
+      "caarFixedOutputNucleotideCount": 10,
+      "caarFixedDroppedStrandCount": 10,
+      "caarFixedDroppedNucleotideCount": 10,
+      "caarFixedNucleotideErrorRate": 10,
+      "fixedBaselineOverhead": 10,
+      "processWideHeapUsedDeltaBytes": 10,
+      "processWideRssDeltaBytes": 10
+    },
+    "binaryMetricSampleCounts": {
+      "recoverySuccess": 10,
+      "exactFileReconstruction": 10,
+      "decodeCompletion": 10,
+      "caarAdaptiveRecoverySuccess": 10,
+      "caarFixedRecoverySuccess": 10
+    },
+    "caarAdaptiveSuccessCount": 0,
+    "caarAdaptiveRecoveryRate": 0,
+    "caarAdaptiveRecoveryWilson95": {
+      "lower": 0,
+      "upper": 0.2775327998628892,
+      "confidenceLevel": 0.95,
+      "method": "WILSON_SCORE"
+    },
+    "caarFixedSuccessCount": 9,
+    "caarFixedRecoveryRate": 0.9,
+    "caarFixedRecoveryWilson95": {
+      "lower": 0.5958499732047615,
+      "upper": 0.9821237869049271,
+      "confidenceLevel": 0.95,
+      "method": "WILSON_SCORE"
+    },
+    "caarAdaptiveOnlySuccessCount": 0,
+    "caarFixedOnlySuccessCount": 9,
+    "caarBothSuccessCount": 0,
+    "caarBothFailedCount": 1,
+    "caarPairedSuccessRateDifference": -0.9,
+    "caarPairedSuccessRateDifferenceConfidenceInterval95": null,
+    "caarPairedSuccessRateDifferenceIntervalStatus": "NOT_ESTIMATED_PAIRED_BINARY",
+    "metrics": {
+      "requestedErrorRate": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "bitErrorRate": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "bitErasureRate": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "nucleotideErrorRate": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "realizedErrorCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "substitutionCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "insertionCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "deletionCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "droppedStrandCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "droppedNucleotideCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "inputNucleotideCount": {
+        "sampleCount": 10,
+        "mean": 5120,
+        "standardDeviation": 0,
+        "minimum": 5120,
+        "maximum": 5120,
+        "median": 5120,
+        "confidenceInterval95": {
+          "lower": 5120,
+          "upper": 5120,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "outputNucleotideCount": {
+        "sampleCount": 10,
+        "mean": 5120,
+        "standardDeviation": 0,
+        "minimum": 5120,
+        "maximum": 5120,
+        "median": 5120,
+        "confidenceInterval95": {
+          "lower": 5120,
+          "upper": 5120,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodedNucleotideCount": {
+        "sampleCount": 10,
+        "mean": 5120,
+        "standardDeviation": 0,
+        "minimum": 5120,
+        "maximum": 5120,
+        "median": 5120,
+        "confidenceInterval95": {
+          "lower": 5120,
+          "upper": 5120,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodedPayloadByteCount": {
+        "sampleCount": 10,
+        "mean": 1280,
+        "standardDeviation": 0,
+        "minimum": 1280,
+        "maximum": 1280,
+        "median": 1280,
+        "confidenceInterval95": {
+          "lower": 1280,
+          "upper": 1280,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "originalByteCount": {
+        "sampleCount": 10,
+        "mean": 1091,
+        "standardDeviation": 0,
+        "minimum": 1091,
+        "maximum": 1091,
+        "median": 1091,
+        "confidenceInterval95": {
+          "lower": 1091,
+          "upper": 1091,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "gcApplicableStrandCount": {
+        "sampleCount": 10,
+        "mean": 20,
+        "standardDeviation": 0,
+        "minimum": 20,
+        "maximum": 20,
+        "median": 20,
+        "confidenceInterval95": {
+          "lower": 20,
+          "upper": 20,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "gcCompliantStrandCount": {
+        "sampleCount": 10,
+        "mean": 18.3,
+        "standardDeviation": 1.70293863659264,
+        "minimum": 15,
+        "maximum": 20,
+        "median": 18.5,
+        "confidenceInterval95": {
+          "lower": 17.081875720626176,
+          "upper": 19.518124279373826,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "homopolymerCompliantStrandCount": {
+        "sampleCount": 10,
+        "mean": 6.7,
+        "standardDeviation": 2.057506581601462,
+        "minimum": 2,
+        "maximum": 9,
+        "median": 7.5,
+        "confidenceInterval95": {
+          "lower": 5.228250714285888,
+          "upper": 8.171749285714112,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodedStrandCount": {
+        "sampleCount": 10,
+        "mean": 20,
+        "standardDeviation": 0,
+        "minimum": 20,
+        "maximum": 20,
+        "median": 20,
+        "confidenceInterval95": {
+          "lower": 20,
+          "upper": 20,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedEncodedStrandCount": {
+        "sampleCount": 10,
+        "mean": 45,
+        "standardDeviation": 0,
+        "minimum": 45,
+        "maximum": 45,
+        "median": 45,
+        "confidenceInterval95": {
+          "lower": 45,
+          "upper": 45,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "dnaBitEquivalentStorageOverheadPercent": {
+        "sampleCount": 10,
+        "mean": 17.323556370302477,
+        "standardDeviation": 3.744889033148481e-15,
+        "minimum": 17.32355637030248,
+        "maximum": 17.32355637030248,
+        "median": 17.32355637030248,
+        "confidenceInterval95": {
+          "lower": 17.323556370302473,
+          "upper": 17.32355637030248,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "nucleotideExpansionFactor": {
+        "sampleCount": 10,
+        "mean": 4.692942254812098,
+        "standardDeviation": 9.362222582871203e-16,
+        "minimum": 4.692942254812099,
+        "maximum": 4.692942254812099,
+        "median": 4.692942254812099,
+        "confidenceInterval95": {
+          "lower": 4.692942254812097,
+          "upper": 4.692942254812099,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "redundancyOverheadPercent": {
+        "sampleCount": 10,
+        "mean": 17.323556370302477,
+        "standardDeviation": 3.744889033148481e-15,
+        "minimum": 17.32355637030248,
+        "maximum": 17.32355637030248,
+        "median": 17.32355637030248,
+        "confidenceInterval95": {
+          "lower": 17.323556370302473,
+          "upper": 17.32355637030248,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "gcCompliancePercent": {
+        "sampleCount": 10,
+        "mean": 91.5,
+        "standardDeviation": 8.514693182963201,
+        "minimum": 75,
+        "maximum": 100,
+        "median": 92.5,
+        "confidenceInterval95": {
+          "lower": 85.40937860313088,
+          "upper": 97.59062139686912,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "homopolymerCompliancePercent": {
+        "sampleCount": 10,
+        "mean": 33.5,
+        "standardDeviation": 10.287532908007309,
+        "minimum": 10,
+        "maximum": 45,
+        "median": 37.5,
+        "confidenceInterval95": {
+          "lower": 26.141253571429438,
+          "upper": 40.85874642857056,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodingTimeMs": {
+        "sampleCount": 10,
+        "mean": 0.1904273,
+        "standardDeviation": 0.05549643657239024,
+        "minimum": 0.121171,
+        "maximum": 0.266579,
+        "median": 0.1984015,
+        "confidenceInterval95": {
+          "lower": 0.15073029897193008,
+          "upper": 0.2301243010280699,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "decodingTimeMs": {
+        "sampleCount": 10,
+        "mean": 0.0961308,
+        "standardDeviation": 0.056439647933384955,
+        "minimum": 0.04575,
+        "maximum": 0.208621,
+        "median": 0.069533,
+        "confidenceInterval95": {
+          "lower": 0.05575911308794086,
+          "upper": 0.13650248691205913,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "recoveryTimeMs": {
+        "sampleCount": 10,
+        "mean": 5.373871199999999,
+        "standardDeviation": 0.8293348607809888,
+        "minimum": 4.109072,
+        "maximum": 6.591435,
+        "median": 5.3526375,
+        "confidenceInterval95": {
+          "lower": 4.780641997290864,
+          "upper": 5.967100402709134,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "heapUsedDeltaBytes": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "rssDeltaBytes": {
+        "sampleCount": 0,
+        "mean": null,
+        "standardDeviation": null,
+        "minimum": null,
+        "maximum": null,
+        "median": null,
+        "confidenceInterval95": null
+      },
+      "realizedErrorRate": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptiveDnaBitEquivalentStorageOverheadPercent": {
+        "sampleCount": 10,
+        "mean": 17.323556370302477,
+        "standardDeviation": 3.744889033148481e-15,
+        "minimum": 17.32355637030248,
+        "maximum": 17.32355637030248,
+        "median": 17.32355637030248,
+        "confidenceInterval95": {
+          "lower": 17.323556370302473,
+          "upper": 17.32355637030248,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedDnaBitEquivalentStorageOverheadPercent": {
+        "sampleCount": 10,
+        "mean": 163.97800183318057,
+        "standardDeviation": 2.995911226518785e-14,
+        "minimum": 163.9780018331806,
+        "maximum": 163.9780018331806,
+        "median": 163.9780018331806,
+        "confidenceInterval95": {
+          "lower": 163.97800183318054,
+          "upper": 163.9780018331806,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptiveRedundancyOverheadPercent": {
+        "sampleCount": 10,
+        "mean": 17.323556370302477,
+        "standardDeviation": 3.744889033148481e-15,
+        "minimum": 17.32355637030248,
+        "maximum": 17.32355637030248,
+        "median": 17.32355637030248,
+        "confidenceInterval95": {
+          "lower": 17.323556370302473,
+          "upper": 17.32355637030248,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedRedundancyOverheadPercent": {
+        "sampleCount": 10,
+        "mean": 163.97800183318057,
+        "standardDeviation": 2.995911226518785e-14,
+        "minimum": 163.9780018331806,
+        "maximum": 163.9780018331806,
+        "median": 163.9780018331806,
+        "confidenceInterval95": {
+          "lower": 163.97800183318054,
+          "upper": 163.9780018331806,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarRecoveryDifference": {
+        "sampleCount": 10,
+        "mean": -0.9,
+        "standardDeviation": 0.31622776601683794,
+        "minimum": -1,
+        "maximum": 0,
+        "median": -1,
+        "confidenceInterval95": null,
+        "confidenceInterval95Status": "NOT_ESTIMATED_PAIRED_BINARY"
+      },
+      "caarStorageOverheadDifferencePercent": {
+        "sampleCount": 10,
+        "mean": -146.6544454628781,
+        "standardDeviation": 0,
+        "minimum": -146.6544454628781,
+        "maximum": -146.6544454628781,
+        "median": -146.6544454628781,
+        "confidenceInterval95": {
+          "lower": -146.6544454628781,
+          "upper": -146.6544454628781,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarRedundancyOverheadDifferencePercent": {
+        "sampleCount": 10,
+        "mean": -146.6544454628781,
+        "standardDeviation": 0,
+        "minimum": -146.6544454628781,
+        "maximum": -146.6544454628781,
+        "median": -146.6544454628781,
+        "confidenceInterval95": {
+          "lower": -146.6544454628781,
+          "upper": -146.6544454628781,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptiveGcCompliancePercent": {
+        "sampleCount": 10,
+        "mean": 91.5,
+        "standardDeviation": 8.514693182963201,
+        "minimum": 75,
+        "maximum": 100,
+        "median": 92.5,
+        "confidenceInterval95": {
+          "lower": 85.40937860313088,
+          "upper": 97.59062139686912,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedGcCompliancePercent": {
+        "sampleCount": 10,
+        "mean": 86.44444444444444,
+        "standardDeviation": 4.73726724602059,
+        "minimum": 80,
+        "maximum": 95.55555555555556,
+        "median": 85.55555555555556,
+        "confidenceInterval95": {
+          "lower": 83.05584304315953,
+          "upper": 89.83304584572936,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptiveHomopolymerCompliancePercent": {
+        "sampleCount": 10,
+        "mean": 33.5,
+        "standardDeviation": 10.287532908007309,
+        "minimum": 10,
+        "maximum": 45,
+        "median": 37.5,
+        "confidenceInterval95": {
+          "lower": 26.141253571429438,
+          "upper": 40.85874642857056,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedHomopolymerCompliancePercent": {
+        "sampleCount": 10,
+        "mean": 30.444444444444446,
+        "standardDeviation": 6.952711129041372,
+        "minimum": 22.22222222222222,
+        "maximum": 44.44444444444444,
+        "median": 30,
+        "confidenceInterval95": {
+          "lower": 25.47112006752867,
+          "upper": 35.41776882136022,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarSelectedAdaptiveOverhead": {
+        "sampleCount": 10,
+        "mean": 0.09999999999999999,
+        "standardDeviation": 1.4628472785736255e-17,
+        "minimum": 0.1,
+        "maximum": 0.1,
+        "median": 0.1,
+        "confidenceInterval95": {
+          "lower": 0.09999999999999998,
+          "upper": 0.1,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedRealizedErrorRate": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedRealizedErrorCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedInputNucleotideCount": {
+        "sampleCount": 10,
+        "mean": 11520,
+        "standardDeviation": 0,
+        "minimum": 11520,
+        "maximum": 11520,
+        "median": 11520,
+        "confidenceInterval95": {
+          "lower": 11520,
+          "upper": 11520,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedOutputNucleotideCount": {
+        "sampleCount": 10,
+        "mean": 11520,
+        "standardDeviation": 0,
+        "minimum": 11520,
+        "maximum": 11520,
+        "median": 11520,
+        "confidenceInterval95": {
+          "lower": 11520,
+          "upper": 11520,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedDroppedStrandCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedDroppedNucleotideCount": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarFixedNucleotideErrorRate": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "fixedBaselineOverhead": {
+        "sampleCount": 10,
+        "mean": 1.5,
+        "standardDeviation": 0,
+        "minimum": 1.5,
+        "maximum": 1.5,
+        "median": 1.5,
+        "confidenceInterval95": {
+          "lower": 1.5,
+          "upper": 1.5,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "processWideHeapUsedDeltaBytes": {
+        "sampleCount": 10,
+        "mean": 1438820.8,
+        "standardDeviation": 29680.758828274968,
+        "minimum": 1403328,
+        "maximum": 1485552,
+        "median": 1430484,
+        "confidenceInterval95": {
+          "lower": 1417589.9393089174,
+          "upper": 1460051.6606910827,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "processWideRssDeltaBytes": {
+        "sampleCount": 10,
+        "mean": 0,
+        "standardDeviation": 0,
+        "minimum": 0,
+        "maximum": 0,
+        "median": 0,
+        "confidenceInterval95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      }
+    },
+    "caarPairedTrialCount": 10,
+    "caarRecoveryDifference": {
+      "sampleCount": 10,
+      "mean": -0.9,
+      "standardDeviation": 0.31622776601683794,
+      "minimum": -1,
+      "maximum": 0,
+      "median": -1,
+      "confidenceInterval95": null,
+      "confidenceInterval95Status": "NOT_ESTIMATED_PAIRED_BINARY"
+    },
+    "caarStorageOverheadDifferencePercent": {
+      "sampleCount": 10,
+      "mean": -146.6544454628781,
+      "standardDeviation": 0,
+      "minimum": -146.6544454628781,
+      "maximum": -146.6544454628781,
+      "median": -146.6544454628781,
+      "confidenceInterval95": {
+        "lower": -146.6544454628781,
+        "upper": -146.6544454628781,
+        "confidenceLevel": 0.95,
+        "method": "STUDENT_T_MEAN"
+      }
+    },
+    "caarRedundancyOverheadDifferencePercent": {
+      "sampleCount": 10,
+      "mean": -146.6544454628781,
+      "standardDeviation": 0,
+      "minimum": -146.6544454628781,
+      "maximum": -146.6544454628781,
+      "median": -146.6544454628781,
+      "confidenceInterval95": {
+        "lower": -146.6544454628781,
+        "upper": -146.6544454628781,
+        "confidenceLevel": 0.95,
+        "method": "STUDENT_T_MEAN"
+      }
+    }
+  }
+]

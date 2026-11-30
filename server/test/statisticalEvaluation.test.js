@@ -187,6 +187,221 @@ test('CAAR records adaptive and fixed outcomes, fixed-channel metrics, and both 
   assert.equal(summary.metrics.caarFixedRealizedErrorCount.mean, outcome.metrics.caarFixedRealizedErrorCount);
 });
 
+test('Fountain persists bounded decoder diagnostics for complete and incomplete zero-loss decoding', () => {
+  const config = normalizeEvaluationRequest(request({
+    methods: ['BASELINE', 'FOUNTAIN'],
+    channelTypes: ['DROPOUT'],
+    errorRatesPercent: [0],
+    trialCount: 2,
+    options: { fountainSymbolSize: 64, fountainOverhead: 1.5 },
+  }));
+  const plan = buildEvaluationTrials(config, [dataset()]);
+  const originalBuffer = Buffer.from(Array.from(
+    { length: 1070 },
+    (_, index) => (index * 73 + 19) & 0xff,
+  ));
+  const fountainTrial = plan.trials.find((trial) => trial.method === 'FOUNTAIN');
+  const run = (algorithmSeed, fountainOverhead = config.options.fountainOverhead) =>
+    runAlgorithmTrial({
+      originalBuffer,
+      trial: {
+        ...fountainTrial,
+        algorithmSeed,
+        channelSeed: 1000 + algorithmSeed,
+      },
+      options: { ...config.options, fountainOverhead },
+      constraints: config.constraints,
+    });
+
+  const complete = run(1);
+  assert.equal(complete.metrics.recoverySuccess, true);
+  assert.equal(complete.recoveredSha256, complete.originalSha256);
+  assert.deepEqual(complete.metrics.fountainDecoderDiagnostics, {
+    sourceSymbolCount: 17,
+    encodedSymbolCount: 43,
+    receivedSymbolCount: 43,
+    recoveredSourceSymbolCount: 17,
+    unresolvedSourceSymbolCount: 0,
+    unresolvedSourceSymbolIndices: [],
+    unresolvedSourceSymbolIndicesTruncated: false,
+    decoderStatus: 'PEELING_RECOVERED',
+    decoderRank: null,
+    residualVariableCount: null,
+    residualEquationCount: null,
+    eliminationOperationCount: 0,
+    eliminationMemoryBytes: 0,
+    decoderCompleted: true,
+    peelingDecoderCompleted: true,
+  });
+
+  const incomplete = run(5, 0);
+  assert.equal(incomplete.metrics.recoverySuccess, false);
+  assert.equal(incomplete.metrics.decodeCompletion, false);
+  assert.equal(incomplete.metrics.realizedErrorCount, 0);
+  assert.equal(incomplete.recoveredSha256, null);
+  assert.equal(incomplete.details.fountainDecoderDiagnostics.decoderStatus, 'RANK_DEFICIENT');
+  assert.ok(incomplete.details.fountainDecoderDiagnostics.decoderRank <
+    incomplete.details.fountainDecoderDiagnostics.residualVariableCount);
+  assert.equal(incomplete.details.fountainDecoderDiagnostics.decoderCompleted, false);
+  assert.equal(incomplete.details.fountainDecoderDiagnostics.peelingDecoderCompleted, false);
+  assert.equal(incomplete.details.fountainDecoderDiagnostics.sourceSymbolCount, 17);
+  assert.equal(incomplete.details.fountainDecoderDiagnostics.encodedSymbolCount, 17);
+  assert.equal(incomplete.details.fountainDecoderDiagnostics.receivedSymbolCount, 17);
+  assert.ok(incomplete.details.fountainDecoderDiagnostics.unresolvedSourceSymbolCount > 0);
+  assert.deepEqual(
+    incomplete.metrics.fountainDecoderDiagnostics,
+    incomplete.details.fountainDecoderDiagnostics,
+  );
+});
+
+test('CAAR persists hashes and decode completion from each independent variant', () => {
+  const config = normalizeEvaluationRequest(request({
+    methods: ['BASELINE', 'CAAR'],
+    channelTypes: ['DROPOUT'],
+    errorRatesPercent: [0],
+    trialCount: 2,
+    options: {
+      fountainSymbolSize: 64,
+      fountainOverhead: 1.5,
+      caarMinimumOverhead: 0.1,
+      caarMaximumOverhead: 5,
+      caarSafetyFactor: 1.5,
+    },
+  }));
+  const trial = buildEvaluationTrials(config, [dataset()]).trials.find((item) =>
+    item.method === 'CAAR');
+  const originalBuffer = Buffer.from(Array.from(
+    { length: 1070 },
+    (_, index) => (index * 73 + 19) & 0xff,
+  ));
+  const outcome = runAlgorithmTrial({
+    originalBuffer,
+    trial: { ...trial, algorithmSeed: 1, channelSeed: 1001 },
+    options: config.options,
+    constraints: config.constraints,
+  });
+
+  assert.equal(outcome.metrics.caarAdaptiveRecoverySuccess, false);
+  assert.equal(outcome.metrics.caarAdaptiveRecoveredSha256, null);
+  assert.equal(outcome.metrics.caarAdaptiveDecodeCompletion, false);
+  assert.equal(outcome.metrics.caarFixedRecoverySuccess, true);
+  assert.equal(outcome.metrics.caarFixedRecoveredSha256, outcome.originalSha256);
+  assert.equal(outcome.metrics.caarFixedDecodeCompletion, true);
+  assert.equal(
+    outcome.details.caar.adaptive.recoveredSha256,
+    outcome.metrics.caarAdaptiveRecoveredSha256,
+  );
+  assert.equal(
+    outcome.details.caar.fixed.recoveredSha256,
+    outcome.metrics.caarFixedRecoveredSha256,
+  );
+  assert.equal(outcome.details.caar.adaptive.decoderDiagnostics.peelingDecoderCompleted, false);
+  assert.equal(outcome.details.caar.fixed.decoderDiagnostics.peelingDecoderCompleted, true);
+
+  const failedBoth = runAlgorithmTrial({
+    originalBuffer,
+    trial: { ...trial, algorithmSeed: 1, channelSeed: 1001 },
+    options: {
+      ...config.options,
+      fountainOverhead: 0,
+      caarMinimumOverhead: 0,
+      caarMaximumOverhead: 0,
+    },
+    constraints: config.constraints,
+  });
+  assert.equal(failedBoth.metrics.caarAdaptiveRecoverySuccess, false);
+  assert.equal(failedBoth.metrics.caarFixedRecoverySuccess, false);
+  assert.equal(failedBoth.metrics.caarAdaptiveRecoveredSha256, null);
+  assert.equal(failedBoth.metrics.caarFixedRecoveredSha256, null);
+  assert.equal(failedBoth.metrics.caarAdaptiveDecodeCompletion, false);
+  assert.equal(failedBoth.metrics.caarFixedDecodeCompletion, false);
+});
+
+test('paired CAAR binary summaries report discordant and concordant outcomes without t intervals', () => {
+  const cases = [
+    {
+      name: 'all adaptive failures and fixed successes',
+      pairs: [[false, true], [false, true], [false, true]],
+      counts: [0, 3, 0, 0],
+      difference: -1,
+    },
+    {
+      name: 'all fixed failures and adaptive successes',
+      pairs: [[true, false], [true, false]],
+      counts: [2, 0, 0, 0],
+      difference: 1,
+    },
+    {
+      name: 'both methods always successful',
+      pairs: [[true, true], [true, true]],
+      counts: [0, 0, 2, 0],
+      difference: 0,
+    },
+    {
+      name: 'both methods always failing',
+      pairs: [[false, false], [false, false]],
+      counts: [0, 0, 0, 2],
+      difference: 0,
+    },
+    {
+      name: 'mixed discordant and concordant pairs',
+      pairs: [[true, false], [false, true], [true, true], [false, false]],
+      counts: [1, 1, 1, 1],
+      difference: 0,
+    },
+    {
+      name: 'one-pair sample',
+      pairs: [[false, true]],
+      counts: [0, 1, 0, 0],
+      difference: -1,
+    },
+  ];
+
+  for (const testCase of cases) {
+    const trials = testCase.pairs.map(([adaptive, fixed], trialIndex) => ({
+      experimentId: 1,
+      method: 'CAAR',
+      conditionKey: 'DROPOUT:0',
+      condition: { channelType: 'DROPOUT', requestedRate: 0 },
+      trialIndex,
+      status: 'COMPLETED',
+      metrics: {
+        caarAdaptiveRecoverySuccess: adaptive,
+        caarFixedRecoverySuccess: fixed,
+        caarRecoveryDifference: Number(adaptive) - Number(fixed),
+      },
+    }));
+    const [summary] = summarizeEvaluationTrials(trials);
+
+    assert.deepEqual([
+      summary.caarAdaptiveOnlySuccessCount,
+      summary.caarFixedOnlySuccessCount,
+      summary.caarBothSuccessCount,
+      summary.caarBothFailedCount,
+    ], testCase.counts, testCase.name);
+    assert.equal(summary.caarPairedTrialCount, testCase.pairs.length, testCase.name);
+    assert.equal(summary.caarPairedSuccessRateDifference, testCase.difference, testCase.name);
+    assert.equal(summary.caarPairedSuccessRateDifferenceConfidenceInterval95, null, testCase.name);
+    assert.equal(
+      summary.caarPairedSuccessRateDifferenceIntervalStatus,
+      'NOT_ESTIMATED_PAIRED_BINARY',
+      testCase.name,
+    );
+    assert.equal(summary.caarRecoveryDifference.mean, testCase.difference, testCase.name);
+    assert.equal(summary.caarRecoveryDifference.confidenceInterval95, null, testCase.name);
+    assert.equal(
+      summary.metrics.caarRecoveryDifference.confidenceInterval95,
+      null,
+      testCase.name,
+    );
+    assert.equal(
+      summary.metrics.caarRecoveryDifference.confidenceInterval95Status,
+      'NOT_ESTIMATED_PAIRED_BINARY',
+      testCase.name,
+    );
+  }
+});
+
 test('keeps unsupported CAAR channel conditions explicitly unsupported', () => {
   const config = normalizeEvaluationRequest(request({
     methods: ['BASELINE', 'CAAR'],

@@ -1,0 +1,2439 @@
+{
+  "evaluations": {
+    "trackB-1k": "cmx1wjl6s000fojg8bvg08twx",
+    "trackB-10k": "cmx1wjld1000hojg83rimapir",
+    "trackB-100k": "cmx1wjlir000jojg80dzq6h9e"
+  },
+  "observations": [
+    {
+      "timestamp": "2026-11-29T13:56:21.305Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 119,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "PENDING",
+          "planned": 360,
+          "completed": 0,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:56:31.385Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 255,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "PENDING",
+          "planned": 360,
+          "completed": 0,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:56:41.494Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 2,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:56:51.581Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 17,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:57:01.668Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 29,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:57:11.801Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 44,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:57:21.907Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 58,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:57:31.986Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 73,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:57:42.078Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 86,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:57:52.174Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 100,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:58:02.255Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 113,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:58:12.361Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 127,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:58:22.438Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 140,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:58:32.540Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 154,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:58:42.630Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 169,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:58:52.719Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 183,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:59:02.832Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 197,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:59:12.912Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 211,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:59:23.007Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 224,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:59:33.187Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 238,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:59:43.279Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 251,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:59:53.372Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 263,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T14:00:03.480Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 275,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T14:00:13.626Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 286,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T14:00:23.740Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 298,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T14:00:33.833Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 310,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T14:00:43.928Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 320,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T14:00:54.002Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 332,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T14:01:04.237Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 344,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T14:01:14.331Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "RUNNING",
+          "planned": 360,
+          "completed": 354,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T14:01:24.420Z",
+      "evaluations": [
+        {
+          "key": "trackB-1k",
+          "publicId": "cmx1wjl6s000fojg8bvg08twx",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-10k",
+          "publicId": "cmx1wjld1000hojg83rimapir",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        },
+        {
+          "key": "trackB-100k",
+          "publicId": "cmx1wjlir000jojg80dzq6h9e",
+          "status": "COMPLETED",
+          "planned": 360,
+          "completed": 360,
+          "failed": 0,
+          "unsupported": 0,
+          "caarAdaptiveSuccessCount": null,
+          "caarAdaptiveSampleCount": null,
+          "caarFixedSuccessCount": null,
+          "caarFixedSampleCount": null
+        }
+      ]
+    }
+  ],
+  "note": "Status-poll samples use the owner list endpoint, which does not include per-method CAAR summaries; null CAAR fields in those samples mean not present in the list response. Final CAAR values below come from the completed detail/export summaries.",
+  "finalCaptureAt": "2026-11-29T14:04:54.317767+00:00",
+  "finalEvaluations": [
+    {
+      "key": "trackB-1k",
+      "publicId": "cmx1wjl6s000fojg8bvg08twx",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "attemptCounts": {
+        "1": 360
+      },
+      "conditionSummaries": [
+        {
+          "method": "BASELINE",
+          "conditionKey": "DROPOUT:0",
+          "exactReconstructionCount": 30,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 1,
+          "exactReconstructionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 30,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 1,
+          "decodeCompletionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "BASELINE",
+          "conditionKey": "DROPOUT:20",
+          "exactReconstructionCount": 24,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.8,
+          "exactReconstructionWilson95": {
+            "lower": 0.6269430358685175,
+            "upper": 0.9049489282271013,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 24,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.8,
+          "decodeCompletionWilson95": {
+            "lower": 0.6269430358685175,
+            "upper": 0.9049489282271013,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "BASELINE",
+          "conditionKey": "DROPOUT:5",
+          "exactReconstructionCount": 29,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.9666666666666667,
+          "exactReconstructionWilson95": {
+            "lower": 0.8332960900859082,
+            "upper": 0.9940914096183874,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 29,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.9666666666666667,
+          "decodeCompletionWilson95": {
+            "lower": 0.8332960900859082,
+            "upper": 0.9940914096183874,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "BASELINE",
+          "conditionKey": "DROPOUT:50",
+          "exactReconstructionCount": 16,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.5333333333333333,
+          "exactReconstructionWilson95": {
+            "lower": 0.361422996198733,
+            "upper": 0.6976761109230025,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 16,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.5333333333333333,
+          "decodeCompletionWilson95": {
+            "lower": 0.361422996198733,
+            "upper": 0.6976761109230025,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "CAAR",
+          "conditionKey": "DROPOUT:0",
+          "exactReconstructionCount": 1,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.03333333333333333,
+          "exactReconstructionWilson95": {
+            "lower": 0.005908590381612455,
+            "upper": 0.1667039099140917,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 1,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.03333333333333333,
+          "decodeCompletionWilson95": {
+            "lower": 0.005908590381612455,
+            "upper": 0.1667039099140917,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarAdaptiveSuccessCount": 1,
+          "caarAdaptiveSampleCount": 30,
+          "caarAdaptiveRate": 0.03333333333333333,
+          "caarAdaptiveWilson95": {
+            "lower": 0.005908590381612455,
+            "upper": 0.1667039099140917,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarFixedSuccessCount": 30,
+          "caarFixedSampleCount": 30,
+          "caarFixedRate": 1,
+          "caarFixedWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarPairedTrialCount": 30
+        },
+        {
+          "method": "CAAR",
+          "conditionKey": "DROPOUT:20",
+          "exactReconstructionCount": 3,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.1,
+          "exactReconstructionWilson95": {
+            "lower": 0.03459988874733419,
+            "upper": 0.2562108257918408,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 3,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.1,
+          "decodeCompletionWilson95": {
+            "lower": 0.03459988874733419,
+            "upper": 0.2562108257918408,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarAdaptiveSuccessCount": 3,
+          "caarAdaptiveSampleCount": 30,
+          "caarAdaptiveRate": 0.1,
+          "caarAdaptiveWilson95": {
+            "lower": 0.03459988874733419,
+            "upper": 0.2562108257918408,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarFixedSuccessCount": 20,
+          "caarFixedSampleCount": 30,
+          "caarFixedRate": 0.6666666666666666,
+          "caarFixedWilson95": {
+            "lower": 0.4878005164454384,
+            "upper": 0.8076950191632386,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarPairedTrialCount": 30
+        },
+        {
+          "method": "CAAR",
+          "conditionKey": "DROPOUT:5",
+          "exactReconstructionCount": 2,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.06666666666666667,
+          "exactReconstructionWilson95": {
+            "lower": 0.01847702379127038,
+            "upper": 0.2132345836261692,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 2,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.06666666666666667,
+          "decodeCompletionWilson95": {
+            "lower": 0.01847702379127038,
+            "upper": 0.2132345836261692,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarAdaptiveSuccessCount": 2,
+          "caarAdaptiveSampleCount": 30,
+          "caarAdaptiveRate": 0.06666666666666667,
+          "caarAdaptiveWilson95": {
+            "lower": 0.01847702379127038,
+            "upper": 0.2132345836261692,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarFixedSuccessCount": 29,
+          "caarFixedSampleCount": 30,
+          "caarFixedRate": 0.9666666666666667,
+          "caarFixedWilson95": {
+            "lower": 0.8332960900859082,
+            "upper": 0.9940914096183874,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarPairedTrialCount": 30
+        },
+        {
+          "method": "CAAR",
+          "conditionKey": "DROPOUT:50",
+          "exactReconstructionCount": 6,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.2,
+          "exactReconstructionWilson95": {
+            "lower": 0.0950510717728987,
+            "upper": 0.3730569641314825,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 6,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.2,
+          "decodeCompletionWilson95": {
+            "lower": 0.0950510717728987,
+            "upper": 0.3730569641314825,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarAdaptiveSuccessCount": 6,
+          "caarAdaptiveSampleCount": 30,
+          "caarAdaptiveRate": 0.2,
+          "caarAdaptiveWilson95": {
+            "lower": 0.0950510717728987,
+            "upper": 0.3730569641314825,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarFixedSuccessCount": 5,
+          "caarFixedSampleCount": 30,
+          "caarFixedRate": 0.1666666666666667,
+          "caarFixedWilson95": {
+            "lower": 0.0733654237184855,
+            "upper": 0.3356435050641603,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarPairedTrialCount": 30
+        },
+        {
+          "method": "FOUNTAIN",
+          "conditionKey": "DROPOUT:0",
+          "exactReconstructionCount": 28,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.9333333333333333,
+          "exactReconstructionWilson95": {
+            "lower": 0.7867654163738308,
+            "upper": 0.9815229762087295,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 28,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.9333333333333333,
+          "decodeCompletionWilson95": {
+            "lower": 0.7867654163738308,
+            "upper": 0.9815229762087295,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "FOUNTAIN",
+          "conditionKey": "DROPOUT:20",
+          "exactReconstructionCount": 25,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.8333333333333334,
+          "exactReconstructionWilson95": {
+            "lower": 0.6643564949358398,
+            "upper": 0.9266345762815145,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 25,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.8333333333333334,
+          "decodeCompletionWilson95": {
+            "lower": 0.6643564949358398,
+            "upper": 0.9266345762815145,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "FOUNTAIN",
+          "conditionKey": "DROPOUT:5",
+          "exactReconstructionCount": 28,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.9333333333333333,
+          "exactReconstructionWilson95": {
+            "lower": 0.7867654163738308,
+            "upper": 0.9815229762087295,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 28,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.9333333333333333,
+          "decodeCompletionWilson95": {
+            "lower": 0.7867654163738308,
+            "upper": 0.9815229762087295,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "FOUNTAIN",
+          "conditionKey": "DROPOUT:50",
+          "exactReconstructionCount": 5,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.1666666666666667,
+          "exactReconstructionWilson95": {
+            "lower": 0.0733654237184855,
+            "upper": 0.3356435050641603,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 5,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.1666666666666667,
+          "decodeCompletionWilson95": {
+            "lower": 0.0733654237184855,
+            "upper": 0.3356435050641603,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        }
+      ]
+    },
+    {
+      "key": "trackB-10k",
+      "publicId": "cmx1wjld1000hojg83rimapir",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "attemptCounts": {
+        "1": 360
+      },
+      "conditionSummaries": [
+        {
+          "method": "BASELINE",
+          "conditionKey": "DROPOUT:0",
+          "exactReconstructionCount": 30,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 1,
+          "exactReconstructionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 30,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 1,
+          "decodeCompletionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "BASELINE",
+          "conditionKey": "DROPOUT:20",
+          "exactReconstructionCount": 3,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.1,
+          "exactReconstructionWilson95": {
+            "lower": 0.03459988874733419,
+            "upper": 0.2562108257918408,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 3,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.1,
+          "decodeCompletionWilson95": {
+            "lower": 0.03459988874733419,
+            "upper": 0.2562108257918408,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "BASELINE",
+          "conditionKey": "DROPOUT:5",
+          "exactReconstructionCount": 20,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.6666666666666666,
+          "exactReconstructionWilson95": {
+            "lower": 0.4878005164454384,
+            "upper": 0.8076950191632386,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 20,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.6666666666666666,
+          "decodeCompletionWilson95": {
+            "lower": 0.4878005164454384,
+            "upper": 0.8076950191632386,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "BASELINE",
+          "conditionKey": "DROPOUT:50",
+          "exactReconstructionCount": 0,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0,
+          "exactReconstructionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 0,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0,
+          "decodeCompletionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "CAAR",
+          "conditionKey": "DROPOUT:0",
+          "exactReconstructionCount": 0,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0,
+          "exactReconstructionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 0,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0,
+          "decodeCompletionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarAdaptiveSuccessCount": 0,
+          "caarAdaptiveSampleCount": 30,
+          "caarAdaptiveRate": 0,
+          "caarAdaptiveWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarFixedSuccessCount": 30,
+          "caarFixedSampleCount": 30,
+          "caarFixedRate": 1,
+          "caarFixedWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarPairedTrialCount": 30
+        },
+        {
+          "method": "CAAR",
+          "conditionKey": "DROPOUT:20",
+          "exactReconstructionCount": 0,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0,
+          "exactReconstructionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 0,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0,
+          "decodeCompletionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarAdaptiveSuccessCount": 0,
+          "caarAdaptiveSampleCount": 30,
+          "caarAdaptiveRate": 0,
+          "caarAdaptiveWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarFixedSuccessCount": 30,
+          "caarFixedSampleCount": 30,
+          "caarFixedRate": 1,
+          "caarFixedWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarPairedTrialCount": 30
+        },
+        {
+          "method": "CAAR",
+          "conditionKey": "DROPOUT:5",
+          "exactReconstructionCount": 0,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0,
+          "exactReconstructionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 0,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0,
+          "decodeCompletionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarAdaptiveSuccessCount": 0,
+          "caarAdaptiveSampleCount": 30,
+          "caarAdaptiveRate": 0,
+          "caarAdaptiveWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarFixedSuccessCount": 30,
+          "caarFixedSampleCount": 30,
+          "caarFixedRate": 1,
+          "caarFixedWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarPairedTrialCount": 30
+        },
+        {
+          "method": "CAAR",
+          "conditionKey": "DROPOUT:50",
+          "exactReconstructionCount": 4,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.1333333333333333,
+          "exactReconstructionWilson95": {
+            "lower": 0.05309655484054746,
+            "upper": 0.296813266820363,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 4,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.1333333333333333,
+          "decodeCompletionWilson95": {
+            "lower": 0.05309655484054746,
+            "upper": 0.296813266820363,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarAdaptiveSuccessCount": 4,
+          "caarAdaptiveSampleCount": 30,
+          "caarAdaptiveRate": 0.1333333333333333,
+          "caarAdaptiveWilson95": {
+            "lower": 0.05309655484054746,
+            "upper": 0.296813266820363,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarFixedSuccessCount": 2,
+          "caarFixedSampleCount": 30,
+          "caarFixedRate": 0.06666666666666667,
+          "caarFixedWilson95": {
+            "lower": 0.01847702379127038,
+            "upper": 0.2132345836261692,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarPairedTrialCount": 30
+        },
+        {
+          "method": "FOUNTAIN",
+          "conditionKey": "DROPOUT:0",
+          "exactReconstructionCount": 30,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 1,
+          "exactReconstructionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 30,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 1,
+          "decodeCompletionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "FOUNTAIN",
+          "conditionKey": "DROPOUT:20",
+          "exactReconstructionCount": 30,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 1,
+          "exactReconstructionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 30,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 1,
+          "decodeCompletionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "FOUNTAIN",
+          "conditionKey": "DROPOUT:5",
+          "exactReconstructionCount": 30,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 1,
+          "exactReconstructionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 30,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 1,
+          "decodeCompletionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "FOUNTAIN",
+          "conditionKey": "DROPOUT:50",
+          "exactReconstructionCount": 1,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.03333333333333333,
+          "exactReconstructionWilson95": {
+            "lower": 0.005908590381612455,
+            "upper": 0.1667039099140917,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 1,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.03333333333333333,
+          "decodeCompletionWilson95": {
+            "lower": 0.005908590381612455,
+            "upper": 0.1667039099140917,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        }
+      ]
+    },
+    {
+      "key": "trackB-100k",
+      "publicId": "cmx1wjlir000jojg80dzq6h9e",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "attemptCounts": {
+        "1": 360
+      },
+      "conditionSummaries": [
+        {
+          "method": "BASELINE",
+          "conditionKey": "DROPOUT:0",
+          "exactReconstructionCount": 30,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 1,
+          "exactReconstructionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 30,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 1,
+          "decodeCompletionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "BASELINE",
+          "conditionKey": "DROPOUT:20",
+          "exactReconstructionCount": 0,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0,
+          "exactReconstructionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 0,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0,
+          "decodeCompletionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "BASELINE",
+          "conditionKey": "DROPOUT:5",
+          "exactReconstructionCount": 0,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0,
+          "exactReconstructionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 0,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0,
+          "decodeCompletionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "BASELINE",
+          "conditionKey": "DROPOUT:50",
+          "exactReconstructionCount": 0,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0,
+          "exactReconstructionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 0,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0,
+          "decodeCompletionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "CAAR",
+          "conditionKey": "DROPOUT:0",
+          "exactReconstructionCount": 0,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0,
+          "exactReconstructionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 0,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0,
+          "decodeCompletionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarAdaptiveSuccessCount": 0,
+          "caarAdaptiveSampleCount": 30,
+          "caarAdaptiveRate": 0,
+          "caarAdaptiveWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarFixedSuccessCount": 30,
+          "caarFixedSampleCount": 30,
+          "caarFixedRate": 1,
+          "caarFixedWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarPairedTrialCount": 30
+        },
+        {
+          "method": "CAAR",
+          "conditionKey": "DROPOUT:20",
+          "exactReconstructionCount": 1,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.03333333333333333,
+          "exactReconstructionWilson95": {
+            "lower": 0.005908590381612455,
+            "upper": 0.1667039099140917,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 1,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.03333333333333333,
+          "decodeCompletionWilson95": {
+            "lower": 0.005908590381612455,
+            "upper": 0.1667039099140917,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarAdaptiveSuccessCount": 1,
+          "caarAdaptiveSampleCount": 30,
+          "caarAdaptiveRate": 0.03333333333333333,
+          "caarAdaptiveWilson95": {
+            "lower": 0.005908590381612455,
+            "upper": 0.1667039099140917,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarFixedSuccessCount": 30,
+          "caarFixedSampleCount": 30,
+          "caarFixedRate": 1,
+          "caarFixedWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarPairedTrialCount": 30
+        },
+        {
+          "method": "CAAR",
+          "conditionKey": "DROPOUT:5",
+          "exactReconstructionCount": 0,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0,
+          "exactReconstructionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 0,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0,
+          "decodeCompletionWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarAdaptiveSuccessCount": 0,
+          "caarAdaptiveSampleCount": 30,
+          "caarAdaptiveRate": 0,
+          "caarAdaptiveWilson95": {
+            "lower": 0,
+            "upper": 0.1135133931739688,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarFixedSuccessCount": 30,
+          "caarFixedSampleCount": 30,
+          "caarFixedRate": 1,
+          "caarFixedWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarPairedTrialCount": 30
+        },
+        {
+          "method": "CAAR",
+          "conditionKey": "DROPOUT:50",
+          "exactReconstructionCount": 28,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.9333333333333333,
+          "exactReconstructionWilson95": {
+            "lower": 0.7867654163738308,
+            "upper": 0.9815229762087295,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 28,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.9333333333333333,
+          "decodeCompletionWilson95": {
+            "lower": 0.7867654163738308,
+            "upper": 0.9815229762087295,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarAdaptiveSuccessCount": 28,
+          "caarAdaptiveSampleCount": 30,
+          "caarAdaptiveRate": 0.9333333333333333,
+          "caarAdaptiveWilson95": {
+            "lower": 0.7867654163738308,
+            "upper": 0.9815229762087295,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarFixedSuccessCount": 22,
+          "caarFixedSampleCount": 30,
+          "caarFixedRate": 0.7333333333333333,
+          "caarFixedWilson95": {
+            "lower": 0.555520383048111,
+            "upper": 0.8581733668040368,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "caarPairedTrialCount": 30
+        },
+        {
+          "method": "FOUNTAIN",
+          "conditionKey": "DROPOUT:0",
+          "exactReconstructionCount": 30,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 1,
+          "exactReconstructionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 30,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 1,
+          "decodeCompletionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "FOUNTAIN",
+          "conditionKey": "DROPOUT:20",
+          "exactReconstructionCount": 30,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 1,
+          "exactReconstructionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 30,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 1,
+          "decodeCompletionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "FOUNTAIN",
+          "conditionKey": "DROPOUT:5",
+          "exactReconstructionCount": 30,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 1,
+          "exactReconstructionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 30,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 1,
+          "decodeCompletionWilson95": {
+            "lower": 0.8864866068260312,
+            "upper": 0.9999999999999999,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        },
+        {
+          "method": "FOUNTAIN",
+          "conditionKey": "DROPOUT:50",
+          "exactReconstructionCount": 18,
+          "exactReconstructionSampleCount": 30,
+          "exactReconstructionRate": 0.6,
+          "exactReconstructionWilson95": {
+            "lower": 0.4232036025332248,
+            "upper": 0.7540937188319815,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          },
+          "decodeCompletionCount": 18,
+          "decodeCompletionSampleCount": 30,
+          "decodeCompletionRate": 0.6,
+          "decodeCompletionWilson95": {
+            "lower": 0.4232036025332248,
+            "upper": 0.7540937188319815,
+            "method": "WILSON_SCORE",
+            "confidenceLevel": 0.95
+          }
+        }
+      ]
+    }
+  ]
+}

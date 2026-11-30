@@ -14,6 +14,36 @@ const {
   processNextEvaluationTrial,
 } = require('../src/research/algorithmRunner');
 
+function parseCsv(csv) {
+  const rows = csv.split('\r\n').map((line) => {
+    const values = [];
+    let value = '';
+    let quoted = false;
+    for (let index = 0; index < line.length; index += 1) {
+      const character = line[index];
+      if (character === '"') {
+        if (quoted && line[index + 1] === '"') {
+          value += '"';
+          index += 1;
+        } else {
+          quoted = !quoted;
+        }
+      } else if (character === ',' && !quoted) {
+        values.push(value);
+        value = '';
+      } else {
+        value += character;
+      }
+    }
+    values.push(value);
+    return values;
+  });
+  const [headers, ...dataRows] = rows;
+  return dataRows.map((values) => Object.fromEntries(
+    headers.map((header, index) => [header, values[index]]),
+  ));
+}
+
 async function waitForAlgorithmRun(publicId, runId, cookie) {
   const deadline = Date.now() + 10000;
   while (Date.now() < deadline) {
@@ -379,9 +409,11 @@ test('owner can run, persist and download verified correction results', async ()
       });
     assert.equal(fountainQueued.status, 202);
     assert.equal(await processNextAlgorithmRun(prisma), true);
-    const fountainResult = await supertest(app)
-      .get(`/api/research/experiments/${publicId}/algorithm-runs/${fountainQueued.body.algorithmRun.id}`)
-      .set('Cookie', cookie);
+      const fountainResult = await waitForAlgorithmRun(
+        publicId,
+        fountainQueued.body.algorithmRun.id,
+        cookie,
+      );
     const fountain = { body: fountainResult.body };
     assert.equal(fountainResult.status, 200);
     assert.equal(fountain.body.algorithmRun.success, true);
@@ -402,9 +434,11 @@ test('owner can run, persist and download verified correction results', async ()
       });
     assert.equal(caarQueued.status, 202);
     assert.equal(await processNextAlgorithmRun(prisma), true);
-    const caarResult = await supertest(app)
-      .get(`/api/research/experiments/${publicId}/algorithm-runs/${caarQueued.body.algorithmRun.id}`)
-      .set('Cookie', cookie);
+      const caarResult = await waitForAlgorithmRun(
+        publicId,
+        caarQueued.body.algorithmRun.id,
+        cookie,
+      );
     const caar = { body: caarResult.body };
     assert.equal(caarResult.status, 200);
     assert.equal(caar.body.algorithmRun.algorithmName, 'CAAR_ADAPTIVE_REDUNDANCY');
@@ -629,13 +663,60 @@ test('owner can estimate, run, inspect and export a paired statistical evaluatio
     assert.ok(caarTrials.every((trial) =>
       typeof trial.metrics.caarAdaptiveRecoverySuccess === 'boolean' &&
       typeof trial.metrics.caarFixedRecoverySuccess === 'boolean' &&
+      typeof trial.metrics.caarAdaptiveDecodeCompletion === 'boolean' &&
+      typeof trial.metrics.caarFixedDecodeCompletion === 'boolean' &&
+      (trial.metrics.caarAdaptiveRecoverySuccess
+        ? trial.metrics.caarAdaptiveRecoveredSha256 === trial.originalSha256
+        : trial.metrics.caarAdaptiveRecoveredSha256 === null) &&
+      (trial.metrics.caarFixedRecoverySuccess
+        ? trial.metrics.caarFixedRecoveredSha256 === trial.originalSha256
+        : trial.metrics.caarFixedRecoveredSha256 === null) &&
+      trial.metrics.caarAdaptiveRecoveredSha256 ===
+        trial.details.caar.adaptive.recoveredSha256 &&
+      trial.metrics.caarFixedRecoveredSha256 ===
+        trial.details.caar.fixed.recoveredSha256 &&
+      typeof trial.metrics.caarAdaptiveDecoderDiagnostics.peelingDecoderCompleted === 'boolean' &&
+      typeof trial.metrics.caarFixedDecoderDiagnostics.peelingDecoderCompleted === 'boolean' &&
+      typeof trial.metrics.caarAdaptiveDecoderDiagnostics.decoderStatus === 'string' &&
+      typeof trial.metrics.caarFixedDecoderDiagnostics.decoderStatus === 'string' &&
       typeof trial.metrics.caarFixedRealizedErrorCount === 'number' &&
       trial.details.caar.adaptive.preChannelConstraintMetrics.encodedStrandCount > 0 &&
       trial.details.caar.fixed.preChannelConstraintMetrics.encodedStrandCount > 0));
+    const fountainTrials = trials.filter((trial) => trial.method === 'FOUNTAIN');
+    assert.ok(fountainTrials.every((trial) => {
+      const diagnostics = trial.metrics.fountainDecoderDiagnostics;
+      return diagnostics.sourceSymbolCount > 0 &&
+        diagnostics.encodedSymbolCount >= diagnostics.sourceSymbolCount &&
+        diagnostics.receivedSymbolCount + trial.metrics.droppedStrandCount ===
+          diagnostics.encodedSymbolCount &&
+        diagnostics.unresolvedSourceSymbolCount ===
+          diagnostics.sourceSymbolCount - diagnostics.recoveredSourceSymbolCount &&
+        typeof diagnostics.decoderStatus === 'string' &&
+        typeof diagnostics.decoderCompleted === 'boolean' &&
+        typeof diagnostics.eliminationOperationCount === 'number' &&
+        diagnostics.decoderCompleted === trial.metrics.decodeCompletion &&
+        JSON.stringify(diagnostics) === JSON.stringify(trial.details.fountainDecoderDiagnostics);
+    }));
     const dropoutZeroCaarSummary = details.body.evaluation.summary.find((summary) =>
       summary.method === 'CAAR' && summary.conditionKey === 'DROPOUT:0');
     const dropoutZeroCaarTrials = caarTrials.filter((trial) => trial.conditionKey === 'DROPOUT:0');
     assert.equal(dropoutZeroCaarSummary.caarPairedTrialCount, 2);
+    assert.equal(
+      dropoutZeroCaarSummary.caarAdaptiveOnlySuccessCount +
+        dropoutZeroCaarSummary.caarFixedOnlySuccessCount +
+        dropoutZeroCaarSummary.caarBothSuccessCount +
+        dropoutZeroCaarSummary.caarBothFailedCount,
+      2,
+    );
+    assert.equal(
+      dropoutZeroCaarSummary.caarPairedSuccessRateDifferenceConfidenceInterval95,
+      null,
+    );
+    assert.equal(
+      dropoutZeroCaarSummary.caarPairedSuccessRateDifferenceIntervalStatus,
+      'NOT_ESTIMATED_PAIRED_BINARY',
+    );
+    assert.equal(dropoutZeroCaarSummary.metrics.caarRecoveryDifference.confidenceInterval95, null);
     assert.equal(
       dropoutZeroCaarSummary.caarAdaptiveRecoveryRate,
       dropoutZeroCaarTrials.filter((trial) => trial.metrics.caarAdaptiveRecoverySuccess).length / 2,
@@ -661,6 +742,13 @@ test('owner can estimate, run, inspect and export a paired statistical evaluatio
     assert.match(rawCsv.text, /trialConfigurationJson/);
     assert.match(rawCsv.text, /masterSeed,channelSeed,algorithmSeed/);
     assert.match(rawCsv.text, /realizedErrorCount,realizedErrorRate/);
+    assert.match(rawCsv.text, /caarAdaptiveRecoveredSha256,caarAdaptiveDecodeCompletion/);
+    assert.match(rawCsv.text, /caarFixedRecoveredSha256,caarFixedDecodeCompletion/);
+    assert.match(rawCsv.text, /fountainDecoderDiagnosticsJson/);
+    assert.match(rawCsv.text, /decoderStatus/);
+    assert.match(rawCsv.text, /eliminationOperationCount/);
+    assert.match(rawCsv.text, /caarAdaptiveDecoderDiagnosticsJson/);
+    assert.match(rawCsv.text, /caarFixedDecoderDiagnosticsJson/);
     assert.match(rawCsv.text, /""methods""/);
     assert.match(rawCsv.text, new RegExp(uploadedExperiment.uploadedFile.sha256));
     assert.equal(rawCsv.text.split('\r\n').length, 17);
@@ -675,6 +763,13 @@ test('owner can estimate, run, inspect and export a paired statistical evaluatio
     assert.match(summaryCsv.text, /caarAdaptiveSuccessCount/);
     assert.match(summaryCsv.text, /caarFixedSuccessCount/);
     assert.match(summaryCsv.text, /caarPairedTrialCount/);
+    assert.match(summaryCsv.text, /caarAdaptiveOnlySuccessCount/);
+    assert.match(summaryCsv.text, /caarFixedOnlySuccessCount/);
+    assert.match(summaryCsv.text, /caarBothSuccessCount/);
+    assert.match(summaryCsv.text, /caarBothFailedCount/);
+    assert.match(summaryCsv.text, /caarPairedSuccessRateDifferenceCI95Status/);
+    assert.match(summaryCsv.text, /NOT_ESTIMATED_PAIRED_BINARY/);
+    assert.match(summaryCsv.text, /confidenceInterval95Status/);
     assert.match(summaryCsv.text, /realizedErrorRateMean/);
 
     const jsonExport = await supertest(app)
@@ -683,6 +778,54 @@ test('owner can estimate, run, inspect and export a paired statistical evaluatio
     assert.equal(jsonExport.status, 200);
     assert.equal(jsonExport.body.evaluation.trials.length, 16);
     assert.equal(jsonExport.body.summary.length, 8);
+    const exportedCaarTrial = jsonExport.body.evaluation.trials.find((trial) =>
+      trial.method === 'CAAR');
+    assert.ok(Object.hasOwn(exportedCaarTrial, 'recoveredSha256'));
+    assert.equal(
+      exportedCaarTrial.metrics.caarAdaptiveRecoveredSha256,
+      exportedCaarTrial.details.caar.adaptive.recoveredSha256,
+    );
+    assert.equal(
+      exportedCaarTrial.recoveredSha256,
+      exportedCaarTrial.metrics.caarAdaptiveRecoveredSha256,
+    );
+    assert.equal(
+      exportedCaarTrial.metrics.caarFixedRecoveredSha256,
+      exportedCaarTrial.details.caar.fixed.recoveredSha256,
+    );
+    const exportedFountainTrial = jsonExport.body.evaluation.trials.find((trial) =>
+      trial.method === 'FOUNTAIN');
+    assert.equal(
+      exportedFountainTrial.metrics.fountainDecoderDiagnostics.unresolvedSourceSymbolCount,
+      exportedFountainTrial.details.fountainDecoderDiagnostics.unresolvedSourceSymbolCount,
+    );
+    assert.deepEqual(
+      exportedFountainTrial.metrics.fountainDecoderDiagnostics,
+      exportedFountainTrial.details.fountainDecoderDiagnostics,
+    );
+    assert.equal(
+      typeof exportedFountainTrial.details.fountainDecoderDiagnostics.decoderStatus,
+      'string',
+    );
+    const csvTrials = parseCsv(rawCsv.text);
+    const caarCsvTrial = csvTrials.find((trial) => trial.method === 'CAAR');
+    assert.deepEqual(JSON.parse(caarCsvTrial.metricsJson), exportedCaarTrial.metrics);
+    assert.deepEqual(JSON.parse(caarCsvTrial.detailsJson), exportedCaarTrial.details);
+    assert.equal(
+      caarCsvTrial.caarAdaptiveRecoveredSha256,
+      exportedCaarTrial.metrics.caarAdaptiveRecoveredSha256 ?? '',
+    );
+    assert.equal(
+      caarCsvTrial.caarFixedRecoveredSha256,
+      exportedCaarTrial.metrics.caarFixedRecoveredSha256 ?? '',
+    );
+    const fountainCsvTrial = csvTrials.find((trial) => trial.method === 'FOUNTAIN');
+    assert.deepEqual(JSON.parse(fountainCsvTrial.metricsJson), exportedFountainTrial.metrics);
+    assert.deepEqual(JSON.parse(fountainCsvTrial.detailsJson), exportedFountainTrial.details);
+    assert.deepEqual(
+      JSON.parse(fountainCsvTrial.fountainDecoderDiagnosticsJson),
+      exportedFountainTrial.metrics.fountainDecoderDiagnostics,
+    );
 
     outsider = await prisma.user.create({
       data: {

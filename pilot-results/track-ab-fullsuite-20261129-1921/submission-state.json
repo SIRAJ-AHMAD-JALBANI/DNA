@@ -1,0 +1,252 @@
+{
+  "startedAt": "2026-11-29T14:28:51.069Z",
+  "evaluations": [
+    {
+      "key": "track-a-txt",
+      "status": "CREATED",
+      "evaluationPublicId": "cmx1xpyhq000d33q1kxirnfyy",
+      "evaluationStatus": "PENDING",
+      "plannedTrialCount": 720,
+      "unsupportedCount": 0,
+      "persistedTrialRows": 720,
+      "createdAt": "2026-11-29T14:29:10.074Z",
+      "note": "Recorded from read-only database inspection after API response status-label expectation mismatch.",
+      "persistedConfiguration": {
+        "methods": [
+          "BASELINE",
+          "REED_SOLOMON"
+        ],
+        "options": {
+          "caarSafetyFactor": 1.5,
+          "fountainOverhead": 1.5,
+          "fountainSymbolSize": 64,
+          "caarMaximumOverhead": 5,
+          "caarMinimumOverhead": 0.1,
+          "reedSolomonParityLength": 16
+        },
+        "conditions": [
+          {
+            "label": "substitution 0%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:0",
+            "requestedRate": 0,
+            "requestedRatePercent": 0
+          },
+          {
+            "label": "substitution 0.25%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:0.25",
+            "requestedRate": 0.0025,
+            "requestedRatePercent": 0.25
+          },
+          {
+            "label": "substitution 1%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:1",
+            "requestedRate": 0.01,
+            "requestedRatePercent": 1
+          },
+          {
+            "label": "substitution 5%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:5",
+            "requestedRate": 0.05,
+            "requestedRatePercent": 5
+          }
+        ],
+        "masterSeed": 20261129,
+        "trialCount": 30,
+        "constraints": {
+          "maxGcPercent": 60,
+          "minGcPercent": 40,
+          "maxHomopolymerLength": 3
+        },
+        "experimentPublicIds": [
+          "cmx1xnwrt000133q11ajfvd7a",
+          "cmx1xnwta000533q1k2n5hi59",
+          "cmx1xnwuq000933q1w6wxz6ll"
+        ]
+      },
+      "persistedWorkload": {
+        "methodCount": 2,
+        "datasetCount": 3,
+        "conditionCount": 4,
+        "plannedTrialCount": 720,
+        "trialsPerCondition": 30,
+        "maximumInputMiBRead": 26.015625,
+        "maximumInputBytesRead": 27279360,
+        "unsupportedTrialCount": 0
+      }
+    },
+    {
+      "key": "track-a-csv",
+      "status": "CREATED",
+      "estimatedAt": "2026-11-29T14:29:32.040Z",
+      "estimate": {
+        "configuration": {
+          "experimentPublicIds": [
+            "cmx1xnwsl000333q1df8xjw5x",
+            "cmx1xnwtv000733q155ewsmk3",
+            "cmx1xnwvq000b33q1ehnvjnsh"
+          ],
+          "methods": [
+            "BASELINE",
+            "REED_SOLOMON"
+          ],
+          "conditions": [
+            {
+              "conditionKey": "SUBSTITUTION:0",
+              "channelType": "SUBSTITUTION",
+              "requestedRate": 0,
+              "requestedRatePercent": 0,
+              "label": "substitution 0%"
+            },
+            {
+              "conditionKey": "SUBSTITUTION:0.25",
+              "channelType": "SUBSTITUTION",
+              "requestedRate": 0.0025,
+              "requestedRatePercent": 0.25,
+              "label": "substitution 0.25%"
+            },
+            {
+              "conditionKey": "SUBSTITUTION:1",
+              "channelType": "SUBSTITUTION",
+              "requestedRate": 0.01,
+              "requestedRatePercent": 1,
+              "label": "substitution 1%"
+            },
+            {
+              "conditionKey": "SUBSTITUTION:5",
+              "channelType": "SUBSTITUTION",
+              "requestedRate": 0.05,
+              "requestedRatePercent": 5,
+              "label": "substitution 5%"
+            }
+          ],
+          "trialCount": 30,
+          "masterSeed": 20261129,
+          "options": {
+            "reedSolomonParityLength": 16,
+            "fountainSymbolSize": 64,
+            "fountainOverhead": 1.5,
+            "caarMinimumOverhead": 0.1,
+            "caarMaximumOverhead": 5,
+            "caarSafetyFactor": 1.5
+          },
+          "constraints": {
+            "minGcPercent": 40,
+            "maxGcPercent": 60,
+            "maxHomopolymerLength": 3
+          }
+        },
+        "workload": {
+          "datasetCount": 3,
+          "methodCount": 2,
+          "conditionCount": 4,
+          "trialsPerCondition": 30,
+          "plannedTrialCount": 720,
+          "unsupportedTrialCount": 0,
+          "maximumInputBytesRead": 27279360,
+          "maximumInputMiBRead": 26.015625
+        }
+      },
+      "createdAt": "2026-11-29T14:29:32.391Z",
+      "evaluationPublicId": "cmx1xqtnl000f33q1o7t9k8m4",
+      "evaluationStatus": "PENDING",
+      "plannedTrialCount": 720,
+      "unsupportedCount": 0,
+      "persistedTrialRows": 720,
+      "persistedConfiguration": {
+        "methods": [
+          "BASELINE",
+          "REED_SOLOMON"
+        ],
+        "options": {
+          "caarSafetyFactor": 1.5,
+          "fountainOverhead": 1.5,
+          "fountainSymbolSize": 64,
+          "caarMaximumOverhead": 5,
+          "caarMinimumOverhead": 0.1,
+          "reedSolomonParityLength": 16
+        },
+        "conditions": [
+          {
+            "label": "substitution 0%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:0",
+            "requestedRate": 0,
+            "requestedRatePercent": 0
+          },
+          {
+            "label": "substitution 0.25%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:0.25",
+            "requestedRate": 0.0025,
+            "requestedRatePercent": 0.25
+          },
+          {
+            "label": "substitution 1%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:1",
+            "requestedRate": 0.01,
+            "requestedRatePercent": 1
+          },
+          {
+            "label": "substitution 5%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:5",
+            "requestedRate": 0.05,
+            "requestedRatePercent": 5
+          }
+        ],
+        "masterSeed": 20261129,
+        "trialCount": 30,
+        "constraints": {
+          "maxGcPercent": 60,
+          "minGcPercent": 40,
+          "maxHomopolymerLength": 3
+        },
+        "experimentPublicIds": [
+          "cmx1xnwsl000333q1df8xjw5x",
+          "cmx1xnwtv000733q155ewsmk3",
+          "cmx1xnwvq000b33q1ehnvjnsh"
+        ]
+      },
+      "persistedWorkload": {
+        "methodCount": 2,
+        "datasetCount": 3,
+        "conditionCount": 4,
+        "plannedTrialCount": 720,
+        "trialsPerCondition": 30,
+        "maximumInputMiBRead": 26.015625,
+        "maximumInputBytesRead": 27279360,
+        "unsupportedTrialCount": 0
+      }
+    },
+    {
+      "key": "track-b-txt-1k",
+      "status": "PENDING"
+    },
+    {
+      "key": "track-b-csv-1k",
+      "status": "PENDING"
+    },
+    {
+      "key": "track-b-txt-10k",
+      "status": "PENDING"
+    },
+    {
+      "key": "track-b-csv-10k",
+      "status": "PENDING"
+    },
+    {
+      "key": "track-b-txt-100k",
+      "status": "PENDING"
+    },
+    {
+      "key": "track-b-csv-100k",
+      "status": "PENDING"
+    }
+  ],
+  "note": "Only exact preflighted requests are created; estimate rate limit is observed."
+}

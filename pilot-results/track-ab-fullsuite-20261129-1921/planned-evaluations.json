@@ -1,0 +1,490 @@
+{
+  "createdAt": "2026-11-29T14:28:00.844Z",
+  "evaluationLimitPer15Minutes": 5,
+  "plannedEvaluationCount": 8,
+  "totalPlannedTrialRows": 3600,
+  "plans": [
+    {
+      "key": "track-a-txt",
+      "track": "A",
+      "datasets": [
+        {
+          "path": "txt-1k.txt",
+          "format": "TXT",
+          "sizeBytes": 1024,
+          "sha256": "636c6af19ce7b59b468dbe30c14656dece1c7c7739727e7d2aa5b936f55fcdef",
+          "experimentPublicId": "cmx1xnwrt000133q11ajfvd7a",
+          "status": "PENDING"
+        },
+        {
+          "path": "txt-10k.txt",
+          "format": "TXT",
+          "sizeBytes": 10240,
+          "sha256": "7905c6bc91973ed570b7869c6cbbc6f5b6fb8640421b7d362f23bc5472ae7e32",
+          "experimentPublicId": "cmx1xnwta000533q1k2n5hi59",
+          "status": "PENDING"
+        },
+        {
+          "path": "txt-100k.txt",
+          "format": "TXT",
+          "sizeBytes": 102400,
+          "sha256": "2b26e1a31f824343bf2085a139caf0119e339e09c93d31e53e942cf4316579ab",
+          "experimentPublicId": "cmx1xnwuq000933q1w6wxz6ll",
+          "status": "PENDING"
+        }
+      ],
+      "request": {
+        "experimentPublicIds": [
+          "cmx1xnwrt000133q11ajfvd7a",
+          "cmx1xnwta000533q1k2n5hi59",
+          "cmx1xnwuq000933q1w6wxz6ll"
+        ],
+        "methods": [
+          "BASELINE",
+          "REED_SOLOMON"
+        ],
+        "channelTypes": [
+          "SUBSTITUTION"
+        ],
+        "errorRatesPercent": [
+          0,
+          0.25,
+          1,
+          5
+        ],
+        "trialCount": 30,
+        "seed": 20261129,
+        "options": {
+          "reedSolomonParityLength": 16,
+          "fountainSymbolSize": 64,
+          "fountainOverhead": 1.5,
+          "caarMinimumOverhead": 0.1,
+          "caarMaximumOverhead": 5,
+          "caarSafetyFactor": 1.5
+        },
+        "constraints": {
+          "minGcPercent": 40,
+          "maxGcPercent": 60,
+          "maxHomopolymerLength": 3
+        }
+      },
+      "expected": {
+        "plannedTrialCount": 720,
+        "unsupportedTrialCount": 0,
+        "datasetCount": 3,
+        "methodCount": 2,
+        "conditionCount": 4,
+        "trialsPerCondition": 30
+      }
+    },
+    {
+      "key": "track-a-csv",
+      "track": "A",
+      "datasets": [
+        {
+          "path": "csv-1k.csv",
+          "format": "CSV",
+          "sizeBytes": 1024,
+          "sha256": "511e497bd49c30e2f772c0c71a918c05b27321d1d91200089e1991e40960404e",
+          "experimentPublicId": "cmx1xnwsl000333q1df8xjw5x",
+          "status": "PENDING"
+        },
+        {
+          "path": "csv-10k.csv",
+          "format": "CSV",
+          "sizeBytes": 10240,
+          "sha256": "cdbb7ab88d876b7a401afa6059471b84ce077a2acb154a35c59850d2e982a9d3",
+          "experimentPublicId": "cmx1xnwtv000733q155ewsmk3",
+          "status": "PENDING"
+        },
+        {
+          "path": "csv-100k.csv",
+          "format": "CSV",
+          "sizeBytes": 102400,
+          "sha256": "04883f50c78708d0b04ff89194eebab0a318fed9a552d243ed14d1f1bf6b3350",
+          "experimentPublicId": "cmx1xnwvq000b33q1ehnvjnsh",
+          "status": "PENDING"
+        }
+      ],
+      "request": {
+        "experimentPublicIds": [
+          "cmx1xnwsl000333q1df8xjw5x",
+          "cmx1xnwtv000733q155ewsmk3",
+          "cmx1xnwvq000b33q1ehnvjnsh"
+        ],
+        "methods": [
+          "BASELINE",
+          "REED_SOLOMON"
+        ],
+        "channelTypes": [
+          "SUBSTITUTION"
+        ],
+        "errorRatesPercent": [
+          0,
+          0.25,
+          1,
+          5
+        ],
+        "trialCount": 30,
+        "seed": 20261129,
+        "options": {
+          "reedSolomonParityLength": 16,
+          "fountainSymbolSize": 64,
+          "fountainOverhead": 1.5,
+          "caarMinimumOverhead": 0.1,
+          "caarMaximumOverhead": 5,
+          "caarSafetyFactor": 1.5
+        },
+        "constraints": {
+          "minGcPercent": 40,
+          "maxGcPercent": 60,
+          "maxHomopolymerLength": 3
+        }
+      },
+      "expected": {
+        "plannedTrialCount": 720,
+        "unsupportedTrialCount": 0,
+        "datasetCount": 3,
+        "methodCount": 2,
+        "conditionCount": 4,
+        "trialsPerCondition": 30
+      }
+    },
+    {
+      "key": "track-b-txt-1k",
+      "track": "B",
+      "datasets": [
+        {
+          "path": "txt-1k.txt",
+          "format": "TXT",
+          "sizeBytes": 1024,
+          "sha256": "636c6af19ce7b59b468dbe30c14656dece1c7c7739727e7d2aa5b936f55fcdef",
+          "experimentPublicId": "cmx1xnwrt000133q11ajfvd7a",
+          "status": "PENDING"
+        }
+      ],
+      "request": {
+        "experimentPublicIds": [
+          "cmx1xnwrt000133q11ajfvd7a"
+        ],
+        "methods": [
+          "BASELINE",
+          "FOUNTAIN",
+          "CAAR"
+        ],
+        "channelTypes": [
+          "DROPOUT"
+        ],
+        "errorRatesPercent": [
+          0,
+          5,
+          20,
+          50
+        ],
+        "trialCount": 30,
+        "seed": 20261129,
+        "options": {
+          "reedSolomonParityLength": 16,
+          "fountainSymbolSize": 64,
+          "fountainOverhead": 1.5,
+          "caarMinimumOverhead": 0.1,
+          "caarMaximumOverhead": 5,
+          "caarSafetyFactor": 1.5
+        },
+        "constraints": {
+          "minGcPercent": 40,
+          "maxGcPercent": 60,
+          "maxHomopolymerLength": 3
+        }
+      },
+      "expected": {
+        "plannedTrialCount": 360,
+        "unsupportedTrialCount": 0,
+        "datasetCount": 1,
+        "methodCount": 3,
+        "conditionCount": 4,
+        "trialsPerCondition": 30
+      }
+    },
+    {
+      "key": "track-b-csv-1k",
+      "track": "B",
+      "datasets": [
+        {
+          "path": "csv-1k.csv",
+          "format": "CSV",
+          "sizeBytes": 1024,
+          "sha256": "511e497bd49c30e2f772c0c71a918c05b27321d1d91200089e1991e40960404e",
+          "experimentPublicId": "cmx1xnwsl000333q1df8xjw5x",
+          "status": "PENDING"
+        }
+      ],
+      "request": {
+        "experimentPublicIds": [
+          "cmx1xnwsl000333q1df8xjw5x"
+        ],
+        "methods": [
+          "BASELINE",
+          "FOUNTAIN",
+          "CAAR"
+        ],
+        "channelTypes": [
+          "DROPOUT"
+        ],
+        "errorRatesPercent": [
+          0,
+          5,
+          20,
+          50
+        ],
+        "trialCount": 30,
+        "seed": 20261129,
+        "options": {
+          "reedSolomonParityLength": 16,
+          "fountainSymbolSize": 64,
+          "fountainOverhead": 1.5,
+          "caarMinimumOverhead": 0.1,
+          "caarMaximumOverhead": 5,
+          "caarSafetyFactor": 1.5
+        },
+        "constraints": {
+          "minGcPercent": 40,
+          "maxGcPercent": 60,
+          "maxHomopolymerLength": 3
+        }
+      },
+      "expected": {
+        "plannedTrialCount": 360,
+        "unsupportedTrialCount": 0,
+        "datasetCount": 1,
+        "methodCount": 3,
+        "conditionCount": 4,
+        "trialsPerCondition": 30
+      }
+    },
+    {
+      "key": "track-b-txt-10k",
+      "track": "B",
+      "datasets": [
+        {
+          "path": "txt-10k.txt",
+          "format": "TXT",
+          "sizeBytes": 10240,
+          "sha256": "7905c6bc91973ed570b7869c6cbbc6f5b6fb8640421b7d362f23bc5472ae7e32",
+          "experimentPublicId": "cmx1xnwta000533q1k2n5hi59",
+          "status": "PENDING"
+        }
+      ],
+      "request": {
+        "experimentPublicIds": [
+          "cmx1xnwta000533q1k2n5hi59"
+        ],
+        "methods": [
+          "BASELINE",
+          "FOUNTAIN",
+          "CAAR"
+        ],
+        "channelTypes": [
+          "DROPOUT"
+        ],
+        "errorRatesPercent": [
+          0,
+          5,
+          20,
+          50
+        ],
+        "trialCount": 30,
+        "seed": 20261129,
+        "options": {
+          "reedSolomonParityLength": 16,
+          "fountainSymbolSize": 64,
+          "fountainOverhead": 1.5,
+          "caarMinimumOverhead": 0.1,
+          "caarMaximumOverhead": 5,
+          "caarSafetyFactor": 1.5
+        },
+        "constraints": {
+          "minGcPercent": 40,
+          "maxGcPercent": 60,
+          "maxHomopolymerLength": 3
+        }
+      },
+      "expected": {
+        "plannedTrialCount": 360,
+        "unsupportedTrialCount": 0,
+        "datasetCount": 1,
+        "methodCount": 3,
+        "conditionCount": 4,
+        "trialsPerCondition": 30
+      }
+    },
+    {
+      "key": "track-b-csv-10k",
+      "track": "B",
+      "datasets": [
+        {
+          "path": "csv-10k.csv",
+          "format": "CSV",
+          "sizeBytes": 10240,
+          "sha256": "cdbb7ab88d876b7a401afa6059471b84ce077a2acb154a35c59850d2e982a9d3",
+          "experimentPublicId": "cmx1xnwtv000733q155ewsmk3",
+          "status": "PENDING"
+        }
+      ],
+      "request": {
+        "experimentPublicIds": [
+          "cmx1xnwtv000733q155ewsmk3"
+        ],
+        "methods": [
+          "BASELINE",
+          "FOUNTAIN",
+          "CAAR"
+        ],
+        "channelTypes": [
+          "DROPOUT"
+        ],
+        "errorRatesPercent": [
+          0,
+          5,
+          20,
+          50
+        ],
+        "trialCount": 30,
+        "seed": 20261129,
+        "options": {
+          "reedSolomonParityLength": 16,
+          "fountainSymbolSize": 64,
+          "fountainOverhead": 1.5,
+          "caarMinimumOverhead": 0.1,
+          "caarMaximumOverhead": 5,
+          "caarSafetyFactor": 1.5
+        },
+        "constraints": {
+          "minGcPercent": 40,
+          "maxGcPercent": 60,
+          "maxHomopolymerLength": 3
+        }
+      },
+      "expected": {
+        "plannedTrialCount": 360,
+        "unsupportedTrialCount": 0,
+        "datasetCount": 1,
+        "methodCount": 3,
+        "conditionCount": 4,
+        "trialsPerCondition": 30
+      }
+    },
+    {
+      "key": "track-b-txt-100k",
+      "track": "B",
+      "datasets": [
+        {
+          "path": "txt-100k.txt",
+          "format": "TXT",
+          "sizeBytes": 102400,
+          "sha256": "2b26e1a31f824343bf2085a139caf0119e339e09c93d31e53e942cf4316579ab",
+          "experimentPublicId": "cmx1xnwuq000933q1w6wxz6ll",
+          "status": "PENDING"
+        }
+      ],
+      "request": {
+        "experimentPublicIds": [
+          "cmx1xnwuq000933q1w6wxz6ll"
+        ],
+        "methods": [
+          "BASELINE",
+          "FOUNTAIN",
+          "CAAR"
+        ],
+        "channelTypes": [
+          "DROPOUT"
+        ],
+        "errorRatesPercent": [
+          0,
+          5,
+          20,
+          50
+        ],
+        "trialCount": 30,
+        "seed": 20261129,
+        "options": {
+          "reedSolomonParityLength": 16,
+          "fountainSymbolSize": 64,
+          "fountainOverhead": 1.5,
+          "caarMinimumOverhead": 0.1,
+          "caarMaximumOverhead": 5,
+          "caarSafetyFactor": 1.5
+        },
+        "constraints": {
+          "minGcPercent": 40,
+          "maxGcPercent": 60,
+          "maxHomopolymerLength": 3
+        }
+      },
+      "expected": {
+        "plannedTrialCount": 360,
+        "unsupportedTrialCount": 0,
+        "datasetCount": 1,
+        "methodCount": 3,
+        "conditionCount": 4,
+        "trialsPerCondition": 30
+      }
+    },
+    {
+      "key": "track-b-csv-100k",
+      "track": "B",
+      "datasets": [
+        {
+          "path": "csv-100k.csv",
+          "format": "CSV",
+          "sizeBytes": 102400,
+          "sha256": "04883f50c78708d0b04ff89194eebab0a318fed9a552d243ed14d1f1bf6b3350",
+          "experimentPublicId": "cmx1xnwvq000b33q1ehnvjnsh",
+          "status": "PENDING"
+        }
+      ],
+      "request": {
+        "experimentPublicIds": [
+          "cmx1xnwvq000b33q1ehnvjnsh"
+        ],
+        "methods": [
+          "BASELINE",
+          "FOUNTAIN",
+          "CAAR"
+        ],
+        "channelTypes": [
+          "DROPOUT"
+        ],
+        "errorRatesPercent": [
+          0,
+          5,
+          20,
+          50
+        ],
+        "trialCount": 30,
+        "seed": 20261129,
+        "options": {
+          "reedSolomonParityLength": 16,
+          "fountainSymbolSize": 64,
+          "fountainOverhead": 1.5,
+          "caarMinimumOverhead": 0.1,
+          "caarMaximumOverhead": 5,
+          "caarSafetyFactor": 1.5
+        },
+        "constraints": {
+          "minGcPercent": 40,
+          "maxGcPercent": 60,
+          "maxHomopolymerLength": 3
+        }
+      },
+      "expected": {
+        "plannedTrialCount": 360,
+        "unsupportedTrialCount": 0,
+        "datasetCount": 1,
+        "methodCount": 3,
+        "conditionCount": 4,
+        "trialsPerCondition": 30
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "evaluationPublicId": "cmx1v65d300031155ktssix9o",
+  "datasetPublicId": "cmx1v5uhj00011155yeu0vfdm",
+  "datasetSha256": "e7245590d3ad53a67b11e2efa624d6c1fe84bb0af63e166aa2023cf32c5db987",
+  "datasetSizeBytes": 48,
+  "configuration": {
+    "methods": [
+      "BASELINE",
+      "REED_SOLOMON",
+      "FOUNTAIN",
+      "CAAR"
+    ],
+    "options": {
+      "caarSafetyFactor": 1.5,
+      "fountainOverhead": 1.5,
+      "fountainSymbolSize": 64,
+      "caarMaximumOverhead": 5,
+      "caarMinimumOverhead": 0.1,
+      "reedSolomonParityLength": 16
+    },
+    "conditions": [
+      {
+        "label": "substitution 0%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:0",
+        "requestedRate": 0,
+        "requestedRatePercent": 0
+      },
+      {
+        "label": "substitution 1%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:1",
+        "requestedRate": 0.01,
+        "requestedRatePercent": 1
+      },
+      {
+        "label": "substitution 5%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:5",
+        "requestedRate": 0.05,
+        "requestedRatePercent": 5
+      }
+    ],
+    "masterSeed": 20261129,
+    "trialCount": 5,
+    "constraints": {
+      "maxGcPercent": 60,
+      "minGcPercent": 40,
+      "maxHomopolymerLength": 3
+    },
+    "experimentPublicIds": [
+      "cmx1v5uhj00011155yeu0vfdm"
+    ]
+  },
+  "workload": {
+    "methodCount": 4,
+    "datasetCount": 1,
+    "conditionCount": 3,
+    "plannedTrialCount": 60,
+    "trialsPerCondition": 5,
+    "maximumInputMiBRead": 0.00274658203125,
+    "maximumInputBytesRead": 2880,
+    "unsupportedTrialCount": 20
+  },
+  "status": "COMPLETED",
+  "plannedTrialCount": 60,
+  "counts": {
+    "COMPLETED": 40,
+    "UNSUPPORTED": 20
+  }
+}

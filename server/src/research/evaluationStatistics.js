@@ -188,6 +188,39 @@ function summarizeContinuous(values) {
   };
 }
 
+function summarizePairedBinaryDifference(values) {
+  const observed = values.filter((value) => typeof value === 'number' && Number.isFinite(value));
+  if (observed.length === 0) {
+    return {
+      sampleCount: 0,
+      mean: null,
+      standardDeviation: null,
+      minimum: null,
+      maximum: null,
+      median: null,
+      confidenceInterval95: null,
+      confidenceInterval95Status: 'NOT_ESTIMATED_PAIRED_BINARY',
+    };
+  }
+
+  const mean = observed.reduce((sum, value) => sum + value, 0) / observed.length;
+  const sorted = [...observed].sort((left, right) => left - right);
+  const standardDeviation = observed.length < 2
+    ? null
+    : Math.sqrt(observed.reduce((sum, value) => sum + ((value - mean) ** 2), 0) /
+      (observed.length - 1));
+  return {
+    sampleCount: observed.length,
+    mean,
+    standardDeviation,
+    minimum: sorted[0],
+    maximum: sorted[sorted.length - 1],
+    median: median(sorted),
+    confidenceInterval95: null,
+    confidenceInterval95Status: 'NOT_ESTIMATED_PAIRED_BINARY',
+  };
+}
+
 function deriveSummarySeed(key) {
   return crypto.createHash('sha256').update(String(key)).digest().readUInt32BE(0) & 0x7fffffff;
 }
@@ -222,21 +255,35 @@ function summarizeEvaluationTrials(trials) {
     const successfulCount = attempted.filter((trial) => trial.metrics?.recoverySuccess === true).length;
     const exactCount = attempted.filter((trial) => trial.metrics?.exactFileReconstruction === true).length;
     const decodeCompletedCount = attempted.filter((trial) => trial.metrics?.decodeCompletion === true).length;
+    const pairedCaarTrials = attempted.filter((trial) =>
+      typeof trial.metrics?.caarAdaptiveRecoverySuccess === 'boolean' &&
+      typeof trial.metrics?.caarFixedRecoverySuccess === 'boolean');
+    const pairedDifferences = pairedCaarTrials.map((trial) =>
+      Number(trial.metrics.caarAdaptiveRecoverySuccess) -
+      Number(trial.metrics.caarFixedRecoverySuccess));
+    const caarAdaptiveOnlySuccessCount = pairedCaarTrials.filter((trial) =>
+      trial.metrics.caarAdaptiveRecoverySuccess && !trial.metrics.caarFixedRecoverySuccess).length;
+    const caarFixedOnlySuccessCount = pairedCaarTrials.filter((trial) =>
+      !trial.metrics.caarAdaptiveRecoverySuccess && trial.metrics.caarFixedRecoverySuccess).length;
+    const caarBothSuccessCount = pairedCaarTrials.filter((trial) =>
+      trial.metrics.caarAdaptiveRecoverySuccess && trial.metrics.caarFixedRecoverySuccess).length;
+    const caarBothFailedCount = pairedCaarTrials.filter((trial) =>
+      !trial.metrics.caarAdaptiveRecoverySuccess && !trial.metrics.caarFixedRecoverySuccess).length;
+    const pairedDifferenceSummary = summarizePairedBinaryDifference(pairedDifferences);
     const metrics = {};
 
     for (const metricName of METRIC_NAMES) {
       if (BINARY_METRICS.includes(metricName)) continue;
-      metrics[metricName] = summarizeContinuous(
-        attempted.map((trial) => trial.metrics?.[metricName] ?? null),
-      );
+      metrics[metricName] = metricName === 'caarRecoveryDifference'
+        ? pairedDifferenceSummary
+        : summarizeContinuous(
+          attempted.map((trial) => trial.metrics?.[metricName] ?? null),
+        );
     }
 
     const metricSampleCounts = Object.fromEntries(
       Object.entries(metrics).map(([name, summary]) => [name, summary.sampleCount]),
     );
-    const pairedCaarTrials = attempted.filter((trial) =>
-      typeof trial.metrics?.caarAdaptiveRecoverySuccess === 'boolean' &&
-      typeof trial.metrics?.caarFixedRecoverySuccess === 'boolean');
     const caarAdaptiveSuccessCount = pairedCaarTrials.filter((trial) =>
       trial.metrics.caarAdaptiveRecoverySuccess).length;
     const caarFixedSuccessCount = pairedCaarTrials.filter((trial) =>
@@ -286,11 +333,16 @@ function summarizeEvaluationTrials(trials) {
         caarFixedSuccessCount,
         pairedCaarTrials.length,
       ),
+      caarAdaptiveOnlySuccessCount,
+      caarFixedOnlySuccessCount,
+      caarBothSuccessCount,
+      caarBothFailedCount,
+      caarPairedSuccessRateDifference: pairedDifferenceSummary.mean,
+      caarPairedSuccessRateDifferenceConfidenceInterval95: null,
+      caarPairedSuccessRateDifferenceIntervalStatus: 'NOT_ESTIMATED_PAIRED_BINARY',
       metrics,
       caarPairedTrialCount: pairedCaarTrials.length,
-      caarRecoveryDifference: summarizeContinuous(
-        pairedCaarTrials.map((trial) => Number(trial.metrics.caarRecoveryDifference)),
-      ),
+      caarRecoveryDifference: pairedDifferenceSummary,
       caarStorageOverheadDifferencePercent: summarizeContinuous(
         pairedCaarTrials.map((trial) => trial.metrics.caarStorageOverheadDifferencePercent),
       ),
@@ -312,6 +364,7 @@ module.exports = {
   wilsonInterval,
   studentTCritical95,
   summarizeContinuous,
+  summarizePairedBinaryDifference,
   summarizeEvaluationTrials,
   deriveSummarySeed,
 };

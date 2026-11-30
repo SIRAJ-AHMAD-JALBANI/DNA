@@ -1,8 +1,107 @@
 const { createSeededRandom } = require('./simulation');
 
+const MAX_FOUNTAIN_INPUT_BYTES = 10 * 1024 * 1024;
+const MAX_FOUNTAIN_SYMBOL_SIZE_BYTES = 4096;
+const MAX_UNRESOLVED_SYMBOL_INDICES = 128;
+const MAX_RESIDUAL_SOURCE_VARIABLES = 256;
+const MAX_RESIDUAL_EQUATIONS = 512;
+const MAX_RESIDUAL_COEFFICIENT_ENTRIES = 32768;
+const MAX_ELIMINATION_OPERATIONS = 16384;
+const MAX_ELIMINATION_MEMORY_BYTES = 4 * 1024 * 1024;
+const MAX_COEFFICIENT_XOR_TEMP_BYTES = MAX_RESIDUAL_SOURCE_VARIABLES * 8;
+const ESTIMATED_ROW_OBJECT_BYTES = 128;
+
+const FOUNTAIN_DECODER_LIMITS = Object.freeze({
+  maximumInputBytes: MAX_FOUNTAIN_INPUT_BYTES,
+  maximumSymbolSizeBytes: MAX_FOUNTAIN_SYMBOL_SIZE_BYTES,
+  maximumResidualSourceVariables: MAX_RESIDUAL_SOURCE_VARIABLES,
+  maximumResidualEquations: MAX_RESIDUAL_EQUATIONS,
+  maximumResidualCoefficientEntries: MAX_RESIDUAL_COEFFICIENT_ENTRIES,
+  maximumEliminationOperations: MAX_ELIMINATION_OPERATIONS,
+  maximumEliminationMemoryBytes: MAX_ELIMINATION_MEMORY_BYTES,
+});
+
 function xorInto(target, source) {
   for (let index = 0; index < target.length; index += 1) target[index] ^= source[index];
   return target;
+}
+
+function isZeroBuffer(buffer) {
+  for (const value of buffer) {
+    if (value !== 0) return false;
+  }
+  return true;
+}
+
+function xorSortedIndices(left, right) {
+  const result = new Uint16Array(left.length + right.length);
+  let leftIndex = 0;
+  let rightIndex = 0;
+  let resultIndex = 0;
+
+  while (leftIndex < left.length && rightIndex < right.length) {
+    if (left[leftIndex] < right[rightIndex]) {
+      result[resultIndex] = left[leftIndex];
+      leftIndex += 1;
+      resultIndex += 1;
+    } else if (right[rightIndex] < left[leftIndex]) {
+      result[resultIndex] = right[rightIndex];
+      rightIndex += 1;
+      resultIndex += 1;
+    } else {
+      leftIndex += 1;
+      rightIndex += 1;
+    }
+  }
+  while (leftIndex < left.length) result[resultIndex++] = left[leftIndex++];
+  while (rightIndex < right.length) result[resultIndex++] = right[rightIndex++];
+  return result.slice(0, resultIndex);
+}
+
+function getUnresolvedSymbols(recovered, sourceSymbolCount) {
+  const unresolvedSymbolIndices = [];
+  let unresolvedSymbolCount = 0;
+  for (let index = 0; index < sourceSymbolCount; index += 1) {
+    if (recovered.has(index)) continue;
+    unresolvedSymbolCount += 1;
+    if (unresolvedSymbolIndices.length < MAX_UNRESOLVED_SYMBOL_INDICES) {
+      unresolvedSymbolIndices.push(index);
+    }
+  }
+  return {
+    unresolvedSymbolCount,
+    unresolvedSymbolIndices,
+    unresolvedSymbolIndicesTruncated:
+      unresolvedSymbolCount > MAX_UNRESOLVED_SYMBOL_INDICES,
+  };
+}
+
+function buildDecodeResult({
+  status,
+  recovered,
+  sourceSymbolCount,
+  buffer = null,
+  peelingCompleted = false,
+  rank = null,
+  residualVariableCount = null,
+  residualEquationCount = null,
+  eliminationOperationCount = 0,
+  eliminationMemoryBytes = 0,
+}) {
+  const unresolved = getUnresolvedSymbols(recovered, sourceSymbolCount);
+  return {
+    success: status === 'PEELING_RECOVERED' || status === 'ELIMINATION_RECOVERED',
+    buffer,
+    recoveredSymbolCount: recovered.size,
+    ...unresolved,
+    decoderStatus: status,
+    peelingCompleted,
+    rank,
+    residualVariableCount,
+    residualEquationCount,
+    eliminationOperationCount,
+    eliminationMemoryBytes,
+  };
 }
 
 function robustSolitonDistribution(sourceCount, parameters = {}) {
@@ -61,7 +160,9 @@ function encodeLT(buffer, options = {}) {
   const symbolSize = options.symbolSize ?? 64;
   const overhead = options.overhead ?? 0.5;
   const seed = options.seed;
-  if (!Number.isSafeInteger(symbolSize) || symbolSize < 1 || symbolSize > 4096) {
+  if (!Number.isSafeInteger(symbolSize) ||
+      symbolSize < 1 ||
+      symbolSize > MAX_FOUNTAIN_SYMBOL_SIZE_BYTES) {
     throw new RangeError('Fountain symbol size must be an integer from 1 through 4096 bytes.');
   }
   if (!Number.isFinite(overhead) || overhead < 0 || overhead > 20) {
@@ -106,19 +207,23 @@ function decodeLT(availableSymbols, metadata) {
   }
   if (!metadata || !Number.isSafeInteger(metadata.originalByteLength) ||
       metadata.originalByteLength < 0 ||
-      !Number.isSafeInteger(metadata.symbolSize) || metadata.symbolSize < 1 ||
+      metadata.originalByteLength > MAX_FOUNTAIN_INPUT_BYTES ||
+      !Number.isSafeInteger(metadata.symbolSize) ||
+      metadata.symbolSize < 1 ||
+      metadata.symbolSize > MAX_FOUNTAIN_SYMBOL_SIZE_BYTES ||
       !Number.isSafeInteger(metadata.sourceSymbolCount) || metadata.sourceSymbolCount < 0 ||
       metadata.sourceSymbolCount !== Math.ceil(metadata.originalByteLength / metadata.symbolSize)) {
     throw new RangeError('Fountain decoder metadata is inconsistent.');
   }
   if (metadata.sourceSymbolCount === 0) {
     if (availableSymbols.length !== 0) throw new Error('Unexpected fountain symbols for an empty payload.');
-    return {
-      success: true,
+    return buildDecodeResult({
+      status: 'PEELING_RECOVERED',
+      recovered: new Map(),
+      sourceSymbolCount: 0,
       buffer: Buffer.alloc(0),
-      recoveredSymbolCount: 0,
-      unresolvedSymbolIndices: [],
-    };
+      peelingCompleted: true,
+    });
   }
 
   const seen = new Set();
@@ -140,6 +245,7 @@ function decodeLT(availableSymbols, metadata) {
 
   const recovered = new Map();
   let progress = true;
+  let inconsistent = false;
   while (progress) {
     progress = false;
     for (const equation of equations) {
@@ -149,6 +255,13 @@ function decodeLT(availableSymbols, metadata) {
           xorInto(equation.payload, known);
           equation.sourceIndices.delete(sourceIndex);
         }
+      }
+      if (equation.sourceIndices.size === 0) {
+        if (!isZeroBuffer(equation.payload)) {
+          inconsistent = true;
+          break;
+        }
+        continue;
       }
       if (equation.sourceIndices.size !== 1) continue;
 
@@ -161,32 +274,238 @@ function decodeLT(availableSymbols, metadata) {
         recovered.set(sourceIndex, Buffer.from(equation.payload));
         progress = true;
       }
+      equation.payload.fill(0);
       equation.sourceIndices.clear();
+    }
+    if (inconsistent) break;
+  }
+
+  const unresolved = getUnresolvedSymbols(recovered, metadata.sourceSymbolCount);
+  if (inconsistent) {
+    return buildDecodeResult({
+      status: 'INCONSISTENT_SYSTEM',
+      recovered,
+      sourceSymbolCount: metadata.sourceSymbolCount,
+      peelingCompleted: false,
+    });
+  }
+
+  if (unresolved.unresolvedSymbolCount === 0) {
+    const buffer = Buffer.concat(
+      Array.from({ length: metadata.sourceSymbolCount }, (_, index) => recovered.get(index)),
+    ).subarray(0, metadata.originalByteLength);
+    return buildDecodeResult({
+      status: 'PEELING_RECOVERED',
+      recovered,
+      sourceSymbolCount: metadata.sourceSymbolCount,
+      buffer,
+      peelingCompleted: true,
+    });
+  }
+
+  const resourceLimitResult = ({
+    residualVariableCount = unresolved.unresolvedSymbolCount,
+    residualEquationCount = null,
+    eliminationOperationCount = 0,
+    eliminationMemoryBytes = 0,
+  } = {}) => buildDecodeResult({
+    status: 'RESOURCE_LIMIT_EXCEEDED',
+    recovered,
+    sourceSymbolCount: metadata.sourceSymbolCount,
+    residualVariableCount,
+    residualEquationCount,
+    eliminationOperationCount,
+    eliminationMemoryBytes,
+  });
+
+  if (unresolved.unresolvedSymbolCount > MAX_RESIDUAL_SOURCE_VARIABLES) {
+    return resourceLimitResult();
+  }
+
+  const residualEquations = [];
+  for (const equation of equations) {
+    if (equation.sourceIndices.size === 0) {
+      if (!isZeroBuffer(equation.payload)) {
+        return buildDecodeResult({
+          status: 'INCONSISTENT_SYSTEM',
+          recovered,
+          sourceSymbolCount: metadata.sourceSymbolCount,
+        });
+      }
+      continue;
+    }
+    residualEquations.push(equation);
+  }
+  if (residualEquations.length > MAX_RESIDUAL_EQUATIONS) {
+    return resourceLimitResult({
+      residualEquationCount: residualEquations.length,
+    });
+  }
+
+  let coefficientEntries = residualEquations.reduce(
+    (total, equation) => total + equation.sourceIndices.size,
+    0,
+  );
+  if (coefficientEntries > MAX_RESIDUAL_COEFFICIENT_ENTRIES) {
+    return resourceLimitResult({
+      residualEquationCount: residualEquations.length,
+    });
+  }
+
+  const residualVariableIndices = [];
+  for (let index = 0; index < metadata.sourceSymbolCount; index += 1) {
+    if (!recovered.has(index)) residualVariableIndices.push(index);
+  }
+  const variablePositions = new Map(
+    residualVariableIndices.map((sourceIndex, index) => [sourceIndex, index]),
+  );
+  const payloadBytes = residualEquations.length * metadata.symbolSize;
+  const solutionBytes = residualVariableIndices.length * metadata.symbolSize;
+  const rowObjectBytes = residualEquations.length * ESTIMATED_ROW_OBJECT_BYTES;
+  const coefficientBytes = coefficientEntries * Uint16Array.BYTES_PER_ELEMENT;
+  let eliminationMemoryBytes = payloadBytes + solutionBytes +
+    rowObjectBytes + coefficientBytes + MAX_COEFFICIENT_XOR_TEMP_BYTES;
+  if (eliminationMemoryBytes > MAX_ELIMINATION_MEMORY_BYTES) {
+    return resourceLimitResult({
+      residualEquationCount: residualEquations.length,
+      eliminationMemoryBytes,
+    });
+  }
+
+  const rows = residualEquations.map((equation) => {
+    const indices = [...equation.sourceIndices]
+      .map((sourceIndex) => variablePositions.get(sourceIndex))
+      .sort((left, right) => left - right);
+    return {
+      coefficients: Uint16Array.from(indices),
+      payload: Buffer.from(equation.payload),
+    };
+  });
+  const pivotRows = new Map();
+  let eliminationOperationCount = 0;
+
+  for (const row of rows) {
+    while (row.coefficients.length > 0) {
+      const pivotColumn = row.coefficients[0];
+      const pivot = pivotRows.get(pivotColumn);
+      if (!pivot) {
+        pivotRows.set(pivotColumn, row);
+        break;
+      }
+      if (eliminationOperationCount >= MAX_ELIMINATION_OPERATIONS) {
+        return resourceLimitResult({
+          residualEquationCount: rows.length,
+          eliminationOperationCount,
+          eliminationMemoryBytes,
+        });
+      }
+      const coefficients = xorSortedIndices(row.coefficients, pivot.coefficients);
+      const nextCoefficientEntries = coefficientEntries -
+        row.coefficients.length + coefficients.length;
+      const nextMemoryBytes = payloadBytes + solutionBytes + rowObjectBytes +
+        nextCoefficientEntries * Uint16Array.BYTES_PER_ELEMENT +
+        MAX_COEFFICIENT_XOR_TEMP_BYTES;
+      if (nextCoefficientEntries > MAX_RESIDUAL_COEFFICIENT_ENTRIES ||
+          nextMemoryBytes > MAX_ELIMINATION_MEMORY_BYTES) {
+        return resourceLimitResult({
+          residualEquationCount: rows.length,
+          eliminationOperationCount,
+          eliminationMemoryBytes,
+        });
+      }
+      xorInto(row.payload, pivot.payload);
+      row.coefficients = coefficients;
+      coefficientEntries = nextCoefficientEntries;
+      eliminationMemoryBytes = nextMemoryBytes;
+      eliminationOperationCount += 1;
+    }
+    if (row.coefficients.length === 0 && !isZeroBuffer(row.payload)) {
+      return buildDecodeResult({
+        status: 'INCONSISTENT_SYSTEM',
+        recovered,
+        sourceSymbolCount: metadata.sourceSymbolCount,
+        residualVariableCount: residualVariableIndices.length,
+        residualEquationCount: rows.length,
+        eliminationOperationCount,
+        eliminationMemoryBytes,
+      });
     }
   }
 
-  const unresolvedSymbolIndices = [];
-  for (let index = 0; index < metadata.sourceSymbolCount; index += 1) {
-    if (!recovered.has(index)) unresolvedSymbolIndices.push(index);
-  }
-  if (unresolvedSymbolIndices.length > 0) {
-    return {
-      success: false,
-      buffer: null,
-      recoveredSymbolCount: recovered.size,
-      unresolvedSymbolIndices,
-    };
+  const rank = pivotRows.size;
+  if (rank < residualVariableIndices.length) {
+    return buildDecodeResult({
+      status: 'RANK_DEFICIENT',
+      recovered,
+      sourceSymbolCount: metadata.sourceSymbolCount,
+      rank,
+      residualVariableCount: residualVariableIndices.length,
+      residualEquationCount: rows.length,
+      eliminationOperationCount,
+      eliminationMemoryBytes,
+    });
   }
 
+  const solvedSymbols = new Map();
+  for (let column = residualVariableIndices.length - 1; column >= 0; column -= 1) {
+    const row = pivotRows.get(column);
+    if (!row) {
+      return buildDecodeResult({
+        status: 'UNRESOLVED',
+        recovered,
+        sourceSymbolCount: metadata.sourceSymbolCount,
+        rank,
+        residualVariableCount: residualVariableIndices.length,
+        residualEquationCount: rows.length,
+        eliminationOperationCount,
+        eliminationMemoryBytes,
+      });
+    }
+    const symbol = Buffer.from(row.payload);
+    for (let index = 1; index < row.coefficients.length; index += 1) {
+      const solved = solvedSymbols.get(row.coefficients[index]);
+      if (!solved) {
+        return buildDecodeResult({
+          status: 'UNRESOLVED',
+          recovered,
+          sourceSymbolCount: metadata.sourceSymbolCount,
+          rank,
+          residualVariableCount: residualVariableIndices.length,
+          residualEquationCount: rows.length,
+          eliminationOperationCount,
+          eliminationMemoryBytes,
+        });
+      }
+      if (eliminationOperationCount >= MAX_ELIMINATION_OPERATIONS) {
+        return resourceLimitResult({
+          residualEquationCount: rows.length,
+          eliminationOperationCount,
+          eliminationMemoryBytes,
+        });
+      }
+      xorInto(symbol, solved);
+      eliminationOperationCount += 1;
+    }
+    solvedSymbols.set(column, symbol);
+  }
+
+  for (const [column, sourceIndex] of residualVariableIndices.entries()) {
+    recovered.set(sourceIndex, solvedSymbols.get(column));
+  }
   const buffer = Buffer.concat(
     Array.from({ length: metadata.sourceSymbolCount }, (_, index) => recovered.get(index)),
   ).subarray(0, metadata.originalByteLength);
-  return {
-    success: true,
+  return buildDecodeResult({
+    status: 'ELIMINATION_RECOVERED',
+    recovered,
+    sourceSymbolCount: metadata.sourceSymbolCount,
     buffer,
-    recoveredSymbolCount: recovered.size,
-    unresolvedSymbolIndices,
-  };
+    rank,
+    residualVariableCount: residualVariableIndices.length,
+    residualEquationCount: rows.length,
+    eliminationOperationCount,
+    eliminationMemoryBytes,
+  });
 }
 
 function simulateSymbolDropout(symbols, dropoutRate, seed) {
@@ -206,6 +525,7 @@ function simulateSymbolDropout(symbols, dropoutRate, seed) {
 }
 
 module.exports = {
+  FOUNTAIN_DECODER_LIMITS,
   robustSolitonDistribution,
   encodeLT,
   decodeLT,

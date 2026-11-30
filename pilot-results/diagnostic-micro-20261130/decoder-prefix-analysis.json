@@ -1,0 +1,111 @@
+{
+  "generatedAt": "2026-11-30T07:07:21.099Z",
+  "dataset": {
+    "bytes": 1091,
+    "sha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+    "sourceSymbolCount": 18
+  },
+  "evaluationId": "cmx2x0aq70005l5hy3y3ikl08",
+  "methodology": "For each persisted algorithm seed, regenerated a deterministic symbol stream at the configured maximum overhead and decoded prefixes from the initial 20-symbol adaptive count upward. These are seed-specific diagnostic observations, not an estimate of a general reliability target or a recommended fixed overhead.",
+  "summary": {
+    "trials": 10,
+    "allInitialCountsFailed": true,
+    "minimumPeelablePrefixRange": [
+      21,
+      52
+    ],
+    "trialsNeedingMoreThanFixed45": 1
+  },
+  "observations": [
+    {
+      "trialIndex": 0,
+      "algorithmSeed": 586937119,
+      "initialSelectedSymbolCount": 20,
+      "fixedSymbolCount": 45,
+      "maximumSymbolsTested": 108,
+      "minimumPeelablePrefix": 37,
+      "overheadAtPrefix": 1.0556
+    },
+    {
+      "trialIndex": 1,
+      "algorithmSeed": 706357420,
+      "initialSelectedSymbolCount": 20,
+      "fixedSymbolCount": 45,
+      "maximumSymbolsTested": 108,
+      "minimumPeelablePrefix": 31,
+      "overheadAtPrefix": 0.7222
+    },
+    {
+      "trialIndex": 2,
+      "algorithmSeed": 1165934558,
+      "initialSelectedSymbolCount": 20,
+      "fixedSymbolCount": 45,
+      "maximumSymbolsTested": 108,
+      "minimumPeelablePrefix": 44,
+      "overheadAtPrefix": 1.4444
+    },
+    {
+      "trialIndex": 3,
+      "algorithmSeed": 115548780,
+      "initialSelectedSymbolCount": 20,
+      "fixedSymbolCount": 45,
+      "maximumSymbolsTested": 108,
+      "minimumPeelablePrefix": 52,
+      "overheadAtPrefix": 1.8889
+    },
+    {
+      "trialIndex": 4,
+      "algorithmSeed": 1402892958,
+      "initialSelectedSymbolCount": 20,
+      "fixedSymbolCount": 45,
+      "maximumSymbolsTested": 108,
+      "minimumPeelablePrefix": 23,
+      "overheadAtPrefix": 0.2778
+    },
+    {
+      "trialIndex": 5,
+      "algorithmSeed": 262895267,
+      "initialSelectedSymbolCount": 20,
+      "fixedSymbolCount": 45,
+      "maximumSymbolsTested": 108,
+      "minimumPeelablePrefix": 21,
+      "overheadAtPrefix": 0.1667
+    },
+    {
+      "trialIndex": 6,
+      "algorithmSeed": 412192788,
+      "initialSelectedSymbolCount": 20,
+      "fixedSymbolCount": 45,
+      "maximumSymbolsTested": 108,
+      "minimumPeelablePrefix": 28,
+      "overheadAtPrefix": 0.5556
+    },
+    {
+      "trialIndex": 7,
+      "algorithmSeed": 477605855,
+      "initialSelectedSymbolCount": 20,
+      "fixedSymbolCount": 45,
+      "maximumSymbolsTested": 108,
+      "minimumPeelablePrefix": 33,
+      "overheadAtPrefix": 0.8333
+    },
+    {
+      "trialIndex": 8,
+      "algorithmSeed": 889695872,
+      "initialSelectedSymbolCount": 20,
+      "fixedSymbolCount": 45,
+      "maximumSymbolsTested": 108,
+      "minimumPeelablePrefix": 31,
+      "overheadAtPrefix": 0.7222
+    },
+    {
+      "trialIndex": 9,
+      "algorithmSeed": 1858811131,
+      "initialSelectedSymbolCount": 20,
+      "fixedSymbolCount": 45,
+      "maximumSymbolsTested": 108,
+      "minimumPeelablePrefix": 26,
+      "overheadAtPrefix": 0.4444
+    }
+  ]
+}

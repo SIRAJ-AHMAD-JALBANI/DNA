@@ -1,0 +1,34 @@
+{
+  "capturedAt": "2026-11-29T15:26:24.601Z",
+  "previousDatasetRecordsVerified": 13,
+  "correctedUploadsVerified": 6,
+  "evaluationRecords": 14,
+  "correctedEvaluationsCreated": 7,
+  "correctedPlannedRowsCreated": 3240,
+  "correctedPlannedRowsRemaining": 360,
+  "createdEvaluationStatusCounts": {
+    "PENDING": 7
+  },
+  "persistedTrialStatusCounts": {
+    "COMPLETED": 1840,
+    "UNSUPPORTED": 20,
+    "PENDING": 4680
+  },
+  "legacyEvaluationsStillPending": [
+    {
+      "id": "cmx1xpyhq000d33q1kxirnfyy",
+      "status": "PENDING"
+    },
+    {
+      "id": "cmx1xqtnl000f33q1o7t9k8m4",
+      "status": "PENDING"
+    }
+  ],
+  "remainingEvaluation": "track-b-csv-100k",
+  "lastEstimateAt": "2026-11-29T15:10:26.951Z",
+  "workerStarted": false,
+  "applicationCodeChanged": false,
+  "rateLimitNote": "Last estimate request is within the 5 requests per 15 minutes limit; wait for its window to expire before making another estimate/create request. Re-estimate before creating the final evaluation.",
+  "apiStatusAtLastCheck": "healthy; database connected",
+  "browserNote": "http://localhost:4000/ is the API root and returns Cannot GET /; use /api endpoints. This is separate from frontend availability."
+}

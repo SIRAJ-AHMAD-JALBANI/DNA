@@ -67,6 +67,9 @@ test('fountain experiment reports reproducible loss and verifies peeling recover
   assert.deepEqual(first.recoveredBuffer, original);
   assert.equal(first.statistics.droppedSymbolCount, second.statistics.droppedSymbolCount);
   assert.equal(first.statistics.recoveredSymbolCount, second.statistics.recoveredSymbolCount);
+  assert.equal(first.statistics.decoderCompleted, true);
+  assert.equal(first.statistics.peelingDecoderCompleted, true);
+  assert.equal(first.statistics.decoderStatus, 'PEELING_RECOVERED');
   assert.ok(first.encodedByteLength > original.length);
 });
 

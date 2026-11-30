@@ -1,0 +1,9 @@
+record_id,collection_date,site,sample_type,measurement,unit,observer_note
+R000001,2026-01-01,river sampling point,surface_water,46.29,percent,Storage humidity noted: The measurement was logged for later review.
+R000002,2026-02-02,coastal archive,sensor_record,89.17,mS/cm,Conductivity noted: The label matched the field notebook.
+R000003,2026-03-03,west storage room,reference_vial,39.05,score,Sequence quality noted: The measurement was logged for later review.
+R000004,2026-04-04,estuary laboratory,surface_water,24.47,ppt,Salinity noted: The label matched the field notebook.
+R000005,2026-05-05,estuary laboratory,sensor_record,68.48,score,Sequence quality noted: The reading was repeated after calibration.
+R000006,2026-06-06,inland survey site,river_water,54.36,NTU,Turbidity noted: The duplicate sample remains available.
+R000007,2026-07-07,west storage room,reference_vial,89.35,score,Sequence quality noted: No visible change appeared during storage.
+R000008,2026-08-08,west storage room,soil_sample,22.94,ppt,Salinity noted: The measurement was logged for later review.

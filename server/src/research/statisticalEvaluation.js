@@ -531,7 +531,14 @@ function buildTrialMetrics({
     processWideHeapUsedDeltaBytes: memoryAfter.heapUsed - memoryBefore.heapUsed,
     processWideRssDeltaBytes: memoryAfter.rss - memoryBefore.rss,
     caarAdaptiveRecoverySuccess: null,
+    caarAdaptiveRecoveredSha256: null,
+    caarAdaptiveDecodeCompletion: null,
     caarFixedRecoverySuccess: null,
+    caarFixedRecoveredSha256: null,
+    caarFixedDecodeCompletion: null,
+    fountainDecoderDiagnostics: null,
+    caarAdaptiveDecoderDiagnostics: null,
+    caarFixedDecoderDiagnostics: null,
     caarAdaptiveDnaBitEquivalentStorageOverheadPercent: null,
     caarFixedDnaBitEquivalentStorageOverheadPercent: null,
     caarAdaptiveRedundancyOverheadPercent: null,
@@ -555,6 +562,10 @@ function buildTrialMetrics({
     fixedBaselineOverhead: null,
   };
 
+  if (method === 'FOUNTAIN') {
+    metrics.fountainDecoderDiagnostics = result.fountainDecoderDiagnostics ?? null;
+  }
+
   if (method === 'CAAR' && result.caar) {
     const adaptive = result.caar.adaptive;
     const fixed = result.caar.fixed;
@@ -566,7 +577,13 @@ function buildTrialMetrics({
     metrics.caarFixedDroppedNucleotideCount = fixed.channel.droppedNucleotideCount;
     metrics.caarFixedNucleotideErrorRate = calculateNucleotideErrorRate(fixed.channel);
     metrics.caarAdaptiveRecoverySuccess = adaptive.recoverySuccess;
+    metrics.caarAdaptiveRecoveredSha256 = adaptive.recoveredSha256;
+    metrics.caarAdaptiveDecodeCompletion = adaptive.decodeCompletion;
     metrics.caarFixedRecoverySuccess = fixed.recoverySuccess;
+    metrics.caarFixedRecoveredSha256 = fixed.recoveredSha256;
+    metrics.caarFixedDecodeCompletion = fixed.decodeCompletion;
+    metrics.caarAdaptiveDecoderDiagnostics = adaptive.decoderDiagnostics;
+    metrics.caarFixedDecoderDiagnostics = fixed.decoderDiagnostics;
     metrics.caarAdaptiveDnaBitEquivalentStorageOverheadPercent =
       adaptive.dnaBitEquivalentStorageOverheadPercent;
     metrics.caarFixedDnaBitEquivalentStorageOverheadPercent =
@@ -692,7 +709,7 @@ function runAlgorithmTrial({ originalBuffer, trial, options, constraints }) {
     });
     const constraintMetrics = constraintAccumulator.finish();
     const channel = buildFountainChannelMetrics(algorithmResult);
-    const unresolved = algorithmResult.statistics.unresolvedSymbolIndices.length > 0;
+    const unresolved = !algorithmResult.success;
     result = summarizeCodedResult(
       algorithmResult,
       originalBuffer,
@@ -702,6 +719,7 @@ function runAlgorithmTrial({ originalBuffer, trial, options, constraints }) {
       !unresolved,
     );
     result.constraintMetrics = constraintMetrics;
+    result.fountainDecoderDiagnostics = algorithmResult.statistics.decoderDiagnostics;
   } else if (trial.method === 'CAAR') {
     const adaptiveConstraintAccumulator = createConstraintAccumulator(constraints);
     const fixedConstraintAccumulator = createConstraintAccumulator(constraints);
@@ -728,9 +746,12 @@ function runAlgorithmTrial({ originalBuffer, trial, options, constraints }) {
       algorithmResult,
       algorithmResult.statistics.fixedBaselineRun,
     );
-    const unresolved = algorithmResult.statistics.unresolvedSymbolIndices.length > 0;
+    const unresolved = !algorithmResult.statistics.adaptiveRun.success;
     const adaptive = {
       recoverySuccess: algorithmResult.statistics.adaptiveRun.success,
+      recoveredSha256: algorithmResult.statistics.adaptiveRun.recoveredSha256,
+      decodeCompletion: algorithmResult.statistics.adaptiveRun.decodeCompletion,
+      decoderDiagnostics: algorithmResult.statistics.adaptiveRun.decoderDiagnostics,
       channel,
       dnaBitEquivalentStorageOverheadPercent:
         calculateStorageMetrics(
@@ -747,6 +768,9 @@ function runAlgorithmTrial({ originalBuffer, trial, options, constraints }) {
     };
     const fixed = {
       recoverySuccess: algorithmResult.statistics.fixedBaselineRun.success,
+      recoveredSha256: algorithmResult.statistics.fixedBaselineRun.recoveredSha256,
+      decodeCompletion: algorithmResult.statistics.fixedBaselineRun.decodeCompletion,
+      decoderDiagnostics: algorithmResult.statistics.fixedBaselineRun.decoderDiagnostics,
       channel: fixedChannel,
       dnaBitEquivalentStorageOverheadPercent:
         calculateStorageMetrics(
@@ -819,6 +843,9 @@ function runAlgorithmTrial({ originalBuffer, trial, options, constraints }) {
         ? {
           adaptive: {
             recoverySuccess: result.caar.adaptive.recoverySuccess,
+            recoveredSha256: result.caar.adaptive.recoveredSha256,
+            decodeCompletion: result.caar.adaptive.decodeCompletion,
+            decoderDiagnostics: result.caar.adaptive.decoderDiagnostics,
             channel: result.caar.adaptive.channel,
             dnaBitEquivalentStorageOverheadPercent:
               result.caar.adaptive.dnaBitEquivalentStorageOverheadPercent,
@@ -827,6 +854,9 @@ function runAlgorithmTrial({ originalBuffer, trial, options, constraints }) {
           },
           fixed: {
             recoverySuccess: result.caar.fixed.recoverySuccess,
+            recoveredSha256: result.caar.fixed.recoveredSha256,
+            decodeCompletion: result.caar.fixed.decodeCompletion,
+            decoderDiagnostics: result.caar.fixed.decoderDiagnostics,
             channel: result.caar.fixed.channel,
             dnaBitEquivalentStorageOverheadPercent:
               result.caar.fixed.dnaBitEquivalentStorageOverheadPercent,
@@ -836,6 +866,9 @@ function runAlgorithmTrial({ originalBuffer, trial, options, constraints }) {
           selectedAdaptiveOverhead: result.caar.selectedAdaptiveOverhead,
           fixedBaselineOverhead: result.caar.fixedBaselineOverhead,
         }
+        : null,
+      fountainDecoderDiagnostics: trial.method === 'FOUNTAIN'
+        ? result.fountainDecoderDiagnostics
         : null,
     },
   };

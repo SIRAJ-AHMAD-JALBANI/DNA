@@ -1,0 +1,47 @@
+{
+  "evaluationId": "cmx2x0aq70005l5hy3y3ikl08",
+  "configuration": {
+    "methods": [
+      "BASELINE",
+      "CAAR"
+    ],
+    "options": {
+      "caarSafetyFactor": 1.5,
+      "fountainOverhead": 1.5,
+      "fountainSymbolSize": 64,
+      "caarMaximumOverhead": 5,
+      "caarMinimumOverhead": 0.1,
+      "reedSolomonParityLength": 16
+    },
+    "conditions": [
+      {
+        "label": "dropout 0%",
+        "channelType": "DROPOUT",
+        "conditionKey": "DROPOUT:0",
+        "requestedRate": 0,
+        "requestedRatePercent": 0
+      }
+    ],
+    "masterSeed": 20261130,
+    "trialCount": 10,
+    "constraints": {
+      "maxGcPercent": 60,
+      "minGcPercent": 40,
+      "maxHomopolymerLength": 3
+    },
+    "experimentPublicIds": [
+      "cmx2wfrdo0001l5hysmexf3or"
+    ]
+  },
+  "workload": {
+    "methodCount": 2,
+    "datasetCount": 1,
+    "conditionCount": 1,
+    "plannedTrialCount": 20,
+    "trialsPerCondition": 10,
+    "maximumInputMiBRead": 0.02080917358398438,
+    "maximumInputBytesRead": 21820,
+    "unsupportedTrialCount": 0
+  },
+  "plannedTrialCount": 20
+}

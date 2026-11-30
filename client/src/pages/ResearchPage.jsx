@@ -956,6 +956,18 @@ function ResearchPage() {
                               : `${(summary.caarFixedRecoveryRate * 100).toFixed(1)}%`}
                             {' · paired n='}{summary.caarPairedTrialCount}
                           </span>
+                          {summary.caarPairedSuccessRateDifferenceIntervalStatus && (
+                            <span>
+                              Paired difference (adaptive − fixed): {summary.caarPairedSuccessRateDifference === null
+                                ? 'N/A'
+                                : `${(summary.caarPairedSuccessRateDifference * 100).toFixed(1)} percentage points`}
+                              {' · adaptive-only '}{summary.caarAdaptiveOnlySuccessCount}
+                              {' · fixed-only '}{summary.caarFixedOnlySuccessCount}
+                              {' · both successful '}{summary.caarBothSuccessCount}
+                              {' · both failed '}{summary.caarBothFailedCount}
+                              {' · paired 95% interval not estimated'}
+                            </span>
+                          )}
                           <span>
                             Mean storage difference (adaptive − fixed): {summary.caarStorageOverheadDifferencePercent.mean === null
                               ? 'N/A'

@@ -1,0 +1,1 @@
+e7245590d3ad53a67b11e2efa624d6c1fe84bb0af63e166aa2023cf32c5db987  dna-store-pilot-fixture.txt

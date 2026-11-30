@@ -1,0 +1,48 @@
+{
+  "generator": "deterministic natural-prose and structured-observation fixtures; seed master 20261129",
+  "targetSizesApproximate": true,
+  "datasets": [
+    {
+      "path": "txt-1k.txt",
+      "format": "TXT",
+      "targetSizeBytes": 1024,
+      "sizeBytes": 1070,
+      "sha256": "9a6993fbea0bd826b701eaf4e84e03b98e74624ed6945a8584e35c9da0ec7f49"
+    },
+    {
+      "path": "csv-1k.csv",
+      "format": "CSV",
+      "targetSizeBytes": 1024,
+      "sizeBytes": 1079,
+      "sha256": "aa721f0261a44c227c0d2b91c9b0502e653b501bb5704e4a4cc32ffab0945ddb"
+    },
+    {
+      "path": "txt-10k.txt",
+      "format": "TXT",
+      "targetSizeBytes": 10240,
+      "sizeBytes": 10290,
+      "sha256": "090425fa4090165ead48e8b554d6c39d839892775c4a200cccf3ba074f2be57a"
+    },
+    {
+      "path": "csv-10k.csv",
+      "format": "CSV",
+      "targetSizeBytes": 10240,
+      "sizeBytes": 10298,
+      "sha256": "69e9681cf826fb6ce9b9c32039f8a7b6852a20b6f70c26bab687ee3b04832b4c"
+    },
+    {
+      "path": "txt-100k.txt",
+      "format": "TXT",
+      "targetSizeBytes": 102400,
+      "sizeBytes": 102486,
+      "sha256": "c8a0065957825ddd6b549ffd01558e6d57bcf0b7be95a195fe9b864ce4c18d1d"
+    },
+    {
+      "path": "csv-100k.csv",
+      "format": "CSV",
+      "targetSizeBytes": 102400,
+      "sizeBytes": 102491,
+      "sha256": "e6f6a07f3497b97f9630c13e3a3296b08c7e29d7b3fe71d0db0de48b6b4098ad"
+    }
+  ]
+}

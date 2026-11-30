@@ -1,0 +1,727 @@
+{
+  "generatedAt": "2026-11-30T07:06:30.452Z",
+  "dataset": {
+    "bytes": 1091,
+    "sha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+    "symbolSizeBytes": 64,
+    "sourceSymbolCount": 18
+  },
+  "sourceEvaluationId": "cmx2x0aq70005l5hy3y3ikl08",
+  "methodology": {
+    "replay": "Re-encoded each persisted CAAR algorithmSeed using the saved fixture and exact adaptive/fixed overheads; compared replayed counts with persisted per-variant diagnostics.",
+    "rank": "Exact Gaussian elimination over GF(2) coefficient rows. This is valid for the encoder’s bytewise XOR equations. Rank was calculated for this investigation only and was not present in the persisted trial schema.",
+    "residual": "Removed variables recovered by peeling; calculated rank and degree histogram over remaining equations. A residual minimum degree >=2 is a peeling stopping set."
+  },
+  "summary": {
+    "trialCount": 10,
+    "adaptive": {
+      "encodedCount": [
+        20
+      ],
+      "peelingCompleted": 0,
+      "fullRank": 6,
+      "rankDeficient": 4,
+      "rankDistribution": {
+        "16": 2,
+        "17": 2,
+        "18": 6
+      },
+      "duplicateNeighbourhoodTrials": [
+        0,
+        7
+      ],
+      "fullRankButPeelingIncomplete": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    "fixed": {
+      "encodedCount": [
+        45
+      ],
+      "peelingCompleted": 9,
+      "fullRank": 10,
+      "rankDistribution": {
+        "18": 10
+      },
+      "incompleteTrialIndices": [
+        3
+      ],
+      "fullRankButPeelingIncomplete": [
+        3
+      ]
+    },
+    "allPersistedDecoderCountsMatchReplay": true,
+    "allGeneratedEquationPayloadsVerified": true,
+    "allChannelsReceivedEveryEncodedSymbol": true
+  },
+  "trials": [
+    {
+      "trialIndex": 0,
+      "algorithmSeed": 586937119,
+      "channelSeed": 2125187061,
+      "zeroDropoutReceivedAll": true,
+      "adaptiveAndFixedUseSameEncodedPrefix": true,
+      "variants": {
+        "adaptive": {
+          "requestedOverhead": 0.1,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 20,
+          "symbolArrayLength": 20,
+          "receivedSymbolCount": 20,
+          "peelingCompleted": false,
+          "recoveredSourceSymbolCount": 4,
+          "unresolvedSourceSymbolIndices": [
+            0,
+            1,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 1,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 16,
+          "residualRankGF2": 14,
+          "residualMinimumDegree": 2,
+          "residualDegreeHistogram": {
+            "2": 4,
+            "4": 1,
+            "5": 6,
+            "6": 3,
+            "7": 1,
+            "8": 1
+          }
+        },
+        "fixed": {
+          "requestedOverhead": 1.5,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 45,
+          "symbolArrayLength": 45,
+          "receivedSymbolCount": 45,
+          "peelingCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolIndices": [],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 1,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 0,
+          "residualRankGF2": 0,
+          "residualMinimumDegree": null,
+          "residualDegreeHistogram": {}
+        }
+      }
+    },
+    {
+      "trialIndex": 1,
+      "algorithmSeed": 706357420,
+      "channelSeed": 216711797,
+      "zeroDropoutReceivedAll": true,
+      "adaptiveAndFixedUseSameEncodedPrefix": true,
+      "variants": {
+        "adaptive": {
+          "requestedOverhead": 0.1,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 20,
+          "symbolArrayLength": 20,
+          "receivedSymbolCount": 20,
+          "peelingCompleted": false,
+          "recoveredSourceSymbolCount": 3,
+          "unresolvedSourceSymbolIndices": [
+            0,
+            1,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 0,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 17,
+          "residualRankGF2": 15,
+          "residualMinimumDegree": 2,
+          "residualDegreeHistogram": {
+            "2": 8,
+            "4": 1,
+            "5": 4,
+            "6": 3,
+            "7": 1
+          }
+        },
+        "fixed": {
+          "requestedOverhead": 1.5,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 45,
+          "symbolArrayLength": 45,
+          "receivedSymbolCount": 45,
+          "peelingCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolIndices": [],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 3,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 0,
+          "residualRankGF2": 0,
+          "residualMinimumDegree": null,
+          "residualDegreeHistogram": {}
+        }
+      }
+    },
+    {
+      "trialIndex": 2,
+      "algorithmSeed": 1165934558,
+      "channelSeed": 1245663354,
+      "zeroDropoutReceivedAll": true,
+      "adaptiveAndFixedUseSameEncodedPrefix": true,
+      "variants": {
+        "adaptive": {
+          "requestedOverhead": 0.1,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 20,
+          "symbolArrayLength": 20,
+          "receivedSymbolCount": 20,
+          "peelingCompleted": false,
+          "recoveredSourceSymbolCount": 0,
+          "unresolvedSourceSymbolIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 0,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 20,
+          "residualRankGF2": 18,
+          "residualMinimumDegree": 2,
+          "residualDegreeHistogram": {
+            "2": 4,
+            "3": 3,
+            "4": 2,
+            "5": 1,
+            "6": 1,
+            "7": 7,
+            "9": 2
+          }
+        },
+        "fixed": {
+          "requestedOverhead": 1.5,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 45,
+          "symbolArrayLength": 45,
+          "receivedSymbolCount": 45,
+          "peelingCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolIndices": [],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 0,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 0,
+          "residualRankGF2": 0,
+          "residualMinimumDegree": null,
+          "residualDegreeHistogram": {}
+        }
+      }
+    },
+    {
+      "trialIndex": 3,
+      "algorithmSeed": 115548780,
+      "channelSeed": 1544596725,
+      "zeroDropoutReceivedAll": true,
+      "adaptiveAndFixedUseSameEncodedPrefix": true,
+      "variants": {
+        "adaptive": {
+          "requestedOverhead": 0.1,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 20,
+          "symbolArrayLength": 20,
+          "receivedSymbolCount": 20,
+          "peelingCompleted": false,
+          "recoveredSourceSymbolCount": 0,
+          "unresolvedSourceSymbolIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 0,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 20,
+          "residualRankGF2": 18,
+          "residualMinimumDegree": 2,
+          "residualDegreeHistogram": {
+            "2": 7,
+            "3": 3,
+            "4": 1,
+            "7": 7,
+            "10": 1,
+            "12": 1
+          }
+        },
+        "fixed": {
+          "requestedOverhead": 1.5,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 45,
+          "symbolArrayLength": 45,
+          "receivedSymbolCount": 45,
+          "peelingCompleted": false,
+          "recoveredSourceSymbolCount": 3,
+          "unresolvedSourceSymbolIndices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            17
+          ],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 0,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 42,
+          "residualRankGF2": 15,
+          "residualMinimumDegree": 2,
+          "residualDegreeHistogram": {
+            "2": 14,
+            "3": 5,
+            "4": 5,
+            "5": 4,
+            "6": 7,
+            "7": 4,
+            "9": 3
+          }
+        }
+      }
+    },
+    {
+      "trialIndex": 4,
+      "algorithmSeed": 1402892958,
+      "channelSeed": 1529939203,
+      "zeroDropoutReceivedAll": true,
+      "adaptiveAndFixedUseSameEncodedPrefix": true,
+      "variants": {
+        "adaptive": {
+          "requestedOverhead": 0.1,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 20,
+          "symbolArrayLength": 20,
+          "receivedSymbolCount": 20,
+          "peelingCompleted": false,
+          "recoveredSourceSymbolCount": 11,
+          "unresolvedSourceSymbolIndices": [
+            3,
+            4,
+            5,
+            7,
+            8,
+            12,
+            15
+          ],
+          "equationRankGF2": 16,
+          "fullRank": false,
+          "duplicateNeighbourhoodCount": 0,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 8,
+          "residualRankGF2": 5,
+          "residualMinimumDegree": 2,
+          "residualDegreeHistogram": {
+            "2": 5,
+            "3": 2,
+            "5": 1
+          }
+        },
+        "fixed": {
+          "requestedOverhead": 1.5,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 45,
+          "symbolArrayLength": 45,
+          "receivedSymbolCount": 45,
+          "peelingCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolIndices": [],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 0,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 0,
+          "residualRankGF2": 0,
+          "residualMinimumDegree": null,
+          "residualDegreeHistogram": {}
+        }
+      }
+    },
+    {
+      "trialIndex": 5,
+      "algorithmSeed": 262895267,
+      "channelSeed": 240840719,
+      "zeroDropoutReceivedAll": true,
+      "adaptiveAndFixedUseSameEncodedPrefix": true,
+      "variants": {
+        "adaptive": {
+          "requestedOverhead": 0.1,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 20,
+          "symbolArrayLength": 20,
+          "receivedSymbolCount": 20,
+          "peelingCompleted": false,
+          "recoveredSourceSymbolCount": 12,
+          "unresolvedSourceSymbolIndices": [
+            1,
+            8,
+            12,
+            13,
+            16,
+            17
+          ],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 0,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 8,
+          "residualRankGF2": 6,
+          "residualMinimumDegree": 2,
+          "residualDegreeHistogram": {
+            "2": 4,
+            "3": 1,
+            "4": 3
+          }
+        },
+        "fixed": {
+          "requestedOverhead": 1.5,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 45,
+          "symbolArrayLength": 45,
+          "receivedSymbolCount": 45,
+          "peelingCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolIndices": [],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 0,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 0,
+          "residualRankGF2": 0,
+          "residualMinimumDegree": null,
+          "residualDegreeHistogram": {}
+        }
+      }
+    },
+    {
+      "trialIndex": 6,
+      "algorithmSeed": 412192788,
+      "channelSeed": 713871177,
+      "zeroDropoutReceivedAll": true,
+      "adaptiveAndFixedUseSameEncodedPrefix": true,
+      "variants": {
+        "adaptive": {
+          "requestedOverhead": 0.1,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 20,
+          "symbolArrayLength": 20,
+          "receivedSymbolCount": 20,
+          "peelingCompleted": false,
+          "recoveredSourceSymbolCount": 7,
+          "unresolvedSourceSymbolIndices": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            10,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 0,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 13,
+          "residualRankGF2": 11,
+          "residualMinimumDegree": 2,
+          "residualDegreeHistogram": {
+            "2": 4,
+            "3": 2,
+            "4": 3,
+            "5": 2,
+            "6": 2
+          }
+        },
+        "fixed": {
+          "requestedOverhead": 1.5,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 45,
+          "symbolArrayLength": 45,
+          "receivedSymbolCount": 45,
+          "peelingCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolIndices": [],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 2,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 0,
+          "residualRankGF2": 0,
+          "residualMinimumDegree": null,
+          "residualDegreeHistogram": {}
+        }
+      }
+    },
+    {
+      "trialIndex": 7,
+      "algorithmSeed": 477605855,
+      "channelSeed": 1063866489,
+      "zeroDropoutReceivedAll": true,
+      "adaptiveAndFixedUseSameEncodedPrefix": true,
+      "variants": {
+        "adaptive": {
+          "requestedOverhead": 0.1,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 20,
+          "symbolArrayLength": 20,
+          "receivedSymbolCount": 20,
+          "peelingCompleted": false,
+          "recoveredSourceSymbolCount": 4,
+          "unresolvedSourceSymbolIndices": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17
+          ],
+          "equationRankGF2": 17,
+          "fullRank": false,
+          "duplicateNeighbourhoodCount": 1,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 16,
+          "residualRankGF2": 13,
+          "residualMinimumDegree": 2,
+          "residualDegreeHistogram": {
+            "2": 5,
+            "3": 3,
+            "5": 4,
+            "6": 3,
+            "7": 1
+          }
+        },
+        "fixed": {
+          "requestedOverhead": 1.5,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 45,
+          "symbolArrayLength": 45,
+          "receivedSymbolCount": 45,
+          "peelingCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolIndices": [],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 2,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 0,
+          "residualRankGF2": 0,
+          "residualMinimumDegree": null,
+          "residualDegreeHistogram": {}
+        }
+      }
+    },
+    {
+      "trialIndex": 8,
+      "algorithmSeed": 889695872,
+      "channelSeed": 1420549721,
+      "zeroDropoutReceivedAll": true,
+      "adaptiveAndFixedUseSameEncodedPrefix": true,
+      "variants": {
+        "adaptive": {
+          "requestedOverhead": 0.1,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 20,
+          "symbolArrayLength": 20,
+          "receivedSymbolCount": 20,
+          "peelingCompleted": false,
+          "recoveredSourceSymbolCount": 7,
+          "unresolvedSourceSymbolIndices": [
+            0,
+            1,
+            4,
+            5,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13,
+            17
+          ],
+          "equationRankGF2": 17,
+          "fullRank": false,
+          "duplicateNeighbourhoodCount": 0,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 13,
+          "residualRankGF2": 10,
+          "residualMinimumDegree": 2,
+          "residualDegreeHistogram": {
+            "2": 2,
+            "3": 1,
+            "4": 4,
+            "5": 4,
+            "6": 2
+          }
+        },
+        "fixed": {
+          "requestedOverhead": 1.5,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 45,
+          "symbolArrayLength": 45,
+          "receivedSymbolCount": 45,
+          "peelingCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolIndices": [],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 3,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 0,
+          "residualRankGF2": 0,
+          "residualMinimumDegree": null,
+          "residualDegreeHistogram": {}
+        }
+      }
+    },
+    {
+      "trialIndex": 9,
+      "algorithmSeed": 1858811131,
+      "channelSeed": 1043442532,
+      "zeroDropoutReceivedAll": true,
+      "adaptiveAndFixedUseSameEncodedPrefix": true,
+      "variants": {
+        "adaptive": {
+          "requestedOverhead": 0.1,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 20,
+          "symbolArrayLength": 20,
+          "receivedSymbolCount": 20,
+          "peelingCompleted": false,
+          "recoveredSourceSymbolCount": 11,
+          "unresolvedSourceSymbolIndices": [
+            3,
+            6,
+            7,
+            9,
+            10,
+            11,
+            13
+          ],
+          "equationRankGF2": 16,
+          "fullRank": false,
+          "duplicateNeighbourhoodCount": 0,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 6,
+          "residualRankGF2": 5,
+          "residualMinimumDegree": 2,
+          "residualDegreeHistogram": {
+            "2": 2,
+            "3": 2,
+            "4": 2
+          }
+        },
+        "fixed": {
+          "requestedOverhead": 1.5,
+          "sourceSymbolCount": 18,
+          "metadataEncodedSymbolCount": 45,
+          "symbolArrayLength": 45,
+          "receivedSymbolCount": 45,
+          "peelingCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolIndices": [],
+          "equationRankGF2": 18,
+          "fullRank": true,
+          "duplicateNeighbourhoodCount": 2,
+          "generatedEquationPayloadsMatchSourceXOR": true,
+          "residualEquationCount": 0,
+          "residualRankGF2": 0,
+          "residualMinimumDegree": null,
+          "residualDegreeHistogram": {}
+        }
+      }
+    }
+  ]
+}

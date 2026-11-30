@@ -240,7 +240,10 @@ function evaluationTrialsCsv(evaluation, trials) {
     'reasonCode', 'reasonMessage', 'originalSha256', 'recoveredSha256',
     'realizedErrorCount', 'realizedErrorRate', 'substitutionCount', 'insertionCount',
     'deletionCount', 'droppedStrandCount', 'droppedNucleotideCount', 'bitErrorRate',
-    'nucleotideErrorRate', 'metricsJson', 'detailsJson',
+    'nucleotideErrorRate', 'caarAdaptiveRecoveredSha256', 'caarAdaptiveDecodeCompletion',
+    'caarFixedRecoveredSha256', 'caarFixedDecodeCompletion',
+    'fountainDecoderDiagnosticsJson', 'caarAdaptiveDecoderDiagnosticsJson',
+    'caarFixedDecoderDiagnosticsJson', 'metricsJson', 'detailsJson',
     'startedAt', 'completedAt',
   ];
   const algorithmConfiguration = {
@@ -284,6 +287,19 @@ function evaluationTrialsCsv(evaluation, trials) {
         droppedNucleotideCount: trial.metrics?.droppedNucleotideCount,
         bitErrorRate: trial.metrics?.bitErrorRate,
         nucleotideErrorRate: trial.metrics?.nucleotideErrorRate,
+        caarAdaptiveRecoveredSha256: trial.metrics?.caarAdaptiveRecoveredSha256,
+        caarAdaptiveDecodeCompletion: trial.metrics?.caarAdaptiveDecodeCompletion,
+        caarFixedRecoveredSha256: trial.metrics?.caarFixedRecoveredSha256,
+        caarFixedDecodeCompletion: trial.metrics?.caarFixedDecodeCompletion,
+        fountainDecoderDiagnosticsJson: JSON.stringify(
+          trial.details?.fountainDecoderDiagnostics ?? null,
+        ),
+        caarAdaptiveDecoderDiagnosticsJson: JSON.stringify(
+          trial.details?.caar?.adaptive?.decoderDiagnostics ?? null,
+        ),
+        caarFixedDecoderDiagnosticsJson: JSON.stringify(
+          trial.details?.caar?.fixed?.decoderDiagnostics ?? null,
+        ),
         metricsJson: JSON.stringify(trial.metrics),
         detailsJson: JSON.stringify(trial.details),
         startedAt: trial.startedAt,
@@ -308,12 +324,17 @@ function evaluationSummaryCsv(summaries) {
     'caarAdaptiveSuccessCount', 'caarAdaptiveSampleCount', 'caarAdaptiveSuccessRate',
     'caarAdaptiveWilson95Lower', 'caarAdaptiveWilson95Upper', 'caarFixedSuccessCount',
     'caarFixedSampleCount', 'caarFixedSuccessRate', 'caarFixedWilson95Lower',
-    'caarFixedWilson95Upper', 'caarPairedTrialCount', 'realizedErrorCountMean',
+    'caarFixedWilson95Upper', 'caarPairedTrialCount',
+    'caarAdaptiveOnlySuccessCount', 'caarFixedOnlySuccessCount',
+    'caarBothSuccessCount', 'caarBothFailedCount', 'caarPairedSuccessRateDifference',
+    'caarPairedSuccessRateDifferenceCI95Lower', 'caarPairedSuccessRateDifferenceCI95Upper',
+    'caarPairedSuccessRateDifferenceCI95Status', 'realizedErrorCountMean',
     'realizedErrorCountSampleCount', 'realizedErrorRateMean', 'realizedErrorRateSampleCount',
     'caarFixedRealizedErrorCountMean', 'caarFixedRealizedErrorCountSampleCount',
     'caarFixedRealizedErrorRateMean', 'caarFixedRealizedErrorRateSampleCount',
     'metricName', 'metricSampleCount', 'mean', 'standardDeviation', 'minimum',
     'maximum', 'median', 'confidenceInterval95Lower', 'confidenceInterval95Upper',
+    'confidenceInterval95Status',
   ];
   const rows = [];
   for (const summary of summaries) {
@@ -356,6 +377,17 @@ function evaluationSummaryCsv(summaries) {
         caarFixedWilson95Lower: summary.caarFixedRecoveryWilson95?.lower,
         caarFixedWilson95Upper: summary.caarFixedRecoveryWilson95?.upper,
         caarPairedTrialCount: summary.caarPairedTrialCount,
+        caarAdaptiveOnlySuccessCount: summary.caarAdaptiveOnlySuccessCount,
+        caarFixedOnlySuccessCount: summary.caarFixedOnlySuccessCount,
+        caarBothSuccessCount: summary.caarBothSuccessCount,
+        caarBothFailedCount: summary.caarBothFailedCount,
+        caarPairedSuccessRateDifference: summary.caarPairedSuccessRateDifference,
+        caarPairedSuccessRateDifferenceCI95Lower:
+          summary.caarPairedSuccessRateDifferenceConfidenceInterval95?.lower,
+        caarPairedSuccessRateDifferenceCI95Upper:
+          summary.caarPairedSuccessRateDifferenceConfidenceInterval95?.upper,
+        caarPairedSuccessRateDifferenceCI95Status:
+          summary.caarPairedSuccessRateDifferenceIntervalStatus,
         realizedErrorCountMean: summary.metrics.realizedErrorCount.mean,
         realizedErrorCountSampleCount: summary.metrics.realizedErrorCount.sampleCount,
         realizedErrorRateMean: summary.metrics.realizedErrorRate.mean,
@@ -373,6 +405,8 @@ function evaluationSummaryCsv(summaries) {
         median: metric.median,
         confidenceInterval95Lower: metric.confidenceInterval95?.lower,
         confidenceInterval95Upper: metric.confidenceInterval95?.upper,
+        confidenceInterval95Status: metric.confidenceInterval95Status ??
+          (metric.confidenceInterval95 ? 'ESTIMATED' : 'UNAVAILABLE'),
       });
     }
   }

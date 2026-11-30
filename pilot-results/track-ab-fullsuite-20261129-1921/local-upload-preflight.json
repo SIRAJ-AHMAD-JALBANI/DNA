@@ -1,0 +1,74 @@
+{
+  "applicationUploadValidatorPassed": true,
+  "priorLocalFixtureHashesUnchanged": true,
+  "baselineDatasetCount": 7,
+  "baselineEvaluationCount": 5,
+  "checked": [
+    {
+      "path": "txt-1k.txt",
+      "sizeBytes": 1024,
+      "sha256": "636c6af19ce7b59b468dbe30c14656dece1c7c7739727e7d2aa5b936f55fcdef",
+      "declaredMimeType": "text/plain",
+      "applicationValidator": {
+        "extension": ".txt",
+        "mimeType": "text/plain",
+        "detectedMimeType": "text/plain"
+      }
+    },
+    {
+      "path": "csv-1k.csv",
+      "sizeBytes": 1024,
+      "sha256": "511e497bd49c30e2f772c0c71a918c05b27321d1d91200089e1991e40960404e",
+      "declaredMimeType": "text/csv",
+      "applicationValidator": {
+        "extension": ".csv",
+        "mimeType": "text/csv",
+        "detectedMimeType": "text/csv"
+      }
+    },
+    {
+      "path": "txt-10k.txt",
+      "sizeBytes": 10240,
+      "sha256": "7905c6bc91973ed570b7869c6cbbc6f5b6fb8640421b7d362f23bc5472ae7e32",
+      "declaredMimeType": "text/plain",
+      "applicationValidator": {
+        "extension": ".txt",
+        "mimeType": "text/plain",
+        "detectedMimeType": "text/plain"
+      }
+    },
+    {
+      "path": "csv-10k.csv",
+      "sizeBytes": 10240,
+      "sha256": "cdbb7ab88d876b7a401afa6059471b84ce077a2acb154a35c59850d2e982a9d3",
+      "declaredMimeType": "text/csv",
+      "applicationValidator": {
+        "extension": ".csv",
+        "mimeType": "text/csv",
+        "detectedMimeType": "text/csv"
+      }
+    },
+    {
+      "path": "txt-100k.txt",
+      "sizeBytes": 102400,
+      "sha256": "2b26e1a31f824343bf2085a139caf0119e339e09c93d31e53e942cf4316579ab",
+      "declaredMimeType": "text/plain",
+      "applicationValidator": {
+        "extension": ".txt",
+        "mimeType": "text/plain",
+        "detectedMimeType": "text/plain"
+      }
+    },
+    {
+      "path": "csv-100k.csv",
+      "sizeBytes": 102400,
+      "sha256": "04883f50c78708d0b04ff89194eebab0a318fed9a552d243ed14d1f1bf6b3350",
+      "declaredMimeType": "text/csv",
+      "applicationValidator": {
+        "extension": ".csv",
+        "mimeType": "text/csv",
+        "detectedMimeType": "text/csv"
+      }
+    }
+  ]
+}

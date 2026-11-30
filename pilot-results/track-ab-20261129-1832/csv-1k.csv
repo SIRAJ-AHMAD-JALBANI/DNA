@@ -1,0 +1,11 @@
+record_id,category,payload_pattern,measurement,notes
+000000,encoding,ACGTACGT,0,"representative replicate 0, repeated baseline note"
+000001,sequencing,ACGTACGTACGTACGT,17,"representative replicate 1, repeated baseline note"
+000002,recovery,ACGTACGTACGTACGTACGTACGT,34,"representative replicate 2, repeated baseline note"
+000003,storage,ACGTACGTACGTACGTACGTACGTACGTACGT,51,"representative replicate 3, repeated baseline note"
+000004,redundancy,ACGTACGT,68,"representative replicate 4, repeated baseline note"
+000005,integrity,ACGTACGTACGTACGT,85,"representative replicate 0, repeated baseline note"
+000006,encoding,ACGTACGTACGTACGTACGTACGT,1,"representative replicate 1, repeated baseline note"
+000007,sequencing,ACGTACGTACGTACGTACGTACGTACGTACGT,18,"representative replicate 2, repeated baseline note"
+000008,recovery,ACGTACGT,35,"representative replicate 3, repeated baseline note"
+000009,storage,ACGTACGTACGTACGT,52,"repetitive filler, deterministicRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"

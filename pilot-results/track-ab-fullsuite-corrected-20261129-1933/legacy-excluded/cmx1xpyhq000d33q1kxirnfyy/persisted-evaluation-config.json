@@ -1,0 +1,95 @@
+{
+  "evaluationPublicId": "cmx1xpyhq000d33q1kxirnfyy",
+  "track": "A",
+  "kind": "legacy-excluded",
+  "configuration": {
+    "methods": [
+      "BASELINE",
+      "REED_SOLOMON"
+    ],
+    "options": {
+      "caarSafetyFactor": 1.5,
+      "fountainOverhead": 1.5,
+      "fountainSymbolSize": 64,
+      "caarMaximumOverhead": 5,
+      "caarMinimumOverhead": 0.1,
+      "reedSolomonParityLength": 16
+    },
+    "conditions": [
+      {
+        "label": "substitution 0%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:0",
+        "requestedRate": 0,
+        "requestedRatePercent": 0
+      },
+      {
+        "label": "substitution 0.25%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:0.25",
+        "requestedRate": 0.0025,
+        "requestedRatePercent": 0.25
+      },
+      {
+        "label": "substitution 1%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:1",
+        "requestedRate": 0.01,
+        "requestedRatePercent": 1
+      },
+      {
+        "label": "substitution 5%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:5",
+        "requestedRate": 0.05,
+        "requestedRatePercent": 5
+      }
+    ],
+    "masterSeed": 20261129,
+    "trialCount": 30,
+    "constraints": {
+      "maxGcPercent": 60,
+      "minGcPercent": 40,
+      "maxHomopolymerLength": 3
+    },
+    "experimentPublicIds": [
+      "cmx1xnwrt000133q11ajfvd7a",
+      "cmx1xnwta000533q1k2n5hi59",
+      "cmx1xnwuq000933q1w6wxz6ll"
+    ]
+  },
+  "workload": {
+    "methodCount": 2,
+    "datasetCount": 3,
+    "conditionCount": 4,
+    "plannedTrialCount": 720,
+    "trialsPerCondition": 30,
+    "maximumInputMiBRead": 26.015625,
+    "maximumInputBytesRead": 27279360,
+    "unsupportedTrialCount": 0
+  },
+  "plannedTrialCount": 720,
+  "completedTrialCount": 720,
+  "failedTrialCount": 0,
+  "unsupportedCount": 0,
+  "datasets": [
+    {
+      "experimentPublicId": "cmx1xnwrt000133q11ajfvd7a",
+      "name": "txt-1k.txt",
+      "sizeBytes": "1024",
+      "sha256": "636c6af19ce7b59b468dbe30c14656dece1c7c7739727e7d2aa5b936f55fcdef"
+    },
+    {
+      "experimentPublicId": "cmx1xnwta000533q1k2n5hi59",
+      "name": "txt-10k.txt",
+      "sizeBytes": "10240",
+      "sha256": "7905c6bc91973ed570b7869c6cbbc6f5b6fb8640421b7d362f23bc5472ae7e32"
+    },
+    {
+      "experimentPublicId": "cmx1xnwuq000933q1w6wxz6ll",
+      "name": "txt-100k.txt",
+      "sizeBytes": "102400",
+      "sha256": "2b26e1a31f824343bf2085a139caf0119e339e09c93d31e53e942cf4316579ab"
+    }
+  ]
+}

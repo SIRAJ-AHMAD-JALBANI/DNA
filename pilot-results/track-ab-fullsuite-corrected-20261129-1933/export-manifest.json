@@ -1,0 +1,226 @@
+{
+  "capturedAt": "2026-11-30T05:55:39.045Z",
+  "exportCount": 10,
+  "evaluations": [
+    {
+      "evaluationPublicId": "cmx1y0k3o000dpu205u857mt2",
+      "key": "track-a-txt",
+      "track": "A",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 720,
+      "completedTrialCount": 720,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 720,
+      "rawCsvBytes": 2968491,
+      "aggregateCsvBytes": 510329,
+      "files": {
+        "rawCsv": "evaluations/track-a-txt/raw-trials.csv",
+        "aggregateCsv": "evaluations/track-a-txt/aggregate.csv",
+        "fullJson": "evaluations/track-a-txt/evaluation.json",
+        "aggregateJson": "evaluations/track-a-txt/aggregate.json",
+        "dashboardSummary": "evaluations/track-a-txt/dashboard-summary.json",
+        "configuration": "evaluations/track-a-txt/persisted-evaluation-config.json"
+      }
+    },
+    {
+      "evaluationPublicId": "cmx1y17de000fpu20mvlmff6y",
+      "key": "track-a-csv",
+      "track": "A",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 720,
+      "completedTrialCount": 720,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 720,
+      "rawCsvBytes": 2967112,
+      "aggregateCsvBytes": 520353,
+      "files": {
+        "rawCsv": "evaluations/track-a-csv/raw-trials.csv",
+        "aggregateCsv": "evaluations/track-a-csv/aggregate.csv",
+        "fullJson": "evaluations/track-a-csv/evaluation.json",
+        "aggregateJson": "evaluations/track-a-csv/aggregate.json",
+        "dashboardSummary": "evaluations/track-a-csv/dashboard-summary.json",
+        "configuration": "evaluations/track-a-csv/persisted-evaluation-config.json"
+      }
+    },
+    {
+      "evaluationPublicId": "cmx1ymbb7000hpu20lhtwgbj0",
+      "key": "track-b-txt-1k",
+      "track": "B",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 360,
+      "rawCsvBytes": 1652946,
+      "aggregateCsvBytes": 329816,
+      "files": {
+        "rawCsv": "evaluations/track-b-txt-1k/raw-trials.csv",
+        "aggregateCsv": "evaluations/track-b-txt-1k/aggregate.csv",
+        "fullJson": "evaluations/track-b-txt-1k/evaluation.json",
+        "aggregateJson": "evaluations/track-b-txt-1k/aggregate.json",
+        "dashboardSummary": "evaluations/track-b-txt-1k/dashboard-summary.json",
+        "configuration": "evaluations/track-b-txt-1k/persisted-evaluation-config.json"
+      }
+    },
+    {
+      "evaluationPublicId": "cmx1ymbhg000jpu205zis66f1",
+      "key": "track-b-csv-1k",
+      "track": "B",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 360,
+      "rawCsvBytes": 1652878,
+      "aggregateCsvBytes": 323998,
+      "files": {
+        "rawCsv": "evaluations/track-b-csv-1k/raw-trials.csv",
+        "aggregateCsv": "evaluations/track-b-csv-1k/aggregate.csv",
+        "fullJson": "evaluations/track-b-csv-1k/evaluation.json",
+        "aggregateJson": "evaluations/track-b-csv-1k/aggregate.json",
+        "dashboardSummary": "evaluations/track-b-csv-1k/dashboard-summary.json",
+        "configuration": "evaluations/track-b-csv-1k/persisted-evaluation-config.json"
+      }
+    },
+    {
+      "evaluationPublicId": "cmx1ymbn1000lpu20839poyby",
+      "key": "track-b-txt-10k",
+      "track": "B",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 360,
+      "rawCsvBytes": 1675210,
+      "aggregateCsvBytes": 295349,
+      "files": {
+        "rawCsv": "evaluations/track-b-txt-10k/raw-trials.csv",
+        "aggregateCsv": "evaluations/track-b-txt-10k/aggregate.csv",
+        "fullJson": "evaluations/track-b-txt-10k/evaluation.json",
+        "aggregateJson": "evaluations/track-b-txt-10k/aggregate.json",
+        "dashboardSummary": "evaluations/track-b-txt-10k/dashboard-summary.json",
+        "configuration": "evaluations/track-b-txt-10k/persisted-evaluation-config.json"
+      }
+    },
+    {
+      "evaluationPublicId": "cmx1z786k000npu20t7d3rqob",
+      "key": "track-b-csv-10k",
+      "track": "B",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 360,
+      "rawCsvBytes": 1673805,
+      "aggregateCsvBytes": 301497,
+      "files": {
+        "rawCsv": "evaluations/track-b-csv-10k/raw-trials.csv",
+        "aggregateCsv": "evaluations/track-b-csv-10k/aggregate.csv",
+        "fullJson": "evaluations/track-b-csv-10k/evaluation.json",
+        "aggregateJson": "evaluations/track-b-csv-10k/aggregate.json",
+        "dashboardSummary": "evaluations/track-b-csv-10k/dashboard-summary.json",
+        "configuration": "evaluations/track-b-csv-10k/persisted-evaluation-config.json"
+      }
+    },
+    {
+      "evaluationPublicId": "cmx1z78bn000ppu20qt4a32vt",
+      "key": "track-b-txt-100k",
+      "track": "B",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 360,
+      "rawCsvBytes": 1693590,
+      "aggregateCsvBytes": 294755,
+      "files": {
+        "rawCsv": "evaluations/track-b-txt-100k/raw-trials.csv",
+        "aggregateCsv": "evaluations/track-b-txt-100k/aggregate.csv",
+        "fullJson": "evaluations/track-b-txt-100k/evaluation.json",
+        "aggregateJson": "evaluations/track-b-txt-100k/aggregate.json",
+        "dashboardSummary": "evaluations/track-b-txt-100k/dashboard-summary.json",
+        "configuration": "evaluations/track-b-txt-100k/persisted-evaluation-config.json"
+      }
+    },
+    {
+      "evaluationPublicId": "cmx2u1tel0001g8vhh0f3h0oo",
+      "key": "track-b-csv-100k",
+      "track": "B",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 360,
+      "rawCsvBytes": 1694154,
+      "aggregateCsvBytes": 287461,
+      "files": {
+        "rawCsv": "evaluations/track-b-csv-100k/raw-trials.csv",
+        "aggregateCsv": "evaluations/track-b-csv-100k/aggregate.csv",
+        "fullJson": "evaluations/track-b-csv-100k/evaluation.json",
+        "aggregateJson": "evaluations/track-b-csv-100k/aggregate.json",
+        "dashboardSummary": "evaluations/track-b-csv-100k/dashboard-summary.json",
+        "configuration": "evaluations/track-b-csv-100k/persisted-evaluation-config.json"
+      }
+    },
+    {
+      "evaluationPublicId": "cmx1xpyhq000d33q1kxirnfyy",
+      "key": "track-a-txt",
+      "track": "A",
+      "kind": "legacy-excluded",
+      "status": "COMPLETED",
+      "plannedTrialCount": 720,
+      "completedTrialCount": 720,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 720,
+      "rawCsvBytes": 2946908,
+      "aggregateCsvBytes": 516595,
+      "files": {
+        "rawCsv": "legacy-excluded/cmx1xpyhq000d33q1kxirnfyy/raw-trials.csv",
+        "aggregateCsv": "legacy-excluded/cmx1xpyhq000d33q1kxirnfyy/aggregate.csv",
+        "fullJson": "legacy-excluded/cmx1xpyhq000d33q1kxirnfyy/evaluation.json",
+        "aggregateJson": "legacy-excluded/cmx1xpyhq000d33q1kxirnfyy/aggregate.json",
+        "dashboardSummary": "legacy-excluded/cmx1xpyhq000d33q1kxirnfyy/dashboard-summary.json",
+        "configuration": "legacy-excluded/cmx1xpyhq000d33q1kxirnfyy/persisted-evaluation-config.json"
+      }
+    },
+    {
+      "evaluationPublicId": "cmx1xqtnl000f33q1o7t9k8m4",
+      "key": "track-a-csv",
+      "track": "A",
+      "kind": "legacy-excluded",
+      "status": "COMPLETED",
+      "plannedTrialCount": 720,
+      "completedTrialCount": 720,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "trialRows": 720,
+      "rawCsvBytes": 2942444,
+      "aggregateCsvBytes": 504864,
+      "files": {
+        "rawCsv": "legacy-excluded/cmx1xqtnl000f33q1o7t9k8m4/raw-trials.csv",
+        "aggregateCsv": "legacy-excluded/cmx1xqtnl000f33q1o7t9k8m4/aggregate.csv",
+        "fullJson": "legacy-excluded/cmx1xqtnl000f33q1o7t9k8m4/evaluation.json",
+        "aggregateJson": "legacy-excluded/cmx1xqtnl000f33q1o7t9k8m4/aggregate.json",
+        "dashboardSummary": "legacy-excluded/cmx1xqtnl000f33q1o7t9k8m4/dashboard-summary.json",
+        "configuration": "legacy-excluded/cmx1xqtnl000f33q1o7t9k8m4/persisted-evaluation-config.json"
+      }
+    }
+  ]
+}

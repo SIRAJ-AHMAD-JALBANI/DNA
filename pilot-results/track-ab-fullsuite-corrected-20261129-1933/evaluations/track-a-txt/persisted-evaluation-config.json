@@ -1,0 +1,95 @@
+{
+  "evaluationPublicId": "cmx1y0k3o000dpu205u857mt2",
+  "track": "A",
+  "kind": "corrected",
+  "configuration": {
+    "methods": [
+      "BASELINE",
+      "REED_SOLOMON"
+    ],
+    "options": {
+      "caarSafetyFactor": 1.5,
+      "fountainOverhead": 1.5,
+      "fountainSymbolSize": 64,
+      "caarMaximumOverhead": 5,
+      "caarMinimumOverhead": 0.1,
+      "reedSolomonParityLength": 16
+    },
+    "conditions": [
+      {
+        "label": "substitution 0%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:0",
+        "requestedRate": 0,
+        "requestedRatePercent": 0
+      },
+      {
+        "label": "substitution 0.25%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:0.25",
+        "requestedRate": 0.0025,
+        "requestedRatePercent": 0.25
+      },
+      {
+        "label": "substitution 1%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:1",
+        "requestedRate": 0.01,
+        "requestedRatePercent": 1
+      },
+      {
+        "label": "substitution 5%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:5",
+        "requestedRate": 0.05,
+        "requestedRatePercent": 5
+      }
+    ],
+    "masterSeed": 20261129,
+    "trialCount": 30,
+    "constraints": {
+      "maxGcPercent": 60,
+      "minGcPercent": 40,
+      "maxHomopolymerLength": 3
+    },
+    "experimentPublicIds": [
+      "cmx1xzz8s0001pu209wowwmrj",
+      "cmx1xzzao0005pu20lcss9mkl",
+      "cmx1xzzcd0009pu20kfyo4xmz"
+    ]
+  },
+  "workload": {
+    "methodCount": 2,
+    "datasetCount": 3,
+    "conditionCount": 4,
+    "plannedTrialCount": 720,
+    "trialsPerCondition": 30,
+    "maximumInputMiBRead": 26.05728149414062,
+    "maximumInputBytesRead": 27323040,
+    "unsupportedTrialCount": 0
+  },
+  "plannedTrialCount": 720,
+  "completedTrialCount": 720,
+  "failedTrialCount": 0,
+  "unsupportedCount": 0,
+  "datasets": [
+    {
+      "experimentPublicId": "cmx1xzz8s0001pu209wowwmrj",
+      "name": "corrected-v2-txt-1k.txt",
+      "sizeBytes": "1070",
+      "sha256": "9a6993fbea0bd826b701eaf4e84e03b98e74624ed6945a8584e35c9da0ec7f49"
+    },
+    {
+      "experimentPublicId": "cmx1xzzao0005pu20lcss9mkl",
+      "name": "corrected-v2-txt-10k.txt",
+      "sizeBytes": "10290",
+      "sha256": "090425fa4090165ead48e8b554d6c39d839892775c4a200cccf3ba074f2be57a"
+    },
+    {
+      "experimentPublicId": "cmx1xzzcd0009pu20kfyo4xmz",
+      "name": "corrected-v2-txt-100k.txt",
+      "sizeBytes": "102486",
+      "sha256": "c8a0065957825ddd6b549ffd01558e6d57bcf0b7be95a195fe9b864ce4c18d1d"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+A careful archive records observations, dates, and a way to verify the original file. Measurements remain separate from interpretation.
+
+At dawn, a field team notes air temperature, cloud cover, and river level. A second observer checks the instruments. Corrections preserve the first reading.
+
+Encoding may add symbols to help recover information after strand loss, but redundancy cannot promise decoder completion. Record sent, received, recovered, and unresolved symbols.
+
+Before encoding, each input receives a SHA-256 digest. Verify recovery against it. Also record requested loss, realized loss, random seed, and decode completion.
+
+Small files make symbol counts visible, yet cannot establish broad reliability. Repeatable trials reveal behavior; uncertainty limits general conclusions.
+
+Adaptive and fixed paths keep separate hashes, diagnostics, and overhead. Paired indices do not imply identical encoded symbols.
+
+Reconcile exports with persisted trials. Successful hashes must match the source; unavailable diagnostics remain null. Preserve this fixture to support reproduction.

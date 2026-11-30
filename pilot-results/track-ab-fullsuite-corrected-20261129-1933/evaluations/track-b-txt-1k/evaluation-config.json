@@ -1,0 +1,130 @@
+{
+  "evaluationKey": "track-b-txt-1k",
+  "evaluationPublicId": "cmx1ymbb7000hpu20lhtwgbj0",
+  "track": "B",
+  "status": "PENDING",
+  "submittedRequest": {
+    "experimentPublicIds": [
+      "cmx1xzz8s0001pu209wowwmrj"
+    ],
+    "methods": [
+      "BASELINE",
+      "FOUNTAIN",
+      "CAAR"
+    ],
+    "channelTypes": [
+      "DROPOUT"
+    ],
+    "errorRatesPercent": [
+      0,
+      5,
+      20,
+      50
+    ],
+    "trialCount": 30,
+    "seed": 20261129,
+    "options": {
+      "reedSolomonParityLength": 16,
+      "fountainSymbolSize": 64,
+      "fountainOverhead": 1.5,
+      "caarMinimumOverhead": 0.1,
+      "caarMaximumOverhead": 5,
+      "caarSafetyFactor": 1.5
+    },
+    "constraints": {
+      "minGcPercent": 40,
+      "maxGcPercent": 60,
+      "maxHomopolymerLength": 3
+    }
+  },
+  "normalizedConfiguration": {
+    "experimentPublicIds": [
+      "cmx1xzz8s0001pu209wowwmrj"
+    ],
+    "methods": [
+      "BASELINE",
+      "FOUNTAIN",
+      "CAAR"
+    ],
+    "conditions": [
+      {
+        "conditionKey": "DROPOUT:0",
+        "channelType": "DROPOUT",
+        "requestedRate": 0,
+        "requestedRatePercent": 0,
+        "label": "dropout 0%"
+      },
+      {
+        "conditionKey": "DROPOUT:5",
+        "channelType": "DROPOUT",
+        "requestedRate": 0.05,
+        "requestedRatePercent": 5,
+        "label": "dropout 5%"
+      },
+      {
+        "conditionKey": "DROPOUT:20",
+        "channelType": "DROPOUT",
+        "requestedRate": 0.2,
+        "requestedRatePercent": 20,
+        "label": "dropout 20%"
+      },
+      {
+        "conditionKey": "DROPOUT:50",
+        "channelType": "DROPOUT",
+        "requestedRate": 0.5,
+        "requestedRatePercent": 50,
+        "label": "dropout 50%"
+      }
+    ],
+    "trialCount": 30,
+    "masterSeed": 20261129,
+    "options": {
+      "reedSolomonParityLength": 16,
+      "fountainSymbolSize": 64,
+      "fountainOverhead": 1.5,
+      "caarMinimumOverhead": 0.1,
+      "caarMaximumOverhead": 5,
+      "caarSafetyFactor": 1.5
+    },
+    "constraints": {
+      "minGcPercent": 40,
+      "maxGcPercent": 60,
+      "maxHomopolymerLength": 3
+    }
+  },
+  "workload": {
+    "datasetCount": 1,
+    "methodCount": 3,
+    "conditionCount": 4,
+    "trialsPerCondition": 30,
+    "plannedTrialCount": 360,
+    "unsupportedTrialCount": 0,
+    "maximumInputBytesRead": 385200,
+    "maximumInputMiBRead": 0.3673553466796875
+  },
+  "expected": {
+    "datasetCount": 1,
+    "methodCount": 3,
+    "conditionCount": 4,
+    "trialsPerCondition": 30,
+    "plannedTrialCount": 360,
+    "unsupportedTrialCount": 0
+  },
+  "datasets": [
+    {
+      "fixturePath": "txt-1k.txt",
+      "uploadName": "corrected-v2-txt-1k.txt",
+      "format": "TXT",
+      "experimentPublicId": "cmx1xzz8s0001pu209wowwmrj",
+      "sizeBytes": 1070,
+      "sha256": "9a6993fbea0bd826b701eaf4e84e03b98e74624ed6945a8584e35c9da0ec7f49",
+      "status": "PENDING",
+      "fixtureCopy": "fixtures/txt-1k.txt"
+    }
+  ],
+  "seedStrategy": {
+    "masterSeed": 20261129,
+    "channelSeeds": "deterministic and paired across methods for the same dataset SHA-256, condition, and trial index",
+    "algorithmSeeds": "distinct deterministic per method/trial; preserved in raw trial exports"
+  }
+}

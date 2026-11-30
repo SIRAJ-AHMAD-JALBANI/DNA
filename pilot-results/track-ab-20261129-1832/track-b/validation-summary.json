@@ -1,0 +1,262 @@
+{
+  "track": "B",
+  "evaluationCount": 3,
+  "plannedTrialCount": 1080,
+  "completedTrialCount": 1080,
+  "failedTrialCount": 0,
+  "unsupportedCount": 0,
+  "evaluations": [
+    {
+      "evaluationPublicId": "cmx1wjl6s000fojg8bvg08twx",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "persistedTrialRows": 360,
+      "trialStatusCounts": {
+        "COMPLETED": 360
+      },
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "dataset": {
+        "publicId": "cmx1vuz5s0007ojg8s1pyhtrs",
+        "path": "csv-1k.csv",
+        "sizeBytes": 1024,
+        "sha256": "dfc2ed097d065f35c927ca8eede9fe4abe265789e919e30b256a0aafee06e3a0",
+        "localFixtureHashMatches": true
+      },
+      "methods": [
+        "BASELINE",
+        "FOUNTAIN",
+        "CAAR"
+      ],
+      "conditions": [
+        {
+          "label": "dropout 0%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "dropout 5%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        },
+        {
+          "label": "dropout 20%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:20",
+          "requestedRate": 0.2,
+          "requestedRatePercent": 20
+        },
+        {
+          "label": "dropout 50%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:50",
+          "requestedRate": 0.5,
+          "requestedRatePercent": 50
+        }
+      ],
+      "trialCountPerMethodCondition": 30,
+      "masterSeed": 20261129,
+      "seedChecks": {
+        "deterministicChannelAndAlgorithmSeedsRecomputed": 720,
+        "pairedChannelSeedGroups": 120,
+        "uniqueAlgorithmSeeds": 360
+      },
+      "rawCsvRows": 360,
+      "rawCsvJsonIdentityAndNestedFieldChecks": 6840,
+      "aggregateCsvRows": 636,
+      "aggregateMetricRowsChecked": 636,
+      "independentWilsonIntervalChecks": 44,
+      "independentStudentTContinuousMetricChecks": 636,
+      "dashboardDetailSummaryMatchesExportWithin1e-12": true,
+      "caarPairedTrials": 120,
+      "zeroDropout": {
+        "trials": 90,
+        "realizedErrorFreeTrials": 90,
+        "caarAdaptiveSuccessCount": 1,
+        "caarAdaptiveSampleCount": 30,
+        "caarFixedSuccessCount": 30,
+        "caarFixedSampleCount": 30,
+        "caarInsufficientSymbolsOutcomes": 29
+      },
+      "attemptCounts": {
+        "1": 360
+      },
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 45069
+    },
+    {
+      "evaluationPublicId": "cmx1wjld1000hojg83rimapir",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "persistedTrialRows": 360,
+      "trialStatusCounts": {
+        "COMPLETED": 360
+      },
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "dataset": {
+        "publicId": "cmx1vuz6a0009ojg8z0y65qxk",
+        "path": "csv-10k.csv",
+        "sizeBytes": 10240,
+        "sha256": "7ce81aaa569bb73ad47ed08ce459266a08f531062e97188e53d3d991472813f5",
+        "localFixtureHashMatches": true
+      },
+      "methods": [
+        "BASELINE",
+        "FOUNTAIN",
+        "CAAR"
+      ],
+      "conditions": [
+        {
+          "label": "dropout 0%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "dropout 5%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        },
+        {
+          "label": "dropout 20%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:20",
+          "requestedRate": 0.2,
+          "requestedRatePercent": 20
+        },
+        {
+          "label": "dropout 50%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:50",
+          "requestedRate": 0.5,
+          "requestedRatePercent": 50
+        }
+      ],
+      "trialCountPerMethodCondition": 30,
+      "masterSeed": 20261129,
+      "seedChecks": {
+        "deterministicChannelAndAlgorithmSeedsRecomputed": 720,
+        "pairedChannelSeedGroups": 120,
+        "uniqueAlgorithmSeeds": 360
+      },
+      "rawCsvRows": 360,
+      "rawCsvJsonIdentityAndNestedFieldChecks": 6840,
+      "aggregateCsvRows": 636,
+      "aggregateMetricRowsChecked": 636,
+      "independentWilsonIntervalChecks": 44,
+      "independentStudentTContinuousMetricChecks": 636,
+      "dashboardDetailSummaryMatchesExportWithin1e-12": true,
+      "caarPairedTrials": 120,
+      "zeroDropout": {
+        "trials": 90,
+        "realizedErrorFreeTrials": 90,
+        "caarAdaptiveSuccessCount": 0,
+        "caarAdaptiveSampleCount": 30,
+        "caarFixedSuccessCount": 30,
+        "caarFixedSampleCount": 30,
+        "caarInsufficientSymbolsOutcomes": 30
+      },
+      "attemptCounts": {
+        "1": 360
+      },
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 44971
+    },
+    {
+      "evaluationPublicId": "cmx1wjlir000jojg80dzq6h9e",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "persistedTrialRows": 360,
+      "trialStatusCounts": {
+        "COMPLETED": 360
+      },
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "dataset": {
+        "publicId": "cmx1vuz77000bojg8dachwr3i",
+        "path": "csv-100k.csv",
+        "sizeBytes": 102400,
+        "sha256": "f93adb58b43aa64fd906bffa213f8a530a7a24fe891e5d89abc6bf4b235e21fe",
+        "localFixtureHashMatches": true
+      },
+      "methods": [
+        "BASELINE",
+        "FOUNTAIN",
+        "CAAR"
+      ],
+      "conditions": [
+        {
+          "label": "dropout 0%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "dropout 5%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        },
+        {
+          "label": "dropout 20%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:20",
+          "requestedRate": 0.2,
+          "requestedRatePercent": 20
+        },
+        {
+          "label": "dropout 50%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:50",
+          "requestedRate": 0.5,
+          "requestedRatePercent": 50
+        }
+      ],
+      "trialCountPerMethodCondition": 30,
+      "masterSeed": 20261129,
+      "seedChecks": {
+        "deterministicChannelAndAlgorithmSeedsRecomputed": 720,
+        "pairedChannelSeedGroups": 120,
+        "uniqueAlgorithmSeeds": 360
+      },
+      "rawCsvRows": 360,
+      "rawCsvJsonIdentityAndNestedFieldChecks": 6840,
+      "aggregateCsvRows": 636,
+      "aggregateMetricRowsChecked": 636,
+      "independentWilsonIntervalChecks": 44,
+      "independentStudentTContinuousMetricChecks": 636,
+      "dashboardDetailSummaryMatchesExportWithin1e-12": true,
+      "caarPairedTrials": 120,
+      "zeroDropout": {
+        "trials": 90,
+        "realizedErrorFreeTrials": 90,
+        "caarAdaptiveSuccessCount": 0,
+        "caarAdaptiveSampleCount": 30,
+        "caarFixedSuccessCount": 30,
+        "caarFixedSampleCount": 30,
+        "caarInsufficientSymbolsOutcomes": 30
+      },
+      "attemptCounts": {
+        "1": 360
+      },
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 45009
+    }
+  ],
+  "totalIndependentWilsonChecks": 132,
+  "totalIndependentStudentTChecks": 1908,
+  "totalChecksPassed": 135049
+}

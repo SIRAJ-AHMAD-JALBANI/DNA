@@ -1,0 +1,1041 @@
+Research field notes on sample handling, measurement, and recovery.
+
+Entry 00001 at glasshouse station logged archive swab on 2026-01-01. Reading: temperature 91.39 degrees C; compared with the prior field sheet. Observer note: The seal was intact before transfer.
+
+Entry 00002 at west storage room logged river water on 2026-02-02. Reading: sequence quality 11.18 score; compared with the daily baseline. Observer note: The sample stayed cool during transport.
+
+Entry 00003 at inland survey site logged soil sample on 2026-03-03. Reading: turbidity 29.70 NTU; compared with the site average. Observer note: The seal was intact before transfer.
+
+Entry 00004 at river sampling point logged sensor record on 2026-04-04. Reading: conductivity 56.48 mS/cm; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00005 at river sampling point logged control sample on 2026-05-05. Reading: sample clarity 45.63 score; compared with the calibration record. Observer note: The label matched the field notebook.
+
+Entry 00006 at central bench logged surface water on 2026-06-06. Reading: sample clarity 82.51 score; compared with the daily baseline. Observer note: The measurement was logged for later review.
+
+Entry 00007 at coastal archive logged river water on 2026-07-07. Reading: conductivity 20.60 mS/cm; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00008 at coastal archive logged archive swab on 2026-08-08. Reading: turbidity 37.69 NTU; compared with the daily baseline. Observer note: The measurement was logged for later review.
+
+Entry 00009 at north field station logged sealed tube on 2026-09-09. Reading: sample clarity 55.00 score; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00010 at river sampling point logged sealed tube on 2026-10-10. Reading: salinity 39.70 ppt; compared with the daily baseline. Observer note: No visible change appeared during storage.
+
+Entry 00011 at river sampling point logged archive swab on 2026-11-11. Reading: storage humidity 12.35 percent; compared with the site average. Observer note: The duplicate sample remains available.
+
+Entry 00012 at coastal archive logged river water on 2026-12-12. Reading: sample clarity 75.90 score; compared with the calibration record. Observer note: The seal was intact before transfer.
+
+Entry 00013 at estuary laboratory logged reference vial on 2026-01-13. Reading: temperature 47.41 degrees C; compared with the prior field sheet. Observer note: The sample stayed cool during transport.
+
+Entry 00014 at estuary laboratory logged surface water on 2026-02-14. Reading: conductivity 14.28 mS/cm; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00015 at coastal archive logged reference vial on 2026-03-15. Reading: storage humidity 53.24 percent; compared with the calibration record. Observer note: The reading was repeated after calibration.
+
+Entry 00016 at river sampling point logged sealed tube on 2026-04-16. Reading: salinity 53.97 ppt; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00017 at river sampling point logged reference vial on 2026-05-17. Reading: temperature 28.14 degrees C; compared with the calibration record. Observer note: The reading was repeated after calibration.
+
+Entry 00018 at estuary laboratory logged surface water on 2026-06-18. Reading: recovery time 78.25 seconds; compared with the site average. Observer note: A retained control was checked during review.
+
+Entry 00019 at estuary laboratory logged surface water on 2026-07-19. Reading: turbidity 84.41 NTU; compared with the prior field sheet. Observer note: The duplicate sample remains available.
+
+Entry 00020 at north field station logged surface water on 2026-08-20. Reading: salinity 8.87 ppt; compared with the prior field sheet. Observer note: The seal was intact before transfer.
+
+Entry 00021 at coastal archive logged control sample on 2026-09-21. Reading: conductivity 69.23 mS/cm; compared with the daily baseline. Observer note: The seal was intact before transfer.
+
+Entry 00022 at glasshouse station logged sealed tube on 2026-10-22. Reading: storage humidity 75.44 percent; compared with the morning reading. Observer note: No visible change appeared during storage.
+
+Entry 00023 at estuary laboratory logged surface water on 2026-11-23. Reading: recovery time 39.08 seconds; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00024 at glasshouse station logged surface water on 2026-12-24. Reading: sample clarity 77.06 score; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00025 at estuary laboratory logged sealed tube on 2026-01-25. Reading: temperature 57.34 degrees C; compared with the morning reading. Observer note: The sample stayed cool during transport.
+
+Entry 00026 at west storage room logged sealed tube on 2026-02-26. Reading: conductivity 76.88 mS/cm; compared with the daily baseline. Observer note: No visible change appeared during storage.
+
+Entry 00027 at coastal archive logged archive swab on 2026-03-27. Reading: turbidity 84.67 NTU; compared with the prior field sheet. Observer note: The reading was repeated after calibration.
+
+Entry 00028 at estuary laboratory logged surface water on 2026-04-01. Reading: salinity 22.13 ppt; compared with a retained control. Observer note: The measurement was logged for later review.
+
+Entry 00029 at coastal archive logged soil sample on 2026-05-02. Reading: conductivity 26.45 mS/cm; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00030 at estuary laboratory logged control sample on 2026-06-03. Reading: recovery time 84.98 seconds; compared with the site average. Observer note: A retained control was checked during review.
+
+Entry 00031 at coastal archive logged surface water on 2026-07-04. Reading: sample clarity 7.04 score; compared with a retained control. Observer note: The reading was repeated after calibration.
+
+Entry 00032 at central bench logged sealed tube on 2026-08-05. Reading: temperature 93.34 degrees C; compared with the site average. Observer note: A retained control was checked during review.
+
+Entry 00033 at central bench logged surface water on 2026-09-06. Reading: sample clarity 46.12 score; compared with the morning reading. Observer note: The duplicate sample remains available.
+
+Entry 00034 at west storage room logged river water on 2026-10-07. Reading: sample clarity 4.10 score; compared with the morning reading. Observer note: The label matched the field notebook.
+
+Entry 00035 at inland survey site logged control sample on 2026-11-08. Reading: recovery time 75.14 seconds; compared with the prior field sheet. Observer note: The sample stayed cool during transport.
+
+Entry 00036 at river sampling point logged sealed tube on 2026-12-09. Reading: salinity 33.98 ppt; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00037 at west storage room logged river water on 2026-01-10. Reading: storage humidity 75.28 percent; compared with the calibration record. Observer note: No visible change appeared during storage.
+
+Entry 00038 at river sampling point logged control sample on 2026-02-11. Reading: temperature 33.06 degrees C; compared with the site average. Observer note: The duplicate sample remains available.
+
+Entry 00039 at estuary laboratory logged river water on 2026-03-12. Reading: salinity 27.07 ppt; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00040 at inland survey site logged control sample on 2026-04-13. Reading: recovery time 21.12 seconds; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00041 at north field station logged reference vial on 2026-05-14. Reading: sample clarity 33.76 score; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00042 at west storage room logged sealed tube on 2026-06-15. Reading: temperature 3.72 degrees C; compared with the prior field sheet. Observer note: The label matched the field notebook.
+
+Entry 00043 at west storage room logged sealed tube on 2026-07-16. Reading: sample clarity 51.99 score; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00044 at west storage room logged archive swab on 2026-08-17. Reading: sample clarity 14.59 score; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00045 at inland survey site logged soil sample on 2026-09-18. Reading: sample clarity 71.26 score; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00046 at north field station logged surface water on 2026-10-19. Reading: sample clarity 23.27 score; compared with the morning reading. Observer note: The duplicate sample remains available.
+
+Entry 00047 at coastal archive logged sensor record on 2026-11-20. Reading: conductivity 0.77 mS/cm; compared with the daily baseline. Observer note: The measurement was logged for later review.
+
+Entry 00048 at glasshouse station logged archive swab on 2026-12-21. Reading: turbidity 72.02 NTU; compared with the site average. Observer note: The sample stayed cool during transport.
+
+Entry 00049 at west storage room logged sealed tube on 2026-01-22. Reading: sequence quality 41.40 score; compared with the morning reading. Observer note: The seal was intact before transfer.
+
+Entry 00050 at central bench logged archive swab on 2026-02-23. Reading: recovery time 83.94 seconds; compared with the daily baseline. Observer note: The sample stayed cool during transport.
+
+Entry 00051 at central bench logged sealed tube on 2026-03-24. Reading: turbidity 27.68 NTU; compared with the site average. Observer note: The reading was repeated after calibration.
+
+Entry 00052 at west storage room logged control sample on 2026-04-25. Reading: recovery time 84.13 seconds; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00053 at west storage room logged soil sample on 2026-05-26. Reading: salinity 32.12 ppt; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00054 at river sampling point logged sensor record on 2026-06-27. Reading: sequence quality 45.73 score; compared with the morning reading. Observer note: The measurement was logged for later review.
+
+Entry 00055 at north field station logged surface water on 2026-07-01. Reading: storage humidity 2.35 percent; compared with the daily baseline. Observer note: The measurement was logged for later review.
+
+Entry 00056 at river sampling point logged surface water on 2026-08-02. Reading: salinity 21.63 ppt; compared with the daily baseline. Observer note: No visible change appeared during storage.
+
+Entry 00057 at glasshouse station logged soil sample on 2026-09-03. Reading: turbidity 95.75 NTU; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00058 at estuary laboratory logged soil sample on 2026-10-04. Reading: recovery time 7.35 seconds; compared with the daily baseline. Observer note: The label matched the field notebook.
+
+Entry 00059 at river sampling point logged river water on 2026-11-05. Reading: temperature 6.06 degrees C; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00060 at north field station logged archive swab on 2026-12-06. Reading: temperature 84.89 degrees C; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00061 at west storage room logged river water on 2026-01-07. Reading: storage humidity 98.80 percent; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00062 at river sampling point logged surface water on 2026-02-08. Reading: salinity 39.38 ppt; compared with the calibration record. Observer note: The label matched the field notebook.
+
+Entry 00063 at river sampling point logged sensor record on 2026-03-09. Reading: storage humidity 27.74 percent; compared with the daily baseline. Observer note: The seal was intact before transfer.
+
+Entry 00064 at central bench logged archive swab on 2026-04-10. Reading: sequence quality 7.63 score; compared with the morning reading. Observer note: The seal was intact before transfer.
+
+Entry 00065 at estuary laboratory logged reference vial on 2026-05-11. Reading: sequence quality 90.49 score; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00066 at west storage room logged sensor record on 2026-06-12. Reading: sample clarity 52.11 score; compared with a retained control. Observer note: The seal was intact before transfer.
+
+Entry 00067 at coastal archive logged sensor record on 2026-07-13. Reading: sample clarity 8.05 score; compared with a retained control. Observer note: The label matched the field notebook.
+
+Entry 00068 at glasshouse station logged surface water on 2026-08-14. Reading: storage humidity 7.65 percent; compared with the prior field sheet. Observer note: The sample stayed cool during transport.
+
+Entry 00069 at central bench logged surface water on 2026-09-15. Reading: sample clarity 77.64 score; compared with the prior field sheet. Observer note: No visible change appeared during storage.
+
+Entry 00070 at central bench logged archive swab on 2026-10-16. Reading: recovery time 21.11 seconds; compared with the calibration record. Observer note: The seal was intact before transfer.
+
+Entry 00071 at glasshouse station logged reference vial on 2026-11-17. Reading: sequence quality 25.35 score; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00072 at glasshouse station logged control sample on 2026-12-18. Reading: storage humidity 41.57 percent; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00073 at coastal archive logged surface water on 2026-01-19. Reading: recovery time 62.03 seconds; compared with the daily baseline. Observer note: The sample stayed cool during transport.
+
+Entry 00074 at central bench logged control sample on 2026-02-20. Reading: sample clarity 90.48 score; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00075 at central bench logged surface water on 2026-03-21. Reading: sequence quality 24.67 score; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00076 at inland survey site logged archive swab on 2026-04-22. Reading: sample clarity 87.41 score; compared with the daily baseline. Observer note: The sample stayed cool during transport.
+
+Entry 00077 at inland survey site logged control sample on 2026-05-23. Reading: storage humidity 95.44 percent; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00078 at coastal archive logged soil sample on 2026-06-24. Reading: sample clarity 17.74 score; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00079 at coastal archive logged river water on 2026-07-25. Reading: sequence quality 50.80 score; compared with a retained control. Observer note: The reading was repeated after calibration.
+
+Entry 00080 at river sampling point logged reference vial on 2026-08-26. Reading: conductivity 90.13 mS/cm; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00081 at glasshouse station logged sensor record on 2026-09-27. Reading: salinity 12.00 ppt; compared with the morning reading. Observer note: A retained control was checked during review.
+
+Entry 00082 at river sampling point logged sensor record on 2026-10-01. Reading: recovery time 88.88 seconds; compared with the daily baseline. Observer note: No visible change appeared during storage.
+
+Entry 00083 at glasshouse station logged river water on 2026-11-02. Reading: storage humidity 63.01 percent; compared with the morning reading. Observer note: The label matched the field notebook.
+
+Entry 00084 at glasshouse station logged river water on 2026-12-03. Reading: turbidity 56.88 NTU; compared with the site average. Observer note: A retained control was checked during review.
+
+Entry 00085 at river sampling point logged reference vial on 2026-01-04. Reading: turbidity 41.19 NTU; compared with the prior field sheet. Observer note: The reading was repeated after calibration.
+
+Entry 00086 at west storage room logged surface water on 2026-02-05. Reading: conductivity 53.46 mS/cm; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00087 at glasshouse station logged sealed tube on 2026-03-06. Reading: salinity 99.25 ppt; compared with the daily baseline. Observer note: The label matched the field notebook.
+
+Entry 00088 at river sampling point logged reference vial on 2026-04-07. Reading: recovery time 71.12 seconds; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00089 at central bench logged sealed tube on 2026-05-08. Reading: temperature 6.18 degrees C; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00090 at central bench logged reference vial on 2026-06-09. Reading: sequence quality 99.06 score; compared with the site average. Observer note: The duplicate sample remains available.
+
+Entry 00091 at north field station logged archive swab on 2026-07-10. Reading: temperature 31.24 degrees C; compared with the prior field sheet. Observer note: The label matched the field notebook.
+
+Entry 00092 at west storage room logged reference vial on 2026-08-11. Reading: temperature 96.84 degrees C; compared with the morning reading. Observer note: The seal was intact before transfer.
+
+Entry 00093 at estuary laboratory logged soil sample on 2026-09-12. Reading: conductivity 44.71 mS/cm; compared with the prior field sheet. Observer note: The sample stayed cool during transport.
+
+Entry 00094 at north field station logged soil sample on 2026-10-13. Reading: conductivity 43.47 mS/cm; compared with a retained control. Observer note: The label matched the field notebook.
+
+Entry 00095 at glasshouse station logged soil sample on 2026-11-14. Reading: conductivity 5.30 mS/cm; compared with the prior field sheet. Observer note: The reading was repeated after calibration.
+
+Entry 00096 at north field station logged surface water on 2026-12-15. Reading: recovery time 29.95 seconds; compared with the daily baseline. Observer note: The seal was intact before transfer.
+
+Entry 00097 at inland survey site logged river water on 2026-01-16. Reading: salinity 73.77 ppt; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00098 at central bench logged sealed tube on 2026-02-17. Reading: salinity 73.05 ppt; compared with the daily baseline. Observer note: The sample stayed cool during transport.
+
+Entry 00099 at coastal archive logged sealed tube on 2026-03-18. Reading: temperature 48.69 degrees C; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00100 at central bench logged river water on 2026-04-19. Reading: salinity 57.11 ppt; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00101 at west storage room logged river water on 2026-05-20. Reading: recovery time 25.34 seconds; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00102 at north field station logged control sample on 2026-06-21. Reading: conductivity 77.61 mS/cm; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00103 at inland survey site logged reference vial on 2026-07-22. Reading: salinity 58.39 ppt; compared with the site average. Observer note: The seal was intact before transfer.
+
+Entry 00104 at west storage room logged reference vial on 2026-08-23. Reading: turbidity 24.85 NTU; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00105 at coastal archive logged sensor record on 2026-09-24. Reading: temperature 97.47 degrees C; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00106 at inland survey site logged sensor record on 2026-10-25. Reading: storage humidity 65.27 percent; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00107 at west storage room logged surface water on 2026-11-26. Reading: conductivity 9.97 mS/cm; compared with a retained control. Observer note: A retained control was checked during review.
+
+Entry 00108 at coastal archive logged sensor record on 2026-12-27. Reading: turbidity 23.98 NTU; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00109 at coastal archive logged control sample on 2026-01-01. Reading: turbidity 55.02 NTU; compared with the morning reading. Observer note: The duplicate sample remains available.
+
+Entry 00110 at inland survey site logged control sample on 2026-02-02. Reading: temperature 58.27 degrees C; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00111 at west storage room logged river water on 2026-03-03. Reading: sample clarity 44.95 score; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00112 at glasshouse station logged archive swab on 2026-04-04. Reading: sequence quality 81.50 score; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00113 at coastal archive logged reference vial on 2026-05-05. Reading: sequence quality 80.07 score; compared with the prior field sheet. Observer note: The sample stayed cool during transport.
+
+Entry 00114 at north field station logged reference vial on 2026-06-06. Reading: turbidity 7.71 NTU; compared with the daily baseline. Observer note: The sample stayed cool during transport.
+
+Entry 00115 at coastal archive logged soil sample on 2026-07-07. Reading: sequence quality 75.88 score; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00116 at coastal archive logged soil sample on 2026-08-08. Reading: temperature 57.98 degrees C; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00117 at coastal archive logged archive swab on 2026-09-09. Reading: sample clarity 32.50 score; compared with the site average. Observer note: The duplicate sample remains available.
+
+Entry 00118 at inland survey site logged sealed tube on 2026-10-10. Reading: conductivity 1.35 mS/cm; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00119 at glasshouse station logged soil sample on 2026-11-11. Reading: temperature 99.73 degrees C; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00120 at central bench logged river water on 2026-12-12. Reading: storage humidity 73.75 percent; compared with the daily baseline. Observer note: The measurement was logged for later review.
+
+Entry 00121 at glasshouse station logged sensor record on 2026-01-13. Reading: temperature 55.34 degrees C; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00122 at central bench logged surface water on 2026-02-14. Reading: turbidity 20.21 NTU; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00123 at estuary laboratory logged surface water on 2026-03-15. Reading: sequence quality 55.31 score; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00124 at glasshouse station logged sensor record on 2026-04-16. Reading: turbidity 89.29 NTU; compared with the calibration record. Observer note: The label matched the field notebook.
+
+Entry 00125 at coastal archive logged control sample on 2026-05-17. Reading: sample clarity 1.62 score; compared with the daily baseline. Observer note: The label matched the field notebook.
+
+Entry 00126 at coastal archive logged control sample on 2026-06-18. Reading: temperature 74.16 degrees C; compared with the site average. Observer note: A retained control was checked during review.
+
+Entry 00127 at river sampling point logged soil sample on 2026-07-19. Reading: salinity 39.71 ppt; compared with the site average. Observer note: A retained control was checked during review.
+
+Entry 00128 at glasshouse station logged control sample on 2026-08-20. Reading: sequence quality 23.63 score; compared with the calibration record. Observer note: The label matched the field notebook.
+
+Entry 00129 at north field station logged soil sample on 2026-09-21. Reading: sequence quality 94.76 score; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00130 at west storage room logged sealed tube on 2026-10-22. Reading: salinity 92.81 ppt; compared with the daily baseline. Observer note: No visible change appeared during storage.
+
+Entry 00131 at central bench logged control sample on 2026-11-23. Reading: temperature 75.00 degrees C; compared with the prior field sheet. Observer note: No visible change appeared during storage.
+
+Entry 00132 at inland survey site logged control sample on 2026-12-24. Reading: recovery time 14.51 seconds; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00133 at central bench logged sensor record on 2026-01-25. Reading: sequence quality 26.58 score; compared with a retained control. Observer note: The sample stayed cool during transport.
+
+Entry 00134 at glasshouse station logged river water on 2026-02-26. Reading: conductivity 13.06 mS/cm; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00135 at central bench logged river water on 2026-03-27. Reading: sequence quality 32.92 score; compared with the prior field sheet. Observer note: The duplicate sample remains available.
+
+Entry 00136 at estuary laboratory logged soil sample on 2026-04-01. Reading: salinity 47.36 ppt; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00137 at inland survey site logged control sample on 2026-05-02. Reading: storage humidity 31.11 percent; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00138 at glasshouse station logged river water on 2026-06-03. Reading: sample clarity 88.92 score; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00139 at estuary laboratory logged reference vial on 2026-07-04. Reading: turbidity 58.77 NTU; compared with a retained control. Observer note: The label matched the field notebook.
+
+Entry 00140 at north field station logged river water on 2026-08-05. Reading: sequence quality 20.10 score; compared with the morning reading. Observer note: The seal was intact before transfer.
+
+Entry 00141 at central bench logged surface water on 2026-09-06. Reading: storage humidity 29.42 percent; compared with a retained control. Observer note: The reading was repeated after calibration.
+
+Entry 00142 at coastal archive logged soil sample on 2026-10-07. Reading: turbidity 46.17 NTU; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00143 at river sampling point logged sealed tube on 2026-11-08. Reading: recovery time 77.37 seconds; compared with the calibration record. Observer note: The seal was intact before transfer.
+
+Entry 00144 at coastal archive logged archive swab on 2026-12-09. Reading: salinity 21.00 ppt; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00145 at inland survey site logged sensor record on 2026-01-10. Reading: storage humidity 39.50 percent; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00146 at west storage room logged surface water on 2026-02-11. Reading: recovery time 4.02 seconds; compared with the calibration record. Observer note: The seal was intact before transfer.
+
+Entry 00147 at west storage room logged control sample on 2026-03-12. Reading: storage humidity 81.99 percent; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00148 at glasshouse station logged control sample on 2026-04-13. Reading: recovery time 71.27 seconds; compared with the site average. Observer note: The seal was intact before transfer.
+
+Entry 00149 at inland survey site logged soil sample on 2026-05-14. Reading: storage humidity 52.42 percent; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00150 at glasshouse station logged archive swab on 2026-06-15. Reading: salinity 15.23 ppt; compared with a retained control. Observer note: A retained control was checked during review.
+
+Entry 00151 at central bench logged surface water on 2026-07-16. Reading: sample clarity 65.83 score; compared with the morning reading. Observer note: The sample stayed cool during transport.
+
+Entry 00152 at central bench logged reference vial on 2026-08-17. Reading: temperature 58.25 degrees C; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00153 at glasshouse station logged river water on 2026-09-18. Reading: sample clarity 6.98 score; compared with the site average. Observer note: The duplicate sample remains available.
+
+Entry 00154 at central bench logged soil sample on 2026-10-19. Reading: temperature 80.35 degrees C; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00155 at west storage room logged control sample on 2026-11-20. Reading: salinity 61.44 ppt; compared with the site average. Observer note: The duplicate sample remains available.
+
+Entry 00156 at river sampling point logged surface water on 2026-12-21. Reading: turbidity 78.51 NTU; compared with the morning reading. Observer note: The measurement was logged for later review.
+
+Entry 00157 at river sampling point logged sealed tube on 2026-01-22. Reading: sample clarity 4.49 score; compared with a retained control. Observer note: The seal was intact before transfer.
+
+Entry 00158 at glasshouse station logged river water on 2026-02-23. Reading: recovery time 90.57 seconds; compared with the site average. Observer note: A retained control was checked during review.
+
+Entry 00159 at estuary laboratory logged river water on 2026-03-24. Reading: conductivity 35.23 mS/cm; compared with the site average. Observer note: The seal was intact before transfer.
+
+Entry 00160 at river sampling point logged sealed tube on 2026-04-25. Reading: sample clarity 37.93 score; compared with the prior field sheet. Observer note: The sample stayed cool during transport.
+
+Entry 00161 at north field station logged sensor record on 2026-05-26. Reading: sequence quality 82.63 score; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00162 at inland survey site logged soil sample on 2026-06-27. Reading: storage humidity 73.67 percent; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00163 at central bench logged control sample on 2026-07-01. Reading: conductivity 79.22 mS/cm; compared with the site average. Observer note: A retained control was checked during review.
+
+Entry 00164 at estuary laboratory logged sealed tube on 2026-08-02. Reading: recovery time 42.15 seconds; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00165 at central bench logged river water on 2026-09-03. Reading: conductivity 10.60 mS/cm; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00166 at coastal archive logged surface water on 2026-10-04. Reading: turbidity 61.17 NTU; compared with the morning reading. Observer note: The duplicate sample remains available.
+
+Entry 00167 at coastal archive logged control sample on 2026-11-05. Reading: salinity 5.15 ppt; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00168 at central bench logged reference vial on 2026-12-06. Reading: conductivity 9.85 mS/cm; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00169 at north field station logged river water on 2026-01-07. Reading: recovery time 99.06 seconds; compared with the site average. Observer note: The duplicate sample remains available.
+
+Entry 00170 at north field station logged sensor record on 2026-02-08. Reading: recovery time 86.02 seconds; compared with the morning reading. Observer note: The seal was intact before transfer.
+
+Entry 00171 at west storage room logged surface water on 2026-03-09. Reading: sample clarity 89.94 score; compared with the morning reading. Observer note: The label matched the field notebook.
+
+Entry 00172 at glasshouse station logged sealed tube on 2026-04-10. Reading: sample clarity 18.34 score; compared with the morning reading. Observer note: No visible change appeared during storage.
+
+Entry 00173 at coastal archive logged reference vial on 2026-05-11. Reading: sample clarity 1.09 score; compared with a retained control. Observer note: The measurement was logged for later review.
+
+Entry 00174 at west storage room logged river water on 2026-06-12. Reading: sequence quality 18.69 score; compared with the daily baseline. Observer note: The label matched the field notebook.
+
+Entry 00175 at inland survey site logged soil sample on 2026-07-13. Reading: turbidity 78.13 NTU; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00176 at coastal archive logged river water on 2026-08-14. Reading: turbidity 99.32 NTU; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00177 at river sampling point logged sensor record on 2026-09-15. Reading: sample clarity 88.15 score; compared with the daily baseline. Observer note: The label matched the field notebook.
+
+Entry 00178 at inland survey site logged sealed tube on 2026-10-16. Reading: sequence quality 37.90 score; compared with the morning reading. Observer note: No visible change appeared during storage.
+
+Entry 00179 at north field station logged archive swab on 2026-11-17. Reading: temperature 3.30 degrees C; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00180 at west storage room logged river water on 2026-12-18. Reading: storage humidity 51.07 percent; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00181 at central bench logged surface water on 2026-01-19. Reading: turbidity 47.56 NTU; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00182 at north field station logged archive swab on 2026-02-20. Reading: sample clarity 63.30 score; compared with the site average. Observer note: The duplicate sample remains available.
+
+Entry 00183 at estuary laboratory logged sealed tube on 2026-03-21. Reading: temperature 76.07 degrees C; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00184 at west storage room logged soil sample on 2026-04-22. Reading: sample clarity 55.79 score; compared with a retained control. Observer note: The reading was repeated after calibration.
+
+Entry 00185 at west storage room logged surface water on 2026-05-23. Reading: sequence quality 32.89 score; compared with the prior field sheet. Observer note: The seal was intact before transfer.
+
+Entry 00186 at estuary laboratory logged sensor record on 2026-06-24. Reading: recovery time 46.78 seconds; compared with the calibration record. Observer note: No visible change appeared during storage.
+
+Entry 00187 at glasshouse station logged reference vial on 2026-07-25. Reading: sample clarity 15.14 score; compared with the prior field sheet. Observer note: The duplicate sample remains available.
+
+Entry 00188 at river sampling point logged control sample on 2026-08-26. Reading: conductivity 68.47 mS/cm; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00189 at river sampling point logged control sample on 2026-09-27. Reading: sample clarity 65.13 score; compared with the morning reading. Observer note: The measurement was logged for later review.
+
+Entry 00190 at glasshouse station logged archive swab on 2026-10-01. Reading: recovery time 60.04 seconds; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00191 at inland survey site logged soil sample on 2026-11-02. Reading: storage humidity 18.50 percent; compared with the daily baseline. Observer note: The seal was intact before transfer.
+
+Entry 00192 at coastal archive logged sensor record on 2026-12-03. Reading: storage humidity 37.74 percent; compared with the morning reading. Observer note: A retained control was checked during review.
+
+Entry 00193 at coastal archive logged sensor record on 2026-01-04. Reading: conductivity 72.99 mS/cm; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00194 at glasshouse station logged reference vial on 2026-02-05. Reading: turbidity 56.81 NTU; compared with the calibration record. Observer note: The seal was intact before transfer.
+
+Entry 00195 at river sampling point logged reference vial on 2026-03-06. Reading: recovery time 33.74 seconds; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00196 at glasshouse station logged reference vial on 2026-04-07. Reading: sample clarity 13.71 score; compared with the calibration record. Observer note: The reading was repeated after calibration.
+
+Entry 00197 at central bench logged archive swab on 2026-05-08. Reading: turbidity 65.74 NTU; compared with the morning reading. Observer note: The label matched the field notebook.
+
+Entry 00198 at west storage room logged archive swab on 2026-06-09. Reading: temperature 86.85 degrees C; compared with the calibration record. Observer note: The reading was repeated after calibration.
+
+Entry 00199 at west storage room logged reference vial on 2026-07-10. Reading: sample clarity 49.88 score; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00200 at north field station logged soil sample on 2026-08-11. Reading: conductivity 88.56 mS/cm; compared with the calibration record. Observer note: The label matched the field notebook.
+
+Entry 00201 at estuary laboratory logged sensor record on 2026-09-12. Reading: salinity 48.93 ppt; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00202 at glasshouse station logged reference vial on 2026-10-13. Reading: recovery time 80.28 seconds; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00203 at inland survey site logged reference vial on 2026-11-14. Reading: temperature 19.88 degrees C; compared with the prior field sheet. Observer note: The label matched the field notebook.
+
+Entry 00204 at west storage room logged sensor record on 2026-12-15. Reading: salinity 21.62 ppt; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00205 at central bench logged surface water on 2026-01-16. Reading: turbidity 32.15 NTU; compared with the daily baseline. Observer note: The sample stayed cool during transport.
+
+Entry 00206 at estuary laboratory logged soil sample on 2026-02-17. Reading: sample clarity 18.32 score; compared with the prior field sheet. Observer note: The sample stayed cool during transport.
+
+Entry 00207 at north field station logged sealed tube on 2026-03-18. Reading: sample clarity 57.59 score; compared with a retained control. Observer note: A retained control was checked during review.
+
+Entry 00208 at estuary laboratory logged soil sample on 2026-04-19. Reading: conductivity 14.99 mS/cm; compared with the daily baseline. Observer note: The seal was intact before transfer.
+
+Entry 00209 at north field station logged river water on 2026-05-20. Reading: recovery time 6.64 seconds; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00210 at glasshouse station logged reference vial on 2026-06-21. Reading: sample clarity 52.94 score; compared with a retained control. Observer note: The measurement was logged for later review.
+
+Entry 00211 at coastal archive logged river water on 2026-07-22. Reading: recovery time 17.68 seconds; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00212 at central bench logged archive swab on 2026-08-23. Reading: turbidity 31.68 NTU; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00213 at coastal archive logged archive swab on 2026-09-24. Reading: sample clarity 78.92 score; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00214 at inland survey site logged sealed tube on 2026-10-25. Reading: storage humidity 86.58 percent; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00215 at coastal archive logged soil sample on 2026-11-26. Reading: recovery time 73.16 seconds; compared with the prior field sheet. Observer note: The seal was intact before transfer.
+
+Entry 00216 at inland survey site logged reference vial on 2026-12-27. Reading: salinity 42.09 ppt; compared with the site average. Observer note: The reading was repeated after calibration.
+
+Entry 00217 at river sampling point logged control sample on 2026-01-01. Reading: temperature 80.62 degrees C; compared with the prior field sheet. Observer note: The sample stayed cool during transport.
+
+Entry 00218 at glasshouse station logged control sample on 2026-02-02. Reading: sample clarity 8.38 score; compared with the daily baseline. Observer note: The seal was intact before transfer.
+
+Entry 00219 at north field station logged soil sample on 2026-03-03. Reading: conductivity 41.17 mS/cm; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00220 at north field station logged sealed tube on 2026-04-04. Reading: recovery time 25.65 seconds; compared with the daily baseline. Observer note: No visible change appeared during storage.
+
+Entry 00221 at west storage room logged control sample on 2026-05-05. Reading: conductivity 96.27 mS/cm; compared with the daily baseline. Observer note: The sample stayed cool during transport.
+
+Entry 00222 at coastal archive logged control sample on 2026-06-06. Reading: storage humidity 54.77 percent; compared with the morning reading. Observer note: The seal was intact before transfer.
+
+Entry 00223 at glasshouse station logged sensor record on 2026-07-07. Reading: turbidity 82.76 NTU; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00224 at coastal archive logged surface water on 2026-08-08. Reading: temperature 48.42 degrees C; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00225 at central bench logged surface water on 2026-09-09. Reading: recovery time 6.46 seconds; compared with the morning reading. Observer note: The measurement was logged for later review.
+
+Entry 00226 at central bench logged sealed tube on 2026-10-10. Reading: sequence quality 26.36 score; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00227 at west storage room logged reference vial on 2026-11-11. Reading: temperature 14.71 degrees C; compared with the calibration record. Observer note: The label matched the field notebook.
+
+Entry 00228 at north field station logged soil sample on 2026-12-12. Reading: turbidity 62.04 NTU; compared with the morning reading. Observer note: A retained control was checked during review.
+
+Entry 00229 at west storage room logged sensor record on 2026-01-13. Reading: temperature 33.32 degrees C; compared with a retained control. Observer note: The seal was intact before transfer.
+
+Entry 00230 at north field station logged reference vial on 2026-02-14. Reading: salinity 84.66 ppt; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00231 at coastal archive logged reference vial on 2026-03-15. Reading: storage humidity 83.23 percent; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00232 at north field station logged control sample on 2026-04-16. Reading: recovery time 41.24 seconds; compared with a retained control. Observer note: The measurement was logged for later review.
+
+Entry 00233 at river sampling point logged sealed tube on 2026-05-17. Reading: turbidity 2.54 NTU; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00234 at north field station logged sealed tube on 2026-06-18. Reading: temperature 38.62 degrees C; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00235 at central bench logged sealed tube on 2026-07-19. Reading: conductivity 75.81 mS/cm; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00236 at estuary laboratory logged sealed tube on 2026-08-20. Reading: sample clarity 49.47 score; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00237 at inland survey site logged soil sample on 2026-09-21. Reading: sequence quality 94.60 score; compared with a retained control. Observer note: The measurement was logged for later review.
+
+Entry 00238 at river sampling point logged soil sample on 2026-10-22. Reading: sequence quality 45.23 score; compared with the prior field sheet. Observer note: No visible change appeared during storage.
+
+Entry 00239 at coastal archive logged archive swab on 2026-11-23. Reading: storage humidity 37.99 percent; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00240 at inland survey site logged archive swab on 2026-12-24. Reading: sample clarity 24.07 score; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00241 at north field station logged sealed tube on 2026-01-25. Reading: sequence quality 43.26 score; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00242 at north field station logged control sample on 2026-02-26. Reading: salinity 66.11 ppt; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00243 at river sampling point logged river water on 2026-03-27. Reading: salinity 25.94 ppt; compared with the daily baseline. Observer note: The seal was intact before transfer.
+
+Entry 00244 at coastal archive logged sealed tube on 2026-04-01. Reading: recovery time 77.93 seconds; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00245 at central bench logged reference vial on 2026-05-02. Reading: turbidity 64.35 NTU; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00246 at west storage room logged sealed tube on 2026-06-03. Reading: salinity 20.19 ppt; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00247 at estuary laboratory logged control sample on 2026-07-04. Reading: temperature 84.94 degrees C; compared with the daily baseline. Observer note: The measurement was logged for later review.
+
+Entry 00248 at estuary laboratory logged soil sample on 2026-08-05. Reading: conductivity 74.45 mS/cm; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00249 at coastal archive logged river water on 2026-09-06. Reading: sequence quality 74.55 score; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00250 at north field station logged river water on 2026-10-07. Reading: sample clarity 9.59 score; compared with the daily baseline. Observer note: The label matched the field notebook.
+
+Entry 00251 at inland survey site logged surface water on 2026-11-08. Reading: sample clarity 73.14 score; compared with the morning reading. Observer note: No visible change appeared during storage.
+
+Entry 00252 at estuary laboratory logged sensor record on 2026-12-09. Reading: storage humidity 31.06 percent; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00253 at glasshouse station logged surface water on 2026-01-10. Reading: salinity 80.98 ppt; compared with the morning reading. Observer note: A retained control was checked during review.
+
+Entry 00254 at inland survey site logged sealed tube on 2026-02-11. Reading: turbidity 69.45 NTU; compared with the prior field sheet. Observer note: No visible change appeared during storage.
+
+Entry 00255 at west storage room logged control sample on 2026-03-12. Reading: storage humidity 48.98 percent; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00256 at coastal archive logged reference vial on 2026-04-13. Reading: recovery time 91.30 seconds; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00257 at coastal archive logged river water on 2026-05-14. Reading: sequence quality 56.14 score; compared with the daily baseline. Observer note: The seal was intact before transfer.
+
+Entry 00258 at inland survey site logged control sample on 2026-06-15. Reading: turbidity 72.76 NTU; compared with the morning reading. Observer note: The label matched the field notebook.
+
+Entry 00259 at glasshouse station logged reference vial on 2026-07-16. Reading: storage humidity 90.14 percent; compared with a retained control. Observer note: The label matched the field notebook.
+
+Entry 00260 at central bench logged surface water on 2026-08-17. Reading: recovery time 76.10 seconds; compared with the site average. Observer note: The sample stayed cool during transport.
+
+Entry 00261 at central bench logged sealed tube on 2026-09-18. Reading: turbidity 8.80 NTU; compared with a retained control. Observer note: The sample stayed cool during transport.
+
+Entry 00262 at glasshouse station logged soil sample on 2026-10-19. Reading: turbidity 80.12 NTU; compared with the site average. Observer note: The sample stayed cool during transport.
+
+Entry 00263 at west storage room logged surface water on 2026-11-20. Reading: sequence quality 9.26 score; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00264 at glasshouse station logged reference vial on 2026-12-21. Reading: temperature 21.11 degrees C; compared with the morning reading. Observer note: No visible change appeared during storage.
+
+Entry 00265 at glasshouse station logged archive swab on 2026-01-22. Reading: sequence quality 40.98 score; compared with the morning reading. Observer note: The sample stayed cool during transport.
+
+Entry 00266 at coastal archive logged reference vial on 2026-02-23. Reading: salinity 62.93 ppt; compared with the morning reading. Observer note: The seal was intact before transfer.
+
+Entry 00267 at inland survey site logged sensor record on 2026-03-24. Reading: sample clarity 53.15 score; compared with the site average. Observer note: A retained control was checked during review.
+
+Entry 00268 at central bench logged sealed tube on 2026-04-25. Reading: salinity 69.82 ppt; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00269 at river sampling point logged control sample on 2026-05-26. Reading: salinity 92.63 ppt; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00270 at north field station logged surface water on 2026-06-27. Reading: sequence quality 63.54 score; compared with the prior field sheet. Observer note: The label matched the field notebook.
+
+Entry 00271 at north field station logged control sample on 2026-07-01. Reading: sample clarity 94.50 score; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00272 at inland survey site logged river water on 2026-08-02. Reading: sequence quality 56.13 score; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00273 at north field station logged archive swab on 2026-09-03. Reading: storage humidity 50.05 percent; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00274 at west storage room logged surface water on 2026-10-04. Reading: conductivity 6.15 mS/cm; compared with the morning reading. Observer note: No visible change appeared during storage.
+
+Entry 00275 at central bench logged surface water on 2026-11-05. Reading: conductivity 37.69 mS/cm; compared with the morning reading. Observer note: The duplicate sample remains available.
+
+Entry 00276 at north field station logged surface water on 2026-12-06. Reading: recovery time 89.14 seconds; compared with the prior field sheet. Observer note: The reading was repeated after calibration.
+
+Entry 00277 at north field station logged sensor record on 2026-01-07. Reading: recovery time 48.17 seconds; compared with the morning reading. Observer note: The label matched the field notebook.
+
+Entry 00278 at north field station logged control sample on 2026-02-08. Reading: temperature 63.06 degrees C; compared with the daily baseline. Observer note: The sample stayed cool during transport.
+
+Entry 00279 at coastal archive logged archive swab on 2026-03-09. Reading: conductivity 93.96 mS/cm; compared with the calibration record. Observer note: The seal was intact before transfer.
+
+Entry 00280 at coastal archive logged sensor record on 2026-04-10. Reading: turbidity 35.30 NTU; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00281 at estuary laboratory logged soil sample on 2026-05-11. Reading: recovery time 64.72 seconds; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00282 at central bench logged reference vial on 2026-06-12. Reading: temperature 11.74 degrees C; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00283 at central bench logged sensor record on 2026-07-13. Reading: turbidity 48.87 NTU; compared with a retained control. Observer note: The seal was intact before transfer.
+
+Entry 00284 at river sampling point logged soil sample on 2026-08-14. Reading: recovery time 13.24 seconds; compared with the morning reading. Observer note: The duplicate sample remains available.
+
+Entry 00285 at coastal archive logged reference vial on 2026-09-15. Reading: recovery time 8.08 seconds; compared with a retained control. Observer note: The seal was intact before transfer.
+
+Entry 00286 at central bench logged sealed tube on 2026-10-16. Reading: turbidity 39.56 NTU; compared with the site average. Observer note: A retained control was checked during review.
+
+Entry 00287 at glasshouse station logged archive swab on 2026-11-17. Reading: conductivity 79.78 mS/cm; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00288 at estuary laboratory logged soil sample on 2026-12-18. Reading: turbidity 96.95 NTU; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00289 at north field station logged river water on 2026-01-19. Reading: conductivity 56.63 mS/cm; compared with the daily baseline. Observer note: The label matched the field notebook.
+
+Entry 00290 at west storage room logged surface water on 2026-02-20. Reading: temperature 92.27 degrees C; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00291 at glasshouse station logged sensor record on 2026-03-21. Reading: salinity 4.69 ppt; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00292 at glasshouse station logged reference vial on 2026-04-22. Reading: conductivity 79.14 mS/cm; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00293 at central bench logged control sample on 2026-05-23. Reading: conductivity 97.21 mS/cm; compared with the prior field sheet. Observer note: The seal was intact before transfer.
+
+Entry 00294 at north field station logged reference vial on 2026-06-24. Reading: sample clarity 75.11 score; compared with a retained control. Observer note: The label matched the field notebook.
+
+Entry 00295 at west storage room logged river water on 2026-07-25. Reading: salinity 45.20 ppt; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00296 at glasshouse station logged sensor record on 2026-08-26. Reading: recovery time 4.40 seconds; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00297 at north field station logged reference vial on 2026-09-27. Reading: conductivity 38.85 mS/cm; compared with the morning reading. Observer note: The duplicate sample remains available.
+
+Entry 00298 at central bench logged soil sample on 2026-10-01. Reading: conductivity 93.09 mS/cm; compared with a retained control. Observer note: The seal was intact before transfer.
+
+Entry 00299 at glasshouse station logged archive swab on 2026-11-02. Reading: storage humidity 54.39 percent; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00300 at estuary laboratory logged control sample on 2026-12-03. Reading: salinity 76.36 ppt; compared with a retained control. Observer note: The sample stayed cool during transport.
+
+Entry 00301 at coastal archive logged surface water on 2026-01-04. Reading: temperature 44.79 degrees C; compared with the prior field sheet. Observer note: The duplicate sample remains available.
+
+Entry 00302 at west storage room logged sensor record on 2026-02-05. Reading: sample clarity 55.88 score; compared with a retained control. Observer note: A retained control was checked during review.
+
+Entry 00303 at central bench logged soil sample on 2026-03-06. Reading: recovery time 35.68 seconds; compared with a retained control. Observer note: The label matched the field notebook.
+
+Entry 00304 at west storage room logged river water on 2026-04-07. Reading: turbidity 85.71 NTU; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00305 at estuary laboratory logged reference vial on 2026-05-08. Reading: conductivity 11.56 mS/cm; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00306 at west storage room logged soil sample on 2026-06-09. Reading: conductivity 55.78 mS/cm; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00307 at coastal archive logged river water on 2026-07-10. Reading: turbidity 33.82 NTU; compared with the daily baseline. Observer note: The sample stayed cool during transport.
+
+Entry 00308 at coastal archive logged soil sample on 2026-08-11. Reading: sample clarity 15.39 score; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00309 at north field station logged sensor record on 2026-09-12. Reading: temperature 5.48 degrees C; compared with the site average. Observer note: The seal was intact before transfer.
+
+Entry 00310 at river sampling point logged control sample on 2026-10-13. Reading: temperature 36.38 degrees C; compared with a retained control. Observer note: The reading was repeated after calibration.
+
+Entry 00311 at inland survey site logged soil sample on 2026-11-14. Reading: sequence quality 60.24 score; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00312 at north field station logged sensor record on 2026-12-15. Reading: temperature 29.19 degrees C; compared with the prior field sheet. Observer note: No visible change appeared during storage.
+
+Entry 00313 at west storage room logged control sample on 2026-01-16. Reading: salinity 66.32 ppt; compared with the calibration record. Observer note: No visible change appeared during storage.
+
+Entry 00314 at coastal archive logged control sample on 2026-02-17. Reading: sequence quality 67.26 score; compared with the daily baseline. Observer note: The sample stayed cool during transport.
+
+Entry 00315 at west storage room logged surface water on 2026-03-18. Reading: sequence quality 69.91 score; compared with the daily baseline. Observer note: The label matched the field notebook.
+
+Entry 00316 at estuary laboratory logged archive swab on 2026-04-19. Reading: storage humidity 37.72 percent; compared with the morning reading. Observer note: The sample stayed cool during transport.
+
+Entry 00317 at west storage room logged sealed tube on 2026-05-20. Reading: turbidity 80.72 NTU; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00318 at coastal archive logged reference vial on 2026-06-21. Reading: salinity 38.59 ppt; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00319 at river sampling point logged soil sample on 2026-07-22. Reading: turbidity 15.57 NTU; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00320 at estuary laboratory logged sealed tube on 2026-08-23. Reading: turbidity 50.23 NTU; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00321 at coastal archive logged reference vial on 2026-09-24. Reading: recovery time 68.60 seconds; compared with the calibration record. Observer note: The label matched the field notebook.
+
+Entry 00322 at coastal archive logged sealed tube on 2026-10-25. Reading: recovery time 92.70 seconds; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00323 at west storage room logged surface water on 2026-11-26. Reading: storage humidity 47.60 percent; compared with the morning reading. Observer note: The sample stayed cool during transport.
+
+Entry 00324 at estuary laboratory logged soil sample on 2026-12-27. Reading: recovery time 30.89 seconds; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00325 at estuary laboratory logged river water on 2026-01-01. Reading: salinity 77.80 ppt; compared with the morning reading. Observer note: A retained control was checked during review.
+
+Entry 00326 at inland survey site logged archive swab on 2026-02-02. Reading: temperature 42.92 degrees C; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00327 at inland survey site logged sensor record on 2026-03-03. Reading: salinity 11.06 ppt; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00328 at north field station logged reference vial on 2026-04-04. Reading: recovery time 24.42 seconds; compared with the prior field sheet. Observer note: The label matched the field notebook.
+
+Entry 00329 at west storage room logged soil sample on 2026-05-05. Reading: turbidity 76.19 NTU; compared with the daily baseline. Observer note: The label matched the field notebook.
+
+Entry 00330 at river sampling point logged river water on 2026-06-06. Reading: turbidity 3.41 NTU; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00331 at central bench logged archive swab on 2026-07-07. Reading: storage humidity 43.00 percent; compared with the morning reading. Observer note: The seal was intact before transfer.
+
+Entry 00332 at glasshouse station logged control sample on 2026-08-08. Reading: conductivity 79.97 mS/cm; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00333 at inland survey site logged reference vial on 2026-09-09. Reading: salinity 29.81 ppt; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00334 at north field station logged river water on 2026-10-10. Reading: conductivity 36.60 mS/cm; compared with the daily baseline. Observer note: The measurement was logged for later review.
+
+Entry 00335 at coastal archive logged soil sample on 2026-11-11. Reading: temperature 49.00 degrees C; compared with the calibration record. Observer note: The seal was intact before transfer.
+
+Entry 00336 at west storage room logged surface water on 2026-12-12. Reading: sequence quality 60.94 score; compared with a retained control. Observer note: A retained control was checked during review.
+
+Entry 00337 at north field station logged archive swab on 2026-01-13. Reading: sequence quality 30.25 score; compared with the calibration record. Observer note: No visible change appeared during storage.
+
+Entry 00338 at west storage room logged reference vial on 2026-02-14. Reading: sample clarity 89.60 score; compared with a retained control. Observer note: The measurement was logged for later review.
+
+Entry 00339 at glasshouse station logged reference vial on 2026-03-15. Reading: sample clarity 34.71 score; compared with a retained control. Observer note: The reading was repeated after calibration.
+
+Entry 00340 at central bench logged surface water on 2026-04-16. Reading: salinity 72.76 ppt; compared with a retained control. Observer note: The sample stayed cool during transport.
+
+Entry 00341 at coastal archive logged surface water on 2026-05-17. Reading: sequence quality 58.62 score; compared with the daily baseline. Observer note: The measurement was logged for later review.
+
+Entry 00342 at north field station logged sensor record on 2026-06-18. Reading: storage humidity 96.60 percent; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00343 at west storage room logged river water on 2026-07-19. Reading: salinity 20.64 ppt; compared with the morning reading. Observer note: The sample stayed cool during transport.
+
+Entry 00344 at coastal archive logged control sample on 2026-08-20. Reading: conductivity 74.49 mS/cm; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00345 at estuary laboratory logged soil sample on 2026-09-21. Reading: salinity 75.89 ppt; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00346 at north field station logged reference vial on 2026-10-22. Reading: storage humidity 73.78 percent; compared with the calibration record. Observer note: The reading was repeated after calibration.
+
+Entry 00347 at north field station logged sensor record on 2026-11-23. Reading: recovery time 75.15 seconds; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00348 at river sampling point logged sealed tube on 2026-12-24. Reading: turbidity 37.12 NTU; compared with the prior field sheet. Observer note: The seal was intact before transfer.
+
+Entry 00349 at river sampling point logged sensor record on 2026-01-25. Reading: turbidity 56.54 NTU; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00350 at estuary laboratory logged reference vial on 2026-02-26. Reading: storage humidity 69.10 percent; compared with a retained control. Observer note: The sample stayed cool during transport.
+
+Entry 00351 at north field station logged sealed tube on 2026-03-27. Reading: recovery time 84.89 seconds; compared with the site average. Observer note: The reading was repeated after calibration.
+
+Entry 00352 at west storage room logged reference vial on 2026-04-01. Reading: storage humidity 25.56 percent; compared with the morning reading. Observer note: The seal was intact before transfer.
+
+Entry 00353 at river sampling point logged sensor record on 2026-05-02. Reading: recovery time 6.64 seconds; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00354 at river sampling point logged reference vial on 2026-06-03. Reading: turbidity 8.35 NTU; compared with the daily baseline. Observer note: The measurement was logged for later review.
+
+Entry 00355 at estuary laboratory logged sensor record on 2026-07-04. Reading: temperature 95.98 degrees C; compared with the morning reading. Observer note: A retained control was checked during review.
+
+Entry 00356 at inland survey site logged archive swab on 2026-08-05. Reading: conductivity 57.47 mS/cm; compared with a retained control. Observer note: The reading was repeated after calibration.
+
+Entry 00357 at north field station logged sensor record on 2026-09-06. Reading: recovery time 29.00 seconds; compared with a retained control. Observer note: The label matched the field notebook.
+
+Entry 00358 at glasshouse station logged river water on 2026-10-07. Reading: sample clarity 79.68 score; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00359 at west storage room logged archive swab on 2026-11-08. Reading: sample clarity 11.63 score; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00360 at west storage room logged control sample on 2026-12-09. Reading: salinity 95.71 ppt; compared with a retained control. Observer note: The measurement was logged for later review.
+
+Entry 00361 at glasshouse station logged sealed tube on 2026-01-10. Reading: salinity 62.63 ppt; compared with the prior field sheet. Observer note: The reading was repeated after calibration.
+
+Entry 00362 at coastal archive logged river water on 2026-02-11. Reading: conductivity 82.63 mS/cm; compared with the calibration record. Observer note: The reading was repeated after calibration.
+
+Entry 00363 at central bench logged sensor record on 2026-03-12. Reading: salinity 71.04 ppt; compared with the morning reading. Observer note: The sample stayed cool during transport.
+
+Entry 00364 at north field station logged sealed tube on 2026-04-13. Reading: salinity 88.23 ppt; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00365 at estuary laboratory logged archive swab on 2026-05-14. Reading: sample clarity 42.48 score; compared with the morning reading. Observer note: The measurement was logged for later review.
+
+Entry 00366 at inland survey site logged surface water on 2026-06-15. Reading: sequence quality 25.18 score; compared with the daily baseline. Observer note: No visible change appeared during storage.
+
+Entry 00367 at coastal archive logged reference vial on 2026-07-16. Reading: salinity 6.27 ppt; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00368 at west storage room logged control sample on 2026-08-17. Reading: salinity 30.36 ppt; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00369 at north field station logged river water on 2026-09-18. Reading: conductivity 19.94 mS/cm; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00370 at west storage room logged surface water on 2026-10-19. Reading: salinity 24.96 ppt; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00371 at inland survey site logged reference vial on 2026-11-20. Reading: sequence quality 48.69 score; compared with the morning reading. Observer note: No visible change appeared during storage.
+
+Entry 00372 at north field station logged sensor record on 2026-12-21. Reading: turbidity 35.81 NTU; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00373 at glasshouse station logged archive swab on 2026-01-22. Reading: conductivity 20.49 mS/cm; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00374 at river sampling point logged reference vial on 2026-02-23. Reading: storage humidity 61.90 percent; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00375 at glasshouse station logged river water on 2026-03-24. Reading: sequence quality 5.02 score; compared with the site average. Observer note: The reading was repeated after calibration.
+
+Entry 00376 at inland survey site logged surface water on 2026-04-25. Reading: sample clarity 99.38 score; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00377 at coastal archive logged surface water on 2026-05-26. Reading: sequence quality 92.57 score; compared with the calibration record. Observer note: The reading was repeated after calibration.
+
+Entry 00378 at estuary laboratory logged archive swab on 2026-06-27. Reading: sequence quality 16.01 score; compared with the daily baseline. Observer note: The sample stayed cool during transport.
+
+Entry 00379 at coastal archive logged soil sample on 2026-07-01. Reading: storage humidity 45.78 percent; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00380 at coastal archive logged control sample on 2026-08-02. Reading: recovery time 94.75 seconds; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00381 at west storage room logged reference vial on 2026-09-03. Reading: turbidity 72.55 NTU; compared with the site average. Observer note: The sample stayed cool during transport.
+
+Entry 00382 at river sampling point logged reference vial on 2026-10-04. Reading: storage humidity 7.92 percent; compared with the daily baseline. Observer note: The seal was intact before transfer.
+
+Entry 00383 at north field station logged surface water on 2026-11-05. Reading: conductivity 27.61 mS/cm; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00384 at west storage room logged control sample on 2026-12-06. Reading: conductivity 11.07 mS/cm; compared with the calibration record. Observer note: The label matched the field notebook.
+
+Entry 00385 at central bench logged archive swab on 2026-01-07. Reading: turbidity 70.21 NTU; compared with the prior field sheet. Observer note: No visible change appeared during storage.
+
+Entry 00386 at west storage room logged soil sample on 2026-02-08. Reading: turbidity 63.96 NTU; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00387 at north field station logged reference vial on 2026-03-09. Reading: conductivity 76.44 mS/cm; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00388 at north field station logged river water on 2026-04-10. Reading: turbidity 29.74 NTU; compared with the morning reading. Observer note: The label matched the field notebook.
+
+Entry 00389 at river sampling point logged control sample on 2026-05-11. Reading: recovery time 77.24 seconds; compared with the morning reading. Observer note: The sample stayed cool during transport.
+
+Entry 00390 at river sampling point logged archive swab on 2026-06-12. Reading: sample clarity 73.43 score; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00391 at river sampling point logged river water on 2026-07-13. Reading: conductivity 71.17 mS/cm; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00392 at river sampling point logged surface water on 2026-08-14. Reading: turbidity 43.19 NTU; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00393 at west storage room logged soil sample on 2026-09-15. Reading: turbidity 51.71 NTU; compared with the site average. Observer note: A retained control was checked during review.
+
+Entry 00394 at coastal archive logged soil sample on 2026-10-16. Reading: sequence quality 66.81 score; compared with the prior field sheet. Observer note: The label matched the field notebook.
+
+Entry 00395 at coastal archive logged soil sample on 2026-11-17. Reading: sample clarity 71.20 score; compared with the prior field sheet. Observer note: The label matched the field notebook.
+
+Entry 00396 at west storage room logged archive swab on 2026-12-18. Reading: conductivity 68.48 mS/cm; compared with the morning reading. Observer note: A retained control was checked during review.
+
+Entry 00397 at estuary laboratory logged sealed tube on 2026-01-19. Reading: conductivity 71.53 mS/cm; compared with the site average. Observer note: The duplicate sample remains available.
+
+Entry 00398 at river sampling point logged surface water on 2026-02-20. Reading: temperature 6.63 degrees C; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00399 at central bench logged sensor record on 2026-03-21. Reading: salinity 25.75 ppt; compared with the calibration record. Observer note: The label matched the field notebook.
+
+Entry 00400 at north field station logged reference vial on 2026-04-22. Reading: turbidity 57.50 NTU; compared with a retained control. Observer note: The sample stayed cool during transport.
+
+Entry 00401 at central bench logged soil sample on 2026-05-23. Reading: sample clarity 8.15 score; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00402 at glasshouse station logged river water on 2026-06-24. Reading: turbidity 93.80 NTU; compared with a retained control. Observer note: A retained control was checked during review.
+
+Entry 00403 at west storage room logged sensor record on 2026-07-25. Reading: temperature 78.07 degrees C; compared with a retained control. Observer note: The seal was intact before transfer.
+
+Entry 00404 at river sampling point logged surface water on 2026-08-26. Reading: turbidity 48.85 NTU; compared with a retained control. Observer note: The seal was intact before transfer.
+
+Entry 00405 at west storage room logged reference vial on 2026-09-27. Reading: sequence quality 23.74 score; compared with the site average. Observer note: The seal was intact before transfer.
+
+Entry 00406 at estuary laboratory logged river water on 2026-10-01. Reading: salinity 10.11 ppt; compared with the daily baseline. Observer note: The seal was intact before transfer.
+
+Entry 00407 at inland survey site logged reference vial on 2026-11-02. Reading: recovery time 15.35 seconds; compared with a retained control. Observer note: A retained control was checked during review.
+
+Entry 00408 at central bench logged surface water on 2026-12-03. Reading: conductivity 30.80 mS/cm; compared with the calibration record. Observer note: The reading was repeated after calibration.
+
+Entry 00409 at coastal archive logged soil sample on 2026-01-04. Reading: turbidity 67.48 NTU; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00410 at west storage room logged river water on 2026-02-05. Reading: sequence quality 18.10 score; compared with the prior field sheet. Observer note: The reading was repeated after calibration.
+
+Entry 00411 at north field station logged sealed tube on 2026-03-06. Reading: sequence quality 44.95 score; compared with the daily baseline. Observer note: The reading was repeated after calibration.
+
+Entry 00412 at coastal archive logged reference vial on 2026-04-07. Reading: temperature 32.38 degrees C; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00413 at central bench logged sensor record on 2026-05-08. Reading: storage humidity 95.99 percent; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00414 at north field station logged soil sample on 2026-06-09. Reading: sequence quality 41.84 score; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00415 at north field station logged river water on 2026-07-10. Reading: turbidity 97.19 NTU; compared with the prior field sheet. Observer note: No visible change appeared during storage.
+
+Entry 00416 at west storage room logged river water on 2026-08-11. Reading: sample clarity 82.17 score; compared with the morning reading. Observer note: A retained control was checked during review.
+
+Entry 00417 at central bench logged sealed tube on 2026-09-12. Reading: storage humidity 31.08 percent; compared with the site average. Observer note: The reading was repeated after calibration.
+
+Entry 00418 at central bench logged river water on 2026-10-13. Reading: turbidity 0.16 NTU; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00419 at west storage room logged river water on 2026-11-14. Reading: conductivity 62.46 mS/cm; compared with the prior field sheet. Observer note: The duplicate sample remains available.
+
+Entry 00420 at river sampling point logged river water on 2026-12-15. Reading: recovery time 75.39 seconds; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00421 at north field station logged reference vial on 2026-01-16. Reading: turbidity 78.40 NTU; compared with the calibration record. Observer note: No visible change appeared during storage.
+
+Entry 00422 at inland survey site logged sensor record on 2026-02-17. Reading: sample clarity 34.67 score; compared with the prior field sheet. Observer note: The seal was intact before transfer.
+
+Entry 00423 at river sampling point logged control sample on 2026-03-18. Reading: turbidity 9.96 NTU; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00424 at north field station logged reference vial on 2026-04-19. Reading: recovery time 89.00 seconds; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00425 at coastal archive logged sensor record on 2026-05-20. Reading: salinity 45.08 ppt; compared with the prior field sheet. Observer note: The seal was intact before transfer.
+
+Entry 00426 at river sampling point logged river water on 2026-06-21. Reading: sample clarity 15.14 score; compared with the calibration record. Observer note: The label matched the field notebook.
+
+Entry 00427 at central bench logged sensor record on 2026-07-22. Reading: turbidity 81.01 NTU; compared with a retained control. Observer note: A retained control was checked during review.
+
+Entry 00428 at estuary laboratory logged soil sample on 2026-08-23. Reading: salinity 97.34 ppt; compared with the calibration record. Observer note: The measurement was logged for later review.
+
+Entry 00429 at estuary laboratory logged reference vial on 2026-09-24. Reading: salinity 10.50 ppt; compared with the daily baseline. Observer note: The measurement was logged for later review.
+
+Entry 00430 at river sampling point logged reference vial on 2026-10-25. Reading: temperature 19.39 degrees C; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00431 at glasshouse station logged soil sample on 2026-11-26. Reading: salinity 43.87 ppt; compared with the calibration record. Observer note: The reading was repeated after calibration.
+
+Entry 00432 at central bench logged reference vial on 2026-12-27. Reading: recovery time 80.61 seconds; compared with the morning reading. Observer note: No visible change appeared during storage.
+
+Entry 00433 at north field station logged soil sample on 2026-01-01. Reading: salinity 39.06 ppt; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00434 at glasshouse station logged archive swab on 2026-02-02. Reading: storage humidity 3.26 percent; compared with a retained control. Observer note: The measurement was logged for later review.
+
+Entry 00435 at river sampling point logged sensor record on 2026-03-03. Reading: sequence quality 11.61 score; compared with the prior field sheet. Observer note: The duplicate sample remains available.
+
+Entry 00436 at coastal archive logged river water on 2026-04-04. Reading: conductivity 5.60 mS/cm; compared with the morning reading. Observer note: No visible change appeared during storage.
+
+Entry 00437 at inland survey site logged reference vial on 2026-05-05. Reading: recovery time 21.74 seconds; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00438 at glasshouse station logged surface water on 2026-06-06. Reading: recovery time 23.00 seconds; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00439 at inland survey site logged soil sample on 2026-07-07. Reading: turbidity 96.64 NTU; compared with the prior field sheet. Observer note: The seal was intact before transfer.
+
+Entry 00440 at north field station logged surface water on 2026-08-08. Reading: sequence quality 24.10 score; compared with the morning reading. Observer note: No visible change appeared during storage.
+
+Entry 00441 at estuary laboratory logged reference vial on 2026-09-09. Reading: storage humidity 76.01 percent; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00442 at estuary laboratory logged sensor record on 2026-10-10. Reading: conductivity 48.94 mS/cm; compared with a retained control. Observer note: The label matched the field notebook.
+
+Entry 00443 at north field station logged control sample on 2026-11-11. Reading: storage humidity 17.82 percent; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00444 at coastal archive logged archive swab on 2026-12-12. Reading: temperature 22.48 degrees C; compared with a retained control. Observer note: The reading was repeated after calibration.
+
+Entry 00445 at glasshouse station logged river water on 2026-01-13. Reading: turbidity 67.77 NTU; compared with a retained control. Observer note: The seal was intact before transfer.
+
+Entry 00446 at west storage room logged river water on 2026-02-14. Reading: conductivity 93.35 mS/cm; compared with the site average. Observer note: The sample stayed cool during transport.
+
+Entry 00447 at glasshouse station logged sensor record on 2026-03-15. Reading: sample clarity 17.57 score; compared with a retained control. Observer note: A retained control was checked during review.
+
+Entry 00448 at coastal archive logged sealed tube on 2026-04-16. Reading: storage humidity 82.80 percent; compared with the morning reading. Observer note: The measurement was logged for later review.
+
+Entry 00449 at estuary laboratory logged surface water on 2026-05-17. Reading: conductivity 56.39 mS/cm; compared with the site average. Observer note: The seal was intact before transfer.
+
+Entry 00450 at central bench logged sealed tube on 2026-06-18. Reading: salinity 11.02 ppt; compared with the prior field sheet. Observer note: The label matched the field notebook.
+
+Entry 00451 at river sampling point logged soil sample on 2026-07-19. Reading: sample clarity 20.99 score; compared with the site average. Observer note: The seal was intact before transfer.
+
+Entry 00452 at glasshouse station logged soil sample on 2026-08-20. Reading: temperature 71.98 degrees C; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00453 at west storage room logged control sample on 2026-09-21. Reading: turbidity 7.46 NTU; compared with the calibration record. Observer note: The seal was intact before transfer.
+
+Entry 00454 at central bench logged sensor record on 2026-10-22. Reading: salinity 72.37 ppt; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00455 at north field station logged control sample on 2026-11-23. Reading: storage humidity 44.78 percent; compared with a retained control. Observer note: The reading was repeated after calibration.
+
+Entry 00456 at river sampling point logged surface water on 2026-12-24. Reading: salinity 19.71 ppt; compared with the morning reading. Observer note: The sample stayed cool during transport.
+
+Entry 00457 at coastal archive logged archive swab on 2026-01-25. Reading: storage humidity 75.54 percent; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00458 at north field station logged sensor record on 2026-02-26. Reading: turbidity 24.11 NTU; compared with the prior field sheet. Observer note: A retained control was checked during review.
+
+Entry 00459 at estuary laboratory logged river water on 2026-03-27. Reading: sequence quality 46.99 score; compared with the calibration record. Observer note: The seal was intact before transfer.
+
+Entry 00460 at central bench logged control sample on 2026-04-01. Reading: recovery time 54.12 seconds; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00461 at glasshouse station logged sensor record on 2026-05-02. Reading: recovery time 60.66 seconds; compared with a retained control. Observer note: A retained control was checked during review.
+
+Entry 00462 at estuary laboratory logged sensor record on 2026-06-03. Reading: temperature 71.37 degrees C; compared with the site average. Observer note: The reading was repeated after calibration.
+
+Entry 00463 at north field station logged sensor record on 2026-07-04. Reading: sequence quality 94.26 score; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00464 at river sampling point logged sensor record on 2026-08-05. Reading: turbidity 32.85 NTU; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00465 at estuary laboratory logged river water on 2026-09-06. Reading: storage humidity 9.97 percent; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00466 at glasshouse station logged surface water on 2026-10-07. Reading: sample clarity 84.93 score; compared with a retained control. Observer note: The seal was intact before transfer.
+
+Entry 00467 at coastal archive logged control sample on 2026-11-08. Reading: sample clarity 72.46 score; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00468 at river sampling point logged river water on 2026-12-09. Reading: salinity 68.95 ppt; compared with the prior field sheet. Observer note: The seal was intact before transfer.
+
+Entry 00469 at central bench logged river water on 2026-01-10. Reading: salinity 63.08 ppt; compared with the prior field sheet. Observer note: The sample stayed cool during transport.
+
+Entry 00470 at central bench logged soil sample on 2026-02-11. Reading: conductivity 13.34 mS/cm; compared with the prior field sheet. Observer note: No visible change appeared during storage.
+
+Entry 00471 at river sampling point logged river water on 2026-03-12. Reading: turbidity 8.30 NTU; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00472 at north field station logged sealed tube on 2026-04-13. Reading: sample clarity 63.05 score; compared with the morning reading. Observer note: The duplicate sample remains available.
+
+Entry 00473 at glasshouse station logged surface water on 2026-05-14. Reading: conductivity 17.30 mS/cm; compared with a retained control. Observer note: A retained control was checked during review.
+
+Entry 00474 at inland survey site logged archive swab on 2026-06-15. Reading: turbidity 93.44 NTU; compared with the site average. Observer note: The reading was repeated after calibration.
+
+Entry 00475 at glasshouse station logged control sample on 2026-07-16. Reading: recovery time 13.96 seconds; compared with the prior field sheet. Observer note: The reading was repeated after calibration.
+
+Entry 00476 at glasshouse station logged river water on 2026-08-17. Reading: sample clarity 7.76 score; compared with the morning reading. Observer note: The label matched the field notebook.
+
+Entry 00477 at estuary laboratory logged river water on 2026-09-18. Reading: recovery time 0.60 seconds; compared with the calibration record. Observer note: The seal was intact before transfer.
+
+Entry 00478 at west storage room logged soil sample on 2026-10-19. Reading: sequence quality 8.37 score; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00479 at central bench logged soil sample on 2026-11-20. Reading: storage humidity 2.44 percent; compared with the morning reading. Observer note: The measurement was logged for later review.
+
+Entry 00480 at coastal archive logged soil sample on 2026-12-21. Reading: recovery time 37.93 seconds; compared with the morning reading. Observer note: The label matched the field notebook.
+
+Entry 00481 at estuary laboratory logged surface water on 2026-01-22. Reading: salinity 72.10 ppt; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00482 at inland survey site logged control sample on 2026-02-23. Reading: sequence quality 6.27 score; compared with the site average. Observer note: The measurement was logged for later review.
+
+Entry 00483 at central bench logged sensor record on 2026-03-24. Reading: recovery time 93.23 seconds; compared with the daily baseline. Observer note: A retained control was checked during review.
+
+Entry 00484 at north field station logged sealed tube on 2026-04-25. Reading: sample clarity 29.47 score; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00485 at river sampling point logged sealed tube on 2026-05-26. Reading: conductivity 70.78 mS/cm; compared with the morning reading. Observer note: The seal was intact before transfer.
+
+Entry 00486 at north field station logged river water on 2026-06-27. Reading: turbidity 48.34 NTU; compared with the site average. Observer note: The sample stayed cool during transport.
+
+Entry 00487 at west storage room logged surface water on 2026-07-01. Reading: conductivity 70.81 mS/cm; compared with the prior field sheet. Observer note: The label matched the field notebook.
+
+Entry 00488 at west storage room logged sealed tube on 2026-08-02. Reading: conductivity 69.27 mS/cm; compared with the morning reading. Observer note: The duplicate sample remains available.
+
+Entry 00489 at north field station logged sensor record on 2026-09-03. Reading: sequence quality 73.80 score; compared with the calibration record. Observer note: The duplicate sample remains available.
+
+Entry 00490 at coastal archive logged sealed tube on 2026-10-04. Reading: sequence quality 54.93 score; compared with the calibration record. Observer note: The reading was repeated after calibration.
+
+Entry 00491 at north field station logged reference vial on 2026-11-05. Reading: temperature 39.36 degrees C; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00492 at glasshouse station logged surface water on 2026-12-06. Reading: salinity 51.47 ppt; compared with a retained control. Observer note: The duplicate sample remains available.
+
+Entry 00493 at coastal archive logged reference vial on 2026-01-07. Reading: salinity 97.63 ppt; compared with the prior field sheet. Observer note: The seal was intact before transfer.
+
+Entry 00494 at north field station logged soil sample on 2026-02-08. Reading: storage humidity 19.66 percent; compared with the calibration record. Observer note: The sample stayed cool during transport.
+
+Entry 00495 at central bench logged soil sample on 2026-03-09. Reading: turbidity 68.27 NTU; compared with the morning reading. Observer note: The sample stayed cool during transport.
+
+Entry 00496 at river sampling point logged control sample on 2026-04-10. Reading: sample clarity 63.23 score; compared with the calibration record. Observer note: No visible change appeared during storage.
+
+Entry 00497 at central bench logged surface water on 2026-05-11. Reading: temperature 90.07 degrees C; compared with the calibration record. Observer note: The seal was intact before transfer.
+
+Entry 00498 at river sampling point logged reference vial on 2026-06-12. Reading: salinity 75.59 ppt; compared with the morning reading. Observer note: The label matched the field notebook.
+
+Entry 00499 at coastal archive logged soil sample on 2026-07-13. Reading: sequence quality 12.36 score; compared with the calibration record. Observer note: A retained control was checked during review.
+
+Entry 00500 at west storage room logged sealed tube on 2026-08-14. Reading: conductivity 37.88 mS/cm; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00501 at coastal archive logged surface water on 2026-09-15. Reading: sample clarity 24.05 score; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00502 at estuary laboratory logged archive swab on 2026-10-16. Reading: storage humidity 0.25 percent; compared with a retained control. Observer note: The label matched the field notebook.
+
+Entry 00503 at river sampling point logged sealed tube on 2026-11-17. Reading: salinity 75.23 ppt; compared with a retained control. Observer note: The measurement was logged for later review.
+
+Entry 00504 at estuary laboratory logged reference vial on 2026-12-18. Reading: sequence quality 98.56 score; compared with the daily baseline. Observer note: The duplicate sample remains available.
+
+Entry 00505 at north field station logged archive swab on 2026-01-19. Reading: conductivity 2.25 mS/cm; compared with the site average. Observer note: The label matched the field notebook.
+
+Entry 00506 at glasshouse station logged soil sample on 2026-02-20. Reading: storage humidity 79.50 percent; compared with the calibration record. Observer note: The seal was intact before transfer.
+
+Entry 00507 at inland survey site logged soil sample on 2026-03-21. Reading: temperature 84.81 degrees C; compared with a retained control. Observer note: No visible change appeared during storage.
+
+Entry 00508 at inland survey site logged control sample on 2026-04-22. Reading: turbidity 63.17 NTU; compared with the site average. Observer note: The sample stayed cool during transport.
+
+Entry 00509 at estuary laboratory logged archive swab on 2026-05-23. Reading: sequence quality 80.12 score; compared with the site average. Observer note: A retained control was checked during review.
+
+Entry 00510 at river sampling point logged control sample on 2026-06-24. Reading: sequence quality 96.82 score; compared with the site average. Observer note: No visible change appeared during storage.
+
+Entry 00511 at north field station logged sensor record on 2026-07-25. Reading: conductivity 10.50 mS/cm; compared with the daily baseline. Observer note: No visible change appeared during storage.
+
+Entry 00512 at west storage room logged reference vial on 2026-08-26. Reading: sample clarity 62.81 score; compared with the prior field sheet. Observer note: The sample stayed cool during transport.
+
+Entry 00513 at inland survey site logged archive swab on 2026-09-27. Reading: conductivity 55.82 mS/cm; compared with the prior field sheet. Observer note: The reading was repeated after calibration.
+
+Entry 00514 at inland survey site logged surface water on 2026-10-01. Reading: conductivity 67.06 mS/cm; compared with the morning reading. Observer note: The reading was repeated after calibration.
+
+Entry 00515 at north field station logged sensor record on 2026-11-02. Reading: sample clarity 66.72 score; compared with the daily baseline. Observer note: The measurement was logged for later review.
+
+Entry 00516 at coastal archive logged sensor record on 2026-12-03. Reading: temperature 36.54 degrees C; compared with a retained control. Observer note: The reading was repeated after calibration.
+
+Entry 00517 at central bench logged sensor record on 2026-01-04. Reading: recovery time 82.18 seconds; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00518 at glasshouse station logged sensor record on 2026-02-05. Reading: sample clarity 96.40 score; compared with the prior field sheet. Observer note: The measurement was logged for later review.
+
+Entry 00519 at river sampling point logged sensor record on 2026-03-06. Reading: sequence quality 90.29 score; compared with the morning reading. Observer note: The seal was intact before transfer.
+
+Entry 00520 at north field station logged control sample on 2026-04-07. Reading: recovery time 62.40 seconds; compared with the daily baseline. Observer note: No visible change appeared during storage.

@@ -1,0 +1,65 @@
+{
+  "evaluationPublicId": "cmx1xpyhq000d33q1kxirnfyy",
+  "track": "A",
+  "kind": "legacy-excluded",
+  "status": "COMPLETED",
+  "plannedTrialCount": 720,
+  "persistedTrialRows": 720,
+  "trialStatusCounts": {
+    "COMPLETED": 720
+  },
+  "completedTrialCount": 720,
+  "failedTrialCount": 0,
+  "unsupportedCount": 0,
+  "datasetHashes": {
+    "cmx1xnwrt000133q11ajfvd7a": "636c6af19ce7b59b468dbe30c14656dece1c7c7739727e7d2aa5b936f55fcdef",
+    "cmx1xnwta000533q1k2n5hi59": "7905c6bc91973ed570b7869c6cbbc6f5b6fb8640421b7d362f23bc5472ae7e32",
+    "cmx1xnwuq000933q1w6wxz6ll": "2b26e1a31f824343bf2085a139caf0119e339e09c93d31e53e942cf4316579ab"
+  },
+  "methods": [
+    "BASELINE",
+    "REED_SOLOMON"
+  ],
+  "conditions": [
+    {
+      "label": "substitution 0%",
+      "channelType": "SUBSTITUTION",
+      "conditionKey": "SUBSTITUTION:0",
+      "requestedRate": 0,
+      "requestedRatePercent": 0
+    },
+    {
+      "label": "substitution 0.25%",
+      "channelType": "SUBSTITUTION",
+      "conditionKey": "SUBSTITUTION:0.25",
+      "requestedRate": 0.0025,
+      "requestedRatePercent": 0.25
+    },
+    {
+      "label": "substitution 1%",
+      "channelType": "SUBSTITUTION",
+      "conditionKey": "SUBSTITUTION:1",
+      "requestedRate": 0.01,
+      "requestedRatePercent": 1
+    },
+    {
+      "label": "substitution 5%",
+      "channelType": "SUBSTITUTION",
+      "conditionKey": "SUBSTITUTION:5",
+      "requestedRate": 0.05,
+      "requestedRatePercent": 5
+    }
+  ],
+  "masterSeed": 20261129,
+  "deterministicallyReproducedSeeds": 720,
+  "attemptCounts": {
+    "1": 720
+  },
+  "CAARPairedTrialCount": 0,
+  "summaryGroups": 24,
+  "rawCsvRows": 720,
+  "aggregateCsvMetricRows": 1272,
+  "independentChecksPassed": 165639,
+  "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+  "checksPassed": 165639
+}

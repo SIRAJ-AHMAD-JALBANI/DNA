@@ -1,0 +1,83 @@
+{
+  "evaluationPublicId": "cmx1wjl6s000fojg8bvg08twx",
+  "status": "COMPLETED",
+  "plannedTrialCount": 360,
+  "persistedTrialRows": 360,
+  "trialStatusCounts": {
+    "COMPLETED": 360
+  },
+  "completedTrialCount": 360,
+  "failedTrialCount": 0,
+  "unsupportedCount": 0,
+  "dataset": {
+    "publicId": "cmx1vuz5s0007ojg8s1pyhtrs",
+    "path": "csv-1k.csv",
+    "sizeBytes": 1024,
+    "sha256": "dfc2ed097d065f35c927ca8eede9fe4abe265789e919e30b256a0aafee06e3a0",
+    "localFixtureHashMatches": true
+  },
+  "methods": [
+    "BASELINE",
+    "FOUNTAIN",
+    "CAAR"
+  ],
+  "conditions": [
+    {
+      "label": "dropout 0%",
+      "channelType": "DROPOUT",
+      "conditionKey": "DROPOUT:0",
+      "requestedRate": 0,
+      "requestedRatePercent": 0
+    },
+    {
+      "label": "dropout 5%",
+      "channelType": "DROPOUT",
+      "conditionKey": "DROPOUT:5",
+      "requestedRate": 0.05,
+      "requestedRatePercent": 5
+    },
+    {
+      "label": "dropout 20%",
+      "channelType": "DROPOUT",
+      "conditionKey": "DROPOUT:20",
+      "requestedRate": 0.2,
+      "requestedRatePercent": 20
+    },
+    {
+      "label": "dropout 50%",
+      "channelType": "DROPOUT",
+      "conditionKey": "DROPOUT:50",
+      "requestedRate": 0.5,
+      "requestedRatePercent": 50
+    }
+  ],
+  "trialCountPerMethodCondition": 30,
+  "masterSeed": 20261129,
+  "seedChecks": {
+    "deterministicChannelAndAlgorithmSeedsRecomputed": 720,
+    "pairedChannelSeedGroups": 120,
+    "uniqueAlgorithmSeeds": 360
+  },
+  "rawCsvRows": 360,
+  "rawCsvJsonIdentityAndNestedFieldChecks": 6840,
+  "aggregateCsvRows": 636,
+  "aggregateMetricRowsChecked": 636,
+  "independentWilsonIntervalChecks": 44,
+  "independentStudentTContinuousMetricChecks": 636,
+  "dashboardDetailSummaryMatchesExportWithin1e-12": true,
+  "caarPairedTrials": 120,
+  "zeroDropout": {
+    "trials": 90,
+    "realizedErrorFreeTrials": 90,
+    "caarAdaptiveSuccessCount": 1,
+    "caarAdaptiveSampleCount": 30,
+    "caarFixedSuccessCount": 30,
+    "caarFixedSampleCount": 30,
+    "caarInsufficientSymbolsOutcomes": 29
+  },
+  "attemptCounts": {
+    "1": 360
+  },
+  "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+  "checksPassed": 45069
+}

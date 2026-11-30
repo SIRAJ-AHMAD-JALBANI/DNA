@@ -1,0 +1,1 @@
+DNA-Store pilot fixture v1.0; fixed test input.

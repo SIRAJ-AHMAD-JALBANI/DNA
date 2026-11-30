@@ -1,0 +1,44 @@
+{
+  "capturedAt": "2026-11-29T14:28:07.559Z",
+  "apiDatasetCount": 13,
+  "newUploadCount": 6,
+  "verifiedUploads": [
+    {
+      "path": "txt-1k.txt",
+      "experimentPublicId": "cmx1xnwrt000133q11ajfvd7a",
+      "sizeBytes": 1024,
+      "sha256": "636c6af19ce7b59b468dbe30c14656dece1c7c7739727e7d2aa5b936f55fcdef"
+    },
+    {
+      "path": "csv-1k.csv",
+      "experimentPublicId": "cmx1xnwsl000333q1df8xjw5x",
+      "sizeBytes": 1024,
+      "sha256": "511e497bd49c30e2f772c0c71a918c05b27321d1d91200089e1991e40960404e"
+    },
+    {
+      "path": "txt-10k.txt",
+      "experimentPublicId": "cmx1xnwta000533q1k2n5hi59",
+      "sizeBytes": 10240,
+      "sha256": "7905c6bc91973ed570b7869c6cbbc6f5b6fb8640421b7d362f23bc5472ae7e32"
+    },
+    {
+      "path": "csv-10k.csv",
+      "experimentPublicId": "cmx1xnwtv000733q155ewsmk3",
+      "sizeBytes": 10240,
+      "sha256": "cdbb7ab88d876b7a401afa6059471b84ce077a2acb154a35c59850d2e982a9d3"
+    },
+    {
+      "path": "txt-100k.txt",
+      "experimentPublicId": "cmx1xnwuq000933q1w6wxz6ll",
+      "sizeBytes": 102400,
+      "sha256": "2b26e1a31f824343bf2085a139caf0119e339e09c93d31e53e942cf4316579ab"
+    },
+    {
+      "path": "csv-100k.csv",
+      "experimentPublicId": "cmx1xnwvq000b33q1ehnvjnsh",
+      "sizeBytes": 102400,
+      "sha256": "04883f50c78708d0b04ff89194eebab0a318fed9a552d243ed14d1f1bf6b3350"
+    }
+  ],
+  "oldSmokeAndPriorDatasetRecordsPresent": true
+}

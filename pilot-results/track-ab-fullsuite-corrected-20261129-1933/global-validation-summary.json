@@ -1,0 +1,658 @@
+{
+  "validatedAt": "2026-11-30T06:01:38.473414+00:00",
+  "evaluationCount": 10,
+  "correctedEvaluationCount": 8,
+  "legacyExcludedEvaluationCount": 2,
+  "plannedTrialCount": 5040,
+  "completedTrialCount": 5040,
+  "failedTrialCount": 0,
+  "unsupportedTrialCount": 0,
+  "checksPassed": 1172436,
+  "memoryMetricSemantics": "Trial heap/RSS values are process-wide deltas, not trial-local allocations or peak memory.",
+  "evaluations": [
+    {
+      "evaluationPublicId": "cmx1y0k3o000dpu205u857mt2",
+      "track": "A",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 720,
+      "persistedTrialRows": 720,
+      "trialStatusCounts": {
+        "COMPLETED": 720
+      },
+      "completedTrialCount": 720,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "datasetHashes": {
+        "cmx1xzz8s0001pu209wowwmrj": "9a6993fbea0bd826b701eaf4e84e03b98e74624ed6945a8584e35c9da0ec7f49",
+        "cmx1xzzao0005pu20lcss9mkl": "090425fa4090165ead48e8b554d6c39d839892775c4a200cccf3ba074f2be57a",
+        "cmx1xzzcd0009pu20kfyo4xmz": "c8a0065957825ddd6b549ffd01558e6d57bcf0b7be95a195fe9b864ce4c18d1d"
+      },
+      "methods": [
+        "BASELINE",
+        "REED_SOLOMON"
+      ],
+      "conditions": [
+        {
+          "label": "substitution 0%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "substitution 0.25%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:0.25",
+          "requestedRate": 0.0025,
+          "requestedRatePercent": 0.25
+        },
+        {
+          "label": "substitution 1%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:1",
+          "requestedRate": 0.01,
+          "requestedRatePercent": 1
+        },
+        {
+          "label": "substitution 5%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        }
+      ],
+      "masterSeed": 20261129,
+      "deterministicallyReproducedSeeds": 720,
+      "attemptCounts": {
+        "1": 720
+      },
+      "CAARPairedTrialCount": 0,
+      "summaryGroups": 24,
+      "rawCsvRows": 720,
+      "aggregateCsvMetricRows": 1272,
+      "independentChecksPassed": 165639,
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 165639
+    },
+    {
+      "evaluationPublicId": "cmx1y17de000fpu20mvlmff6y",
+      "track": "A",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 720,
+      "persistedTrialRows": 720,
+      "trialStatusCounts": {
+        "COMPLETED": 720
+      },
+      "completedTrialCount": 720,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "datasetHashes": {
+        "cmx1xzz9y0003pu202u4bzx9n": "aa721f0261a44c227c0d2b91c9b0502e653b501bb5704e4a4cc32ffab0945ddb",
+        "cmx1xzzbd0007pu20o9933nfk": "69e9681cf826fb6ce9b9c32039f8a7b6852a20b6f70c26bab687ee3b04832b4c",
+        "cmx1xzzdd000bpu2080pmyebi": "e6f6a07f3497b97f9630c13e3a3296b08c7e29d7b3fe71d0db0de48b6b4098ad"
+      },
+      "methods": [
+        "BASELINE",
+        "REED_SOLOMON"
+      ],
+      "conditions": [
+        {
+          "label": "substitution 0%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "substitution 0.25%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:0.25",
+          "requestedRate": 0.0025,
+          "requestedRatePercent": 0.25
+        },
+        {
+          "label": "substitution 1%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:1",
+          "requestedRate": 0.01,
+          "requestedRatePercent": 1
+        },
+        {
+          "label": "substitution 5%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        }
+      ],
+      "masterSeed": 20261129,
+      "deterministicallyReproducedSeeds": 720,
+      "attemptCounts": {
+        "1": 720
+      },
+      "CAARPairedTrialCount": 0,
+      "summaryGroups": 24,
+      "rawCsvRows": 720,
+      "aggregateCsvMetricRows": 1272,
+      "independentChecksPassed": 165647,
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 165647
+    },
+    {
+      "evaluationPublicId": "cmx1ymbb7000hpu20lhtwgbj0",
+      "track": "B",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "persistedTrialRows": 360,
+      "trialStatusCounts": {
+        "COMPLETED": 360
+      },
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "datasetHashes": {
+        "cmx1xzz8s0001pu209wowwmrj": "9a6993fbea0bd826b701eaf4e84e03b98e74624ed6945a8584e35c9da0ec7f49"
+      },
+      "methods": [
+        "BASELINE",
+        "FOUNTAIN",
+        "CAAR"
+      ],
+      "conditions": [
+        {
+          "label": "dropout 0%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "dropout 5%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        },
+        {
+          "label": "dropout 20%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:20",
+          "requestedRate": 0.2,
+          "requestedRatePercent": 20
+        },
+        {
+          "label": "dropout 50%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:50",
+          "requestedRate": 0.5,
+          "requestedRatePercent": 50
+        }
+      ],
+      "masterSeed": 20261129,
+      "deterministicallyReproducedSeeds": 360,
+      "attemptCounts": {
+        "1": 360
+      },
+      "CAARPairedTrialCount": 120,
+      "summaryGroups": 12,
+      "rawCsvRows": 360,
+      "aggregateCsvMetricRows": 636,
+      "independentChecksPassed": 85009,
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 85009
+    },
+    {
+      "evaluationPublicId": "cmx1ymbhg000jpu205zis66f1",
+      "track": "B",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "persistedTrialRows": 360,
+      "trialStatusCounts": {
+        "COMPLETED": 360
+      },
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "datasetHashes": {
+        "cmx1xzz9y0003pu202u4bzx9n": "aa721f0261a44c227c0d2b91c9b0502e653b501bb5704e4a4cc32ffab0945ddb"
+      },
+      "methods": [
+        "BASELINE",
+        "FOUNTAIN",
+        "CAAR"
+      ],
+      "conditions": [
+        {
+          "label": "dropout 0%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "dropout 5%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        },
+        {
+          "label": "dropout 20%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:20",
+          "requestedRate": 0.2,
+          "requestedRatePercent": 20
+        },
+        {
+          "label": "dropout 50%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:50",
+          "requestedRate": 0.5,
+          "requestedRatePercent": 50
+        }
+      ],
+      "masterSeed": 20261129,
+      "deterministicallyReproducedSeeds": 360,
+      "attemptCounts": {
+        "1": 360
+      },
+      "CAARPairedTrialCount": 120,
+      "summaryGroups": 12,
+      "rawCsvRows": 360,
+      "aggregateCsvMetricRows": 636,
+      "independentChecksPassed": 85015,
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 85015
+    },
+    {
+      "evaluationPublicId": "cmx1ymbn1000lpu20839poyby",
+      "track": "B",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "persistedTrialRows": 360,
+      "trialStatusCounts": {
+        "COMPLETED": 360
+      },
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "datasetHashes": {
+        "cmx1xzzao0005pu20lcss9mkl": "090425fa4090165ead48e8b554d6c39d839892775c4a200cccf3ba074f2be57a"
+      },
+      "methods": [
+        "BASELINE",
+        "FOUNTAIN",
+        "CAAR"
+      ],
+      "conditions": [
+        {
+          "label": "dropout 0%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "dropout 5%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        },
+        {
+          "label": "dropout 20%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:20",
+          "requestedRate": 0.2,
+          "requestedRatePercent": 20
+        },
+        {
+          "label": "dropout 50%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:50",
+          "requestedRate": 0.5,
+          "requestedRatePercent": 50
+        }
+      ],
+      "masterSeed": 20261129,
+      "deterministicallyReproducedSeeds": 360,
+      "attemptCounts": {
+        "1": 360
+      },
+      "CAARPairedTrialCount": 120,
+      "summaryGroups": 12,
+      "rawCsvRows": 360,
+      "aggregateCsvMetricRows": 636,
+      "independentChecksPassed": 84931,
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 84931
+    },
+    {
+      "evaluationPublicId": "cmx1z786k000npu20t7d3rqob",
+      "track": "B",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "persistedTrialRows": 360,
+      "trialStatusCounts": {
+        "COMPLETED": 360
+      },
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "datasetHashes": {
+        "cmx1xzzbd0007pu20o9933nfk": "69e9681cf826fb6ce9b9c32039f8a7b6852a20b6f70c26bab687ee3b04832b4c"
+      },
+      "methods": [
+        "BASELINE",
+        "FOUNTAIN",
+        "CAAR"
+      ],
+      "conditions": [
+        {
+          "label": "dropout 0%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "dropout 5%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        },
+        {
+          "label": "dropout 20%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:20",
+          "requestedRate": 0.2,
+          "requestedRatePercent": 20
+        },
+        {
+          "label": "dropout 50%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:50",
+          "requestedRate": 0.5,
+          "requestedRatePercent": 50
+        }
+      ],
+      "masterSeed": 20261129,
+      "deterministicallyReproducedSeeds": 360,
+      "attemptCounts": {
+        "1": 360
+      },
+      "CAARPairedTrialCount": 120,
+      "summaryGroups": 12,
+      "rawCsvRows": 360,
+      "aggregateCsvMetricRows": 636,
+      "independentChecksPassed": 84943,
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 84943
+    },
+    {
+      "evaluationPublicId": "cmx1z78bn000ppu20qt4a32vt",
+      "track": "B",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "persistedTrialRows": 360,
+      "trialStatusCounts": {
+        "COMPLETED": 360
+      },
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "datasetHashes": {
+        "cmx1xzzcd0009pu20kfyo4xmz": "c8a0065957825ddd6b549ffd01558e6d57bcf0b7be95a195fe9b864ce4c18d1d"
+      },
+      "methods": [
+        "BASELINE",
+        "FOUNTAIN",
+        "CAAR"
+      ],
+      "conditions": [
+        {
+          "label": "dropout 0%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "dropout 5%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        },
+        {
+          "label": "dropout 20%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:20",
+          "requestedRate": 0.2,
+          "requestedRatePercent": 20
+        },
+        {
+          "label": "dropout 50%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:50",
+          "requestedRate": 0.5,
+          "requestedRatePercent": 50
+        }
+      ],
+      "masterSeed": 20261129,
+      "deterministicallyReproducedSeeds": 360,
+      "attemptCounts": {
+        "1": 360
+      },
+      "CAARPairedTrialCount": 120,
+      "summaryGroups": 12,
+      "rawCsvRows": 360,
+      "aggregateCsvMetricRows": 636,
+      "independentChecksPassed": 84981,
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 84981
+    },
+    {
+      "evaluationPublicId": "cmx2u1tel0001g8vhh0f3h0oo",
+      "track": "B",
+      "kind": "corrected",
+      "status": "COMPLETED",
+      "plannedTrialCount": 360,
+      "persistedTrialRows": 360,
+      "trialStatusCounts": {
+        "COMPLETED": 360
+      },
+      "completedTrialCount": 360,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "datasetHashes": {
+        "cmx1xzzdd000bpu2080pmyebi": "e6f6a07f3497b97f9630c13e3a3296b08c7e29d7b3fe71d0db0de48b6b4098ad"
+      },
+      "methods": [
+        "BASELINE",
+        "FOUNTAIN",
+        "CAAR"
+      ],
+      "conditions": [
+        {
+          "label": "dropout 0%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "dropout 5%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        },
+        {
+          "label": "dropout 20%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:20",
+          "requestedRate": 0.2,
+          "requestedRatePercent": 20
+        },
+        {
+          "label": "dropout 50%",
+          "channelType": "DROPOUT",
+          "conditionKey": "DROPOUT:50",
+          "requestedRate": 0.5,
+          "requestedRatePercent": 50
+        }
+      ],
+      "masterSeed": 20261129,
+      "deterministicallyReproducedSeeds": 360,
+      "attemptCounts": {
+        "1": 360
+      },
+      "CAARPairedTrialCount": 120,
+      "summaryGroups": 12,
+      "rawCsvRows": 360,
+      "aggregateCsvMetricRows": 636,
+      "independentChecksPassed": 84993,
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 84993
+    },
+    {
+      "evaluationPublicId": "cmx1xpyhq000d33q1kxirnfyy",
+      "track": "A",
+      "kind": "legacy-excluded",
+      "status": "COMPLETED",
+      "plannedTrialCount": 720,
+      "persistedTrialRows": 720,
+      "trialStatusCounts": {
+        "COMPLETED": 720
+      },
+      "completedTrialCount": 720,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "datasetHashes": {
+        "cmx1xnwrt000133q11ajfvd7a": "636c6af19ce7b59b468dbe30c14656dece1c7c7739727e7d2aa5b936f55fcdef",
+        "cmx1xnwta000533q1k2n5hi59": "7905c6bc91973ed570b7869c6cbbc6f5b6fb8640421b7d362f23bc5472ae7e32",
+        "cmx1xnwuq000933q1w6wxz6ll": "2b26e1a31f824343bf2085a139caf0119e339e09c93d31e53e942cf4316579ab"
+      },
+      "methods": [
+        "BASELINE",
+        "REED_SOLOMON"
+      ],
+      "conditions": [
+        {
+          "label": "substitution 0%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "substitution 0.25%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:0.25",
+          "requestedRate": 0.0025,
+          "requestedRatePercent": 0.25
+        },
+        {
+          "label": "substitution 1%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:1",
+          "requestedRate": 0.01,
+          "requestedRatePercent": 1
+        },
+        {
+          "label": "substitution 5%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        }
+      ],
+      "masterSeed": 20261129,
+      "deterministicallyReproducedSeeds": 720,
+      "attemptCounts": {
+        "1": 720
+      },
+      "CAARPairedTrialCount": 0,
+      "summaryGroups": 24,
+      "rawCsvRows": 720,
+      "aggregateCsvMetricRows": 1272,
+      "independentChecksPassed": 165639,
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 165639
+    },
+    {
+      "evaluationPublicId": "cmx1xqtnl000f33q1o7t9k8m4",
+      "track": "A",
+      "kind": "legacy-excluded",
+      "status": "COMPLETED",
+      "plannedTrialCount": 720,
+      "persistedTrialRows": 720,
+      "trialStatusCounts": {
+        "COMPLETED": 720
+      },
+      "completedTrialCount": 720,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "datasetHashes": {
+        "cmx1xnwsl000333q1df8xjw5x": "511e497bd49c30e2f772c0c71a918c05b27321d1d91200089e1991e40960404e",
+        "cmx1xnwtv000733q155ewsmk3": "cdbb7ab88d876b7a401afa6059471b84ce077a2acb154a35c59850d2e982a9d3",
+        "cmx1xnwvq000b33q1ehnvjnsh": "04883f50c78708d0b04ff89194eebab0a318fed9a552d243ed14d1f1bf6b3350"
+      },
+      "methods": [
+        "BASELINE",
+        "REED_SOLOMON"
+      ],
+      "conditions": [
+        {
+          "label": "substitution 0%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:0",
+          "requestedRate": 0,
+          "requestedRatePercent": 0
+        },
+        {
+          "label": "substitution 0.25%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:0.25",
+          "requestedRate": 0.0025,
+          "requestedRatePercent": 0.25
+        },
+        {
+          "label": "substitution 1%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:1",
+          "requestedRate": 0.01,
+          "requestedRatePercent": 1
+        },
+        {
+          "label": "substitution 5%",
+          "channelType": "SUBSTITUTION",
+          "conditionKey": "SUBSTITUTION:5",
+          "requestedRate": 0.05,
+          "requestedRatePercent": 5
+        }
+      ],
+      "masterSeed": 20261129,
+      "deterministicallyReproducedSeeds": 720,
+      "attemptCounts": {
+        "1": 720
+      },
+      "CAARPairedTrialCount": 0,
+      "summaryGroups": 24,
+      "rawCsvRows": 720,
+      "aggregateCsvMetricRows": 1272,
+      "independentChecksPassed": 165639,
+      "memoryMetricSemantics": "Process-wide heap/RSS deltas, not trial-local allocation or peak memory; GC and concurrent workers can affect them.",
+      "checksPassed": 165639
+    }
+  ]
+}

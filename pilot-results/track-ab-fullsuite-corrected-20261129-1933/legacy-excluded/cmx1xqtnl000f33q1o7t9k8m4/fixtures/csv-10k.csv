@@ -1,0 +1,75 @@
+record_id,site,sample_type,collection_day,measurement,observer_note
+R0000000,field_station,archive_packet,2026-01-01,584.15,measurement was recorded for later audit; observer 00 noted clear context
+R0000001,field_station,control_water,2026-02-02,309.49,measurement was recorded for later audit; observer 01 noted survey context
+R0000002,north_bench,sensor_log,2026-03-03,587.33,separate calibration note was attached; observer 02 noted quiet context
+R0000003,river_lab,research_tube,2026-04-04,841.79,recovery context was kept with the original record; observer 03 noted survey context
+R0000004,river_lab,research_tube,2026-05-05,142.29,measurement was recorded for later audit; observer 04 noted measured context
+R0000005,coastal_shed,sensor_log,2026-06-06,860.67,sample remained stable during the review; observer 05 noted protocol context
+R0000006,river_lab,reference_vial,2026-07-07,60.08,separate calibration note was attached; observer 06 noted evidence context
+R0000007,archive_room,archive_packet,2026-08-08,716.40,sample remained stable during the review; observer 07 noted field context
+R0000008,estuary,reference_vial,2026-09-09,276.38,observer checked the seal before transfer; observer 08 noted coastal context
+R0000009,dry_store,research_tube,2026-10-10,957.60,sample remained stable during the review; observer 09 noted protocol context
+R0000010,archive_room,control_water,2026-11-11,798.55,sample remained stable during the review; observer 10 noted recovery context
+R0000011,field_station,control_water,2026-12-12,739.45,archive label was verified against the field sheet; observer 11 noted sample context
+R0000012,dry_store,archive_packet,2026-01-13,397.54,sample remained stable during the review; observer 12 noted sample context
+R0000013,archive_room,reference_vial,2026-02-14,524.80,archive label was verified against the field sheet; observer 13 noted archive context
+R0000014,dry_store,sensor_log,2026-03-15,323.63,recovery context was kept with the original record; observer 14 noted sample context
+R0000015,field_station,control_water,2026-04-16,40.42,separate calibration note was attached; observer 15 noted site context
+R0000016,coastal_shed,sensor_log,2026-05-17,62.90,recovery context was kept with the original record; observer 16 noted method context
+R0000017,coastal_shed,research_tube,2026-06-18,812.62,measurement was recorded for later audit; observer 00 noted water context
+R0000018,estuary,sensor_log,2026-07-19,337.72,the sample was handled with a clean transfer protocol; observer 01 noted observation context
+R0000019,coastal_shed,field_sample,2026-08-20,999.61,morning reading was compared with a retained control; observer 02 noted reliable context
+R0000020,coastal_shed,sensor_log,2026-09-21,73.72,separate calibration note was attached; observer 03 noted field context
+R0000021,archive_room,sensor_log,2026-10-22,323.95,sample remained stable during the review; observer 04 noted stored context
+R0000022,coastal_shed,reference_vial,2026-11-23,343.09,the sample was handled with a clean transfer protocol; observer 05 noted survey context
+R0000023,archive_room,control_water,2026-12-24,774.41,the sample was handled with a clean transfer protocol; observer 06 noted variable context
+R0000024,north_bench,research_tube,2026-01-25,919.89,separate calibration note was attached; observer 07 noted water context
+R0000025,dry_store,field_sample,2026-02-26,420.04,observer checked the seal before transfer; observer 08 noted morning context
+R0000026,north_bench,control_water,2026-03-27,943.22,sample remained stable during the review; observer 09 noted stable context
+R0000027,west_chamber,archive_packet,2026-04-01,190.92,observer checked the seal before transfer; observer 10 noted method context
+R0000028,archive_room,research_tube,2026-05-02,758.87,the sample was handled with a clean transfer protocol; observer 11 noted stored context
+R0000029,west_chamber,reference_vial,2026-06-03,10.40,separate calibration note was attached; observer 12 noted water context
+R0000030,field_station,archive_packet,2026-07-04,828.29,recovery context was kept with the original record; observer 13 noted green context
+R0000031,west_chamber,control_water,2026-08-05,516.33,recovery context was kept with the original record; observer 14 noted method context
+R0000032,west_chamber,reference_vial,2026-09-06,127.09,observer checked the seal before transfer; observer 15 noted reference context
+R0000033,field_station,archive_packet,2026-10-07,313.28,observer checked the seal before transfer; observer 16 noted site context
+R0000034,river_lab,control_water,2026-11-08,194.60,observer checked the seal before transfer; observer 00 noted stored context
+R0000035,archive_room,field_sample,2026-12-09,406.34,measurement was recorded for later audit; observer 01 noted archive context
+R0000036,west_chamber,reference_vial,2026-01-10,849.84,separate calibration note was attached; observer 02 noted evidence context
+R0000037,coastal_shed,research_tube,2026-02-11,935.94,separate calibration note was attached; observer 03 noted daylight context
+R0000038,estuary,field_sample,2026-03-12,682.55,morning reading was compared with a retained control; observer 04 noted reference context
+R0000039,dry_store,research_tube,2026-04-13,643.11,observer checked the seal before transfer; observer 05 noted site context
+R0000040,dry_store,control_water,2026-05-14,656.14,recovery context was kept with the original record; observer 06 noted context context
+R0000041,archive_room,sensor_log,2026-06-15,541.82,recovery context was kept with the original record; observer 07 noted neutral context
+R0000042,west_chamber,archive_packet,2026-07-16,309.82,the sample was handled with a clean transfer protocol; observer 08 noted protocol context
+R0000043,archive_room,research_tube,2026-08-17,1.67,recovery context was kept with the original record; observer 09 noted context context
+R0000044,north_bench,control_water,2026-09-18,480.12,separate calibration note was attached; observer 10 noted field context
+R0000045,river_lab,sensor_log,2026-10-19,425.84,observer checked the seal before transfer; observer 11 noted green context
+R0000046,field_station,sensor_log,2026-11-20,114.64,observer checked the seal before transfer; observer 12 noted reliable context
+R0000047,estuary,reference_vial,2026-12-21,746.30,the sample was handled with a clean transfer protocol; observer 13 noted daylight context
+R0000048,estuary,research_tube,2026-01-22,782.96,observer checked the seal before transfer; observer 14 noted archive context
+R0000049,archive_room,research_tube,2026-02-23,142.41,measurement was recorded for later audit; observer 15 noted morning context
+R0000050,river_lab,control_water,2026-03-24,128.97,the sample was handled with a clean transfer protocol; observer 16 noted method context
+R0000051,west_chamber,research_tube,2026-04-25,272.68,the sample was handled with a clean transfer protocol; observer 00 noted reliable context
+R0000052,archive_room,field_sample,2026-05-26,257.21,recovery context was kept with the original record; observer 01 noted daylight context
+R0000053,west_chamber,field_sample,2026-06-27,380.80,morning reading was compared with a retained control; observer 02 noted stored context
+R0000054,north_bench,field_sample,2026-07-01,969.46,observer checked the seal before transfer; observer 03 noted method context
+R0000055,north_bench,control_water,2026-08-02,951.66,the sample was handled with a clean transfer protocol; observer 04 noted measured context
+R0000056,archive_room,field_sample,2026-09-03,372.36,morning reading was compared with a retained control; observer 05 noted site context
+R0000057,river_lab,archive_packet,2026-10-04,630.17,observer checked the seal before transfer; observer 06 noted quiet context
+R0000058,archive_room,sensor_log,2026-11-05,269.98,archive label was verified against the field sheet; observer 07 noted variable context
+R0000059,river_lab,archive_packet,2026-12-06,735.73,the sample was handled with a clean transfer protocol; observer 08 noted site context
+R0000060,archive_room,sensor_log,2026-01-07,645.52,morning reading was compared with a retained control; observer 09 noted recovery context
+R0000061,coastal_shed,reference_vial,2026-02-08,534.94,sample remained stable during the review; observer 10 noted signal context
+R0000062,field_station,archive_packet,2026-03-09,992.53,archive label was verified against the field sheet; observer 11 noted reference context
+R0000063,north_bench,reference_vial,2026-04-10,187.39,sample remained stable during the review; observer 12 noted transfer context
+R0000064,estuary,reference_vial,2026-05-11,455.85,measurement was recorded for later audit; observer 13 noted transfer context
+R0000065,west_chamber,sensor_log,2026-06-12,445.49,morning reading was compared with a retained control; observer 14 noted signal context
+R0000066,field_station,sensor_log,2026-07-13,510.98,archive label was verified against the field sheet; observer 15 noted sequence context
+R0000067,dry_store,sensor_log,2026-08-14,308.49,the sample was handled with a clean transfer protocol; observer 16 noted measured context
+R0000068,archive_room,reference_vial,2026-09-15,145.70,recovery context was kept with the original record; observer 00 noted sequence context
+R0000069,west_chamber,research_tube,2026-10-16,939.75,morning reading was compared with a retained control; observer 01 noted signal context
+R0000070,coastal_shed,field_sample,2026-11-17,215.43,separate calibration note was attached; observer 02 noted stored context
+R0000071,dry_store,sensor_log,2026-12-18,986.09,sample remained stable during the review; observer 03 noted site context
+R0000072,coastal_shed,field_sample,2026-01-19,984.40,sample remained stable during the review; observer 04 noted protocol context
+R0000073,estuary,research_tube,2026-02-20,683.77,Final observation 0000073 records estuary context and reference m7yyxjtm1wi08fh25t6l5gy9d6di7d2wxoghzwrmy7lnqr5nio3tvickjjmuthzuq13ch8vtv1t0its436tdu70v9sulfrmhkth1kryci9r5qymecs5btsbwzmigc0r7720trbo30i1b9ktzq54tjimpq43xwp6fgn8em66sx8ysm374z8ihu0g1liheoar3hko95mhnuu3ecvwogoi4lxdjvmo3aec21il0vu8c38vpgfbkw5s42g0jpfv7cnwjputuc3co91m80j3wg6wdqb32sd4wvp3nb4duo7h47p5xnxpq5ofl1hdny0jxosvb3ya8wdbmvfxisvaf1btaxow9.

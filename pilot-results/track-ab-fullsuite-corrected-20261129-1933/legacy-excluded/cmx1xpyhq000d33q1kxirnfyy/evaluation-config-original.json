@@ -1,0 +1,149 @@
+{
+  "evaluationKey": "track-a-txt",
+  "evaluationPublicId": "cmx1xpyhq000d33q1kxirnfyy",
+  "track": "A",
+  "status": "PENDING",
+  "submittedRequest": {
+    "experimentPublicIds": [
+      "cmx1xnwrt000133q11ajfvd7a",
+      "cmx1xnwta000533q1k2n5hi59",
+      "cmx1xnwuq000933q1w6wxz6ll"
+    ],
+    "methods": [
+      "BASELINE",
+      "REED_SOLOMON"
+    ],
+    "channelTypes": [
+      "SUBSTITUTION"
+    ],
+    "errorRatesPercent": [
+      0,
+      0.25,
+      1,
+      5
+    ],
+    "trialCount": 30,
+    "seed": 20261129,
+    "options": {
+      "reedSolomonParityLength": 16,
+      "fountainSymbolSize": 64,
+      "fountainOverhead": 1.5,
+      "caarMinimumOverhead": 0.1,
+      "caarMaximumOverhead": 5,
+      "caarSafetyFactor": 1.5
+    },
+    "constraints": {
+      "minGcPercent": 40,
+      "maxGcPercent": 60,
+      "maxHomopolymerLength": 3
+    }
+  },
+  "normalizedConfiguration": {
+    "methods": [
+      "BASELINE",
+      "REED_SOLOMON"
+    ],
+    "options": {
+      "caarSafetyFactor": 1.5,
+      "fountainOverhead": 1.5,
+      "fountainSymbolSize": 64,
+      "caarMaximumOverhead": 5,
+      "caarMinimumOverhead": 0.1,
+      "reedSolomonParityLength": 16
+    },
+    "conditions": [
+      {
+        "label": "substitution 0%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:0",
+        "requestedRate": 0,
+        "requestedRatePercent": 0
+      },
+      {
+        "label": "substitution 0.25%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:0.25",
+        "requestedRate": 0.0025,
+        "requestedRatePercent": 0.25
+      },
+      {
+        "label": "substitution 1%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:1",
+        "requestedRate": 0.01,
+        "requestedRatePercent": 1
+      },
+      {
+        "label": "substitution 5%",
+        "channelType": "SUBSTITUTION",
+        "conditionKey": "SUBSTITUTION:5",
+        "requestedRate": 0.05,
+        "requestedRatePercent": 5
+      }
+    ],
+    "masterSeed": 20261129,
+    "trialCount": 30,
+    "constraints": {
+      "maxGcPercent": 60,
+      "minGcPercent": 40,
+      "maxHomopolymerLength": 3
+    },
+    "experimentPublicIds": [
+      "cmx1xnwrt000133q11ajfvd7a",
+      "cmx1xnwta000533q1k2n5hi59",
+      "cmx1xnwuq000933q1w6wxz6ll"
+    ]
+  },
+  "workload": {
+    "methodCount": 2,
+    "datasetCount": 3,
+    "conditionCount": 4,
+    "plannedTrialCount": 720,
+    "trialsPerCondition": 30,
+    "maximumInputMiBRead": 26.015625,
+    "maximumInputBytesRead": 27279360,
+    "unsupportedTrialCount": 0
+  },
+  "expected": {
+    "plannedTrialCount": 720,
+    "unsupportedTrialCount": 0,
+    "datasetCount": 3,
+    "methodCount": 2,
+    "conditionCount": 4,
+    "trialsPerCondition": 30
+  },
+  "datasets": [
+    {
+      "path": "txt-1k.txt",
+      "format": "TXT",
+      "sizeBytes": 1024,
+      "sha256": "636c6af19ce7b59b468dbe30c14656dece1c7c7739727e7d2aa5b936f55fcdef",
+      "experimentPublicId": "cmx1xnwrt000133q11ajfvd7a",
+      "status": "PENDING",
+      "fixtureCopy": "fixtures/txt-1k.txt"
+    },
+    {
+      "path": "txt-10k.txt",
+      "format": "TXT",
+      "sizeBytes": 10240,
+      "sha256": "7905c6bc91973ed570b7869c6cbbc6f5b6fb8640421b7d362f23bc5472ae7e32",
+      "experimentPublicId": "cmx1xnwta000533q1k2n5hi59",
+      "status": "PENDING",
+      "fixtureCopy": "fixtures/txt-10k.txt"
+    },
+    {
+      "path": "txt-100k.txt",
+      "format": "TXT",
+      "sizeBytes": 102400,
+      "sha256": "2b26e1a31f824343bf2085a139caf0119e339e09c93d31e53e942cf4316579ab",
+      "experimentPublicId": "cmx1xnwuq000933q1w6wxz6ll",
+      "status": "PENDING",
+      "fixtureCopy": "fixtures/txt-100k.txt"
+    }
+  ],
+  "seedStrategy": {
+    "masterSeed": 20261129,
+    "channelSeeds": "deterministic and paired across methods for the same dataset hash, condition, and trial index",
+    "algorithmSeeds": "distinct deterministic per method/trial; preserved in raw trial exports"
+  }
+}

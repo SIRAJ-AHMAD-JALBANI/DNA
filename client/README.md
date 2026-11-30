@@ -36,8 +36,8 @@ The existing CMS includes educational articles and videos, comments, newsletter 
 ### Algorithms and interpretation
 
 - **Reed–Solomon:** GF(256), primitive polynomial `0x11d`, codeword length at most 255 byte symbols. Each byte is mapped to four nucleotides, and substitution events are applied per base before reassembly into byte symbols. It corrects unknown symbol errors up to half the parity length, or known erasures up to the parity length. Mixed errors and erasures are not supported. Insertions/deletions and synchronization loss are not corrected.
-- **LT-like fountain:** XOR source symbols with robust-soliton degree selection and a peeling decoder. The current channel tests whole encoded-symbol dropout; it does not correct nucleotide substitutions, insertions, or deletions.
-- **CAAR:** proposed experimental adaptive-redundancy strategy. It estimates configured channel reliability and selects bounded overhead using `minimum + safetyFactor × q/(1−q)`, clamped to configured minimum/maximum. It is run against a fixed-overhead baseline with the same configured channel and seed. This is a proposal, not an experimentally established improvement.
+- **LT-like fountain:** XOR source symbols with robust-soliton degree selection. Decoding first uses peeling, then applies bounded sparse GF(2) elimination to a stalled residual system. Elimination includes each row's XOR payload; a full coefficient rank alone is not treated as recovery. Successful output is SHA-256 verified. Outcomes distinguish peeling/elimination recovery, established rank deficiency, inconsistent equations, unresolved state, and resource limits. A `RANK_DEFICIENT` result is reported only after elimination completes; `RESOURCE_LIMIT_EXCEEDED` does not imply a rank result. The fallback is capped at 256 residual variables, 512 residual equations, 32,768 coefficient entries, 16,384 row XORs, and an estimated 4 MiB of additional elimination workspace (including at most 2 MiB of residual equation payloads, excluding input/peeling state and the returned file buffer). The work is synchronously bounded by deterministic operation and symbol-size limits; there is no hard wall-clock timeout. A 10 MiB input can represent up to 10,485,760 source symbols at the minimum 1-byte symbol size, so large residuals may return a resource limit rather than invoke elimination. The channel tests whole encoded-symbol dropout only; nucleotide substitutions, insertions, and deletions are not corrected.
+- **CAAR:** proposed experimental adaptive-redundancy strategy. It estimates configured channel reliability and selects bounded overhead using `minimum + safetyFactor × q/(1−q)`, clamped to configured minimum/maximum. This rule does not account for source-symbol count or whether the generated equation graph is decodable; at zero estimated dropout it selects the configured minimum. It is run against a fixed-overhead baseline with the same configured channel and seed. This is a proposal, not an experimentally established improvement.
 - **Sequence previews:** show representative encoded DNA strands before/after the modeled channel and, for Reed–Solomon, the corrected codeword. These are illustrative samples, not a sequencing trace.
 
 ### Metrics
@@ -91,7 +91,7 @@ Memory metrics are process-wide heap-used and RSS deltas sampled before/after a 
 | 5. Error simulation | Complete | Seeded substitution/insertion/deletion/dropout simulation, persisted runs/corrupted chunks, owner checks, comparisons, and tests. |
 | 6. Research worker and job execution | Implemented and integration-tested | Database-backed run queue and separate Node.js worker; automated integration test starts a separate worker process and observes a queued run complete. Stale-job recovery and production resource controls remain. |
 | 7. Reed–Solomon | Implemented and tested | GF(256) encoder/decoder and bounded correction; no mixed unknown-error/erasure or indel correction. |
-| 8. LT-like fountain coding | Implemented and tested | Robust-soliton degree selection and peeling decoder for XOR symbols; dropout channel only. |
+| 8. LT-like fountain coding | Implemented and tested | Robust-soliton XOR symbols; peeling-first bounded hybrid decoder with payload-aware GF(2) elimination and SHA-256 verification; dropout channel only. |
 | 9. CAAR prototype | Implemented and tested | Proposed adaptive redundancy formula and fixed-baseline comparison; no superiority claim. |
 | 10. Statistical evaluation framework | Implemented and integration-tested | Reusable deterministic engine, additive evaluation/trial persistence, paired seeds, worker processing, owner-checked APIs/CSV/JSON exports, Wilson/t intervals, workload limits, and dashboard summaries. Scientific claims require external controlled evidence. |
 | 11. Evaluation hardening and documentation | In progress | Statistical-trial stale recovery, bounded retries, reproducibility exports, and memory-metric semantics are implemented. General algorithm-run stale recovery and production resource controls remain. |
@@ -143,7 +143,7 @@ npx prisma migrate deploy
 
 ## Latest verification
 
-- Server suite: **62 tests passed**.
+- Server suite: **73 tests passed**, including hybrid decoder limits, saved CAAR seeds, prior Fountain failure seeds, and 1/10/100 KiB dropout cases.
 - Frontend production build: **passed**.
 - Frontend lint: **passed with two remaining React effect warnings** in `VideoManager.jsx` and `CommunityManager.jsx`; `ResearchPage.jsx` has no such warning.
 - Prisma schema validation: **passed**; all 9 migrations were applied and the database reported up to date.

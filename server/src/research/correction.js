@@ -12,6 +12,8 @@ const { verifyRecovery } = require('./integrity');
 const { selectAdaptiveRedundancy } = require('./caar');
 const { mapping, reverseMapping } = require('./dna');
 
+const MAX_PERSISTED_UNRESOLVED_SYMBOL_INDICES = 128;
+
 function elapsedMs(startedAt) {
   return Number(process.hrtime.bigint() - startedAt) / 1e6;
 }
@@ -48,6 +50,29 @@ function dnaToBuffer(sequence) {
     output[byteIndex] = value;
   }
   return output;
+}
+
+function buildFountainDecoderDiagnostics(statistics) {
+  const unresolvedIndices = statistics.unresolvedSymbolIndices ?? [];
+  return {
+    sourceSymbolCount: statistics.sourceSymbolCount ?? null,
+    encodedSymbolCount: statistics.encodedSymbolCount ?? null,
+    receivedSymbolCount: statistics.availableSymbolCount ?? null,
+    recoveredSourceSymbolCount: statistics.recoveredSymbolCount ?? null,
+    unresolvedSourceSymbolCount: statistics.unresolvedSymbolCount ?? unresolvedIndices.length,
+    unresolvedSourceSymbolIndices: unresolvedIndices.slice(0, MAX_PERSISTED_UNRESOLVED_SYMBOL_INDICES),
+    unresolvedSourceSymbolIndicesTruncated:
+      statistics.unresolvedSymbolIndicesTruncated ??
+      unresolvedIndices.length > MAX_PERSISTED_UNRESOLVED_SYMBOL_INDICES,
+    decoderStatus: statistics.decoderStatus ?? null,
+    decoderRank: statistics.decoderRank ?? null,
+    residualVariableCount: statistics.residualVariableCount ?? null,
+    residualEquationCount: statistics.residualEquationCount ?? null,
+    eliminationOperationCount: statistics.eliminationOperationCount ?? null,
+    eliminationMemoryBytes: statistics.eliminationMemoryBytes ?? null,
+    decoderCompleted: statistics.decoderCompleted ?? null,
+    peelingDecoderCompleted: statistics.peelingDecoderCompleted ?? null,
+  };
 }
 
 function reportEncodedSequences(values, toSequence, label, options) {
@@ -271,16 +296,19 @@ function runFountainExperiment(original, options = {}) {
   const decoded = decodeLT(dropout.availableSymbols, encoded.metadata);
   const decodingTimeMs = elapsedMs(decodingStartedAt);
   const verification = decoded.success ? verifyRecovery(original, decoded.buffer) : null;
+  const reasonCode = verification?.success
+    ? 'HASH_VERIFIED'
+    : (decoded.success ? 'HASH_MISMATCH' : decoded.decoderStatus);
 
   return {
     algorithmName: 'LT_FOUNTAIN_PEELING',
     success: Boolean(verification?.success),
-    reasonCode: verification?.success
-      ? 'HASH_VERIFIED'
-      : (decoded.success ? 'HASH_MISMATCH' : 'INSUFFICIENT_SYMBOLS'),
+    reasonCode,
     reasonMessage: verification?.success
-      ? 'LT-like peeling decoder recovered the file and SHA-256 matches the original.'
-      : 'Available fountain symbols were insufficient for a verified recovery.',
+      ? 'LT-like hybrid decoder recovered the file and SHA-256 matches the original.'
+      : (decoded.success
+        ? 'The reconstructed fountain payload did not match the original SHA-256.'
+        : `Fountain decoding stopped with ${decoded.decoderStatus}.`),
     recoveredBuffer: verification?.success ? decoded.buffer : null,
     verification,
     configuration: { symbolSize, overhead, dropoutRate, seed, channelSeed },
@@ -298,7 +326,37 @@ function runFountainExperiment(original, options = {}) {
       availableSymbolCount: dropout.availableSymbols.length,
       droppedSymbolCount: dropout.droppedSymbolCount,
       recoveredSymbolCount: decoded.recoveredSymbolCount,
-      unresolvedSymbolIndices: decoded.unresolvedSymbolIndices,
+      unresolvedSymbolCount: decoded.unresolvedSymbolCount,
+      unresolvedSymbolIndices: decoded.unresolvedSymbolIndices.slice(
+        0,
+        MAX_PERSISTED_UNRESOLVED_SYMBOL_INDICES,
+      ),
+      unresolvedSymbolIndicesTruncated: decoded.unresolvedSymbolIndicesTruncated,
+      decoderStatus: decoded.decoderStatus,
+      decoderRank: decoded.rank,
+      residualVariableCount: decoded.residualVariableCount,
+      residualEquationCount: decoded.residualEquationCount,
+      eliminationOperationCount: decoded.eliminationOperationCount,
+      eliminationMemoryBytes: decoded.eliminationMemoryBytes,
+      decoderCompleted: decoded.success,
+      peelingDecoderCompleted: decoded.peelingCompleted,
+      decoderDiagnostics: buildFountainDecoderDiagnostics({
+        sourceSymbolCount: encoded.metadata.sourceSymbolCount,
+        encodedSymbolCount: encoded.symbols.length,
+        availableSymbolCount: dropout.availableSymbols.length,
+        recoveredSymbolCount: decoded.recoveredSymbolCount,
+        unresolvedSymbolCount: decoded.unresolvedSymbolCount,
+        unresolvedSymbolIndices: decoded.unresolvedSymbolIndices,
+        unresolvedSymbolIndicesTruncated: decoded.unresolvedSymbolIndicesTruncated,
+        decoderStatus: decoded.decoderStatus,
+        decoderRank: decoded.rank,
+        residualVariableCount: decoded.residualVariableCount,
+        residualEquationCount: decoded.residualEquationCount,
+        eliminationOperationCount: decoded.eliminationOperationCount,
+        eliminationMemoryBytes: decoded.eliminationMemoryBytes,
+        decoderCompleted: decoded.success,
+        peelingDecoderCompleted: decoded.peelingCompleted,
+      }),
       inputSymbolCount: encoded.metadata.sourceSymbolCount,
       bitErrorRate: encodedByteLength === 0
         ? 0
@@ -364,6 +422,13 @@ function runCaarComparison(original, options = {}) {
       ...adaptive.statistics,
       adaptiveRun: {
         success: adaptive.success,
+        recoveredSha256: adaptive.success
+          ? adaptive.verification?.recoveredSha256 ?? null
+          : null,
+        decodeCompletion: adaptive.statistics.decoderCompleted,
+        peelingDecoderCompleted: adaptive.statistics.peelingDecoderCompleted,
+        decoderStatus: adaptive.statistics.decoderStatus,
+        decoderDiagnostics: adaptive.statistics.decoderDiagnostics,
         encodedByteLength: adaptive.encodedByteLength,
         encodedNucleotideCount: adaptive.encodedNucleotideCount,
         encodedSymbolCount: adaptive.statistics.encodedSymbolCount,
@@ -374,6 +439,13 @@ function runCaarComparison(original, options = {}) {
       },
       fixedBaselineRun: {
         success: fixed.success,
+        recoveredSha256: fixed.success
+          ? fixed.verification?.recoveredSha256 ?? null
+          : null,
+        decodeCompletion: fixed.statistics.decoderCompleted,
+        peelingDecoderCompleted: fixed.statistics.peelingDecoderCompleted,
+        decoderStatus: fixed.statistics.decoderStatus,
+        decoderDiagnostics: fixed.statistics.decoderDiagnostics,
         encodedByteLength: fixed.encodedByteLength,
         encodedNucleotideCount: fixed.encodedNucleotideCount,
         encodedSymbolCount: fixed.statistics.encodedSymbolCount,

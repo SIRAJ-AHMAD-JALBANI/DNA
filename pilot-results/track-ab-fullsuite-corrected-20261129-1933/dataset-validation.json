@@ -1,0 +1,179 @@
+{
+  "localChecksPassed": true,
+  "contentQualityReview": "PASS",
+  "applicationUploadValidator": "PASS",
+  "datasets": [
+    {
+      "path": "txt-1k.txt",
+      "format": "TXT",
+      "targetSizeBytes": 1024,
+      "sizeBytes": 1070,
+      "sizeDeviationPercent": 4.492,
+      "sha256": "9a6993fbea0bd826b701eaf4e84e03b98e74624ed6945a8584e35c9da0ec7f49",
+      "utf8Valid": true,
+      "contentDiversity": {
+        "paragraphCount": 6,
+        "uniqueParagraphCount": 6,
+        "maxLineChars": 209
+      },
+      "longOpaqueFillerUsed": false,
+      "within10MiB": true,
+      "applicationValidator": "PASS",
+      "detectedMimeType": "text/plain",
+      "uploadedThroughAuthenticatedApi": true,
+      "experimentPublicId": "cmx1xzz8s0001pu209wowwmrj",
+      "uploadedName": "corrected-v2-txt-1k.txt",
+      "apiSizeBytes": 1070,
+      "apiSha256": "9a6993fbea0bd826b701eaf4e84e03b98e74624ed6945a8584e35c9da0ec7f49"
+    },
+    {
+      "path": "csv-1k.csv",
+      "format": "CSV",
+      "targetSizeBytes": 1024,
+      "sizeBytes": 1079,
+      "sizeDeviationPercent": 5.371,
+      "sha256": "aa721f0261a44c227c0d2b91c9b0502e653b501bb5704e4a4cc32ffab0945ddb",
+      "utf8Valid": true,
+      "contentDiversity": {
+        "header": [
+          "record_id",
+          "collection_date",
+          "site",
+          "sample_type",
+          "measurement",
+          "unit",
+          "observer_note"
+        ],
+        "dataRowCount": 8,
+        "uniqueRows": 8,
+        "distinctSites": 5,
+        "distinctSampleTypes": 5,
+        "distinctNotes": 8
+      },
+      "longOpaqueFillerUsed": false,
+      "within10MiB": true,
+      "applicationValidator": "PASS",
+      "detectedMimeType": "text/csv",
+      "uploadedThroughAuthenticatedApi": true,
+      "experimentPublicId": "cmx1xzz9y0003pu202u4bzx9n",
+      "uploadedName": "corrected-v2-csv-1k.csv",
+      "apiSizeBytes": 1079,
+      "apiSha256": "aa721f0261a44c227c0d2b91c9b0502e653b501bb5704e4a4cc32ffab0945ddb"
+    },
+    {
+      "path": "txt-10k.txt",
+      "format": "TXT",
+      "targetSizeBytes": 10240,
+      "sizeBytes": 10290,
+      "sizeDeviationPercent": 0.488,
+      "sha256": "090425fa4090165ead48e8b554d6c39d839892775c4a200cccf3ba074f2be57a",
+      "utf8Valid": true,
+      "contentDiversity": {
+        "paragraphCount": 53,
+        "uniqueParagraphCount": 53,
+        "maxLineChars": 206
+      },
+      "longOpaqueFillerUsed": false,
+      "within10MiB": true,
+      "applicationValidator": "PASS",
+      "detectedMimeType": "text/plain",
+      "uploadedThroughAuthenticatedApi": true,
+      "experimentPublicId": "cmx1xzzao0005pu20lcss9mkl",
+      "uploadedName": "corrected-v2-txt-10k.txt",
+      "apiSizeBytes": 10290,
+      "apiSha256": "090425fa4090165ead48e8b554d6c39d839892775c4a200cccf3ba074f2be57a"
+    },
+    {
+      "path": "csv-10k.csv",
+      "format": "CSV",
+      "targetSizeBytes": 10240,
+      "sizeBytes": 10298,
+      "sizeDeviationPercent": 0.566,
+      "sha256": "69e9681cf826fb6ce9b9c32039f8a7b6852a20b6f70c26bab687ee3b04832b4c",
+      "utf8Valid": true,
+      "contentDiversity": {
+        "header": [
+          "record_id",
+          "collection_date",
+          "site",
+          "sample_type",
+          "measurement",
+          "unit",
+          "observer_note"
+        ],
+        "dataRowCount": 82,
+        "uniqueRows": 82,
+        "distinctSites": 8,
+        "distinctSampleTypes": 8,
+        "distinctNotes": 45
+      },
+      "longOpaqueFillerUsed": false,
+      "within10MiB": true,
+      "applicationValidator": "PASS",
+      "detectedMimeType": "text/csv",
+      "uploadedThroughAuthenticatedApi": true,
+      "experimentPublicId": "cmx1xzzbd0007pu20o9933nfk",
+      "uploadedName": "corrected-v2-csv-10k.csv",
+      "apiSizeBytes": 10298,
+      "apiSha256": "69e9681cf826fb6ce9b9c32039f8a7b6852a20b6f70c26bab687ee3b04832b4c"
+    },
+    {
+      "path": "txt-100k.txt",
+      "format": "TXT",
+      "targetSizeBytes": 102400,
+      "sizeBytes": 102486,
+      "sizeDeviationPercent": 0.084,
+      "sha256": "c8a0065957825ddd6b549ffd01558e6d57bcf0b7be95a195fe9b864ce4c18d1d",
+      "utf8Valid": true,
+      "contentDiversity": {
+        "paragraphCount": 521,
+        "uniqueParagraphCount": 521,
+        "maxLineChars": 212
+      },
+      "longOpaqueFillerUsed": false,
+      "within10MiB": true,
+      "applicationValidator": "PASS",
+      "detectedMimeType": "text/plain",
+      "uploadedThroughAuthenticatedApi": true,
+      "experimentPublicId": "cmx1xzzcd0009pu20kfyo4xmz",
+      "uploadedName": "corrected-v2-txt-100k.txt",
+      "apiSizeBytes": 102486,
+      "apiSha256": "c8a0065957825ddd6b549ffd01558e6d57bcf0b7be95a195fe9b864ce4c18d1d"
+    },
+    {
+      "path": "csv-100k.csv",
+      "format": "CSV",
+      "targetSizeBytes": 102400,
+      "sizeBytes": 102491,
+      "sizeDeviationPercent": 0.089,
+      "sha256": "e6f6a07f3497b97f9630c13e3a3296b08c7e29d7b3fe71d0db0de48b6b4098ad",
+      "utf8Valid": true,
+      "contentDiversity": {
+        "header": [
+          "record_id",
+          "collection_date",
+          "site",
+          "sample_type",
+          "measurement",
+          "unit",
+          "observer_note"
+        ],
+        "dataRowCount": 819,
+        "uniqueRows": 819,
+        "distinctSites": 8,
+        "distinctSampleTypes": 8,
+        "distinctNotes": 64
+      },
+      "longOpaqueFillerUsed": false,
+      "within10MiB": true,
+      "applicationValidator": "PASS",
+      "detectedMimeType": "text/csv",
+      "uploadedThroughAuthenticatedApi": true,
+      "experimentPublicId": "cmx1xzzdd000bpu2080pmyebi",
+      "uploadedName": "corrected-v2-csv-100k.csv",
+      "apiSizeBytes": 102491,
+      "apiSha256": "e6f6a07f3497b97f9630c13e3a3296b08c7e29d7b3fe71d0db0de48b6b4098ad"
+    }
+  ],
+  "authenticatedApiUploadStatus": "COMPLETE"
+}

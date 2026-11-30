@@ -1,0 +1,16 @@
+{
+  "recordedAt": "2026-11-29T14:36:47.682Z",
+  "userDecision": "allow_execution_excluded",
+  "legacyEvaluations": [
+    {
+      "publicId": "cmx1xpyhq000d33q1kxirnfyy",
+      "plannedTrialCount": 720
+    },
+    {
+      "publicId": "cmx1xqtnl000f33q1o7t9k8m4",
+      "plannedTrialCount": 720
+    }
+  ],
+  "reason": "These two evaluations use the rejected fixture set. Normal worker globally claims oldest pending trials; user explicitly authorized execution while requiring separate reporting/exclusion from corrected pilot results.",
+  "workerWillProcessLegacyFirst": true
+}

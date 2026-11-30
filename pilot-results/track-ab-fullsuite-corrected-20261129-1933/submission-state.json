@@ -1,0 +1,645 @@
+{
+  "startedAt": "2026-11-29T14:37:05.495Z",
+  "evaluations": [
+    {
+      "key": "track-a-txt",
+      "status": "CREATED",
+      "estimatedAt": "2026-11-29T14:37:06.119Z",
+      "estimate": {
+        "configuration": {
+          "experimentPublicIds": [
+            "cmx1xzz8s0001pu209wowwmrj",
+            "cmx1xzzao0005pu20lcss9mkl",
+            "cmx1xzzcd0009pu20kfyo4xmz"
+          ],
+          "methods": [
+            "BASELINE",
+            "REED_SOLOMON"
+          ],
+          "conditions": [
+            {
+              "conditionKey": "SUBSTITUTION:0",
+              "channelType": "SUBSTITUTION",
+              "requestedRate": 0,
+              "requestedRatePercent": 0,
+              "label": "substitution 0%"
+            },
+            {
+              "conditionKey": "SUBSTITUTION:0.25",
+              "channelType": "SUBSTITUTION",
+              "requestedRate": 0.0025,
+              "requestedRatePercent": 0.25,
+              "label": "substitution 0.25%"
+            },
+            {
+              "conditionKey": "SUBSTITUTION:1",
+              "channelType": "SUBSTITUTION",
+              "requestedRate": 0.01,
+              "requestedRatePercent": 1,
+              "label": "substitution 1%"
+            },
+            {
+              "conditionKey": "SUBSTITUTION:5",
+              "channelType": "SUBSTITUTION",
+              "requestedRate": 0.05,
+              "requestedRatePercent": 5,
+              "label": "substitution 5%"
+            }
+          ],
+          "trialCount": 30,
+          "masterSeed": 20261129,
+          "options": {
+            "reedSolomonParityLength": 16,
+            "fountainSymbolSize": 64,
+            "fountainOverhead": 1.5,
+            "caarMinimumOverhead": 0.1,
+            "caarMaximumOverhead": 5,
+            "caarSafetyFactor": 1.5
+          },
+          "constraints": {
+            "minGcPercent": 40,
+            "maxGcPercent": 60,
+            "maxHomopolymerLength": 3
+          }
+        },
+        "workload": {
+          "datasetCount": 3,
+          "methodCount": 2,
+          "conditionCount": 4,
+          "trialsPerCondition": 30,
+          "plannedTrialCount": 720,
+          "unsupportedTrialCount": 0,
+          "maximumInputBytesRead": 27323040,
+          "maximumInputMiBRead": 26.057281494140625
+        }
+      },
+      "evaluationPublicId": "cmx1y0k3o000dpu205u857mt2",
+      "evaluationStatus": "PENDING",
+      "plannedTrialCount": 720,
+      "unsupportedCount": 0,
+      "persistedWorkload": {
+        "methodCount": 2,
+        "datasetCount": 3,
+        "conditionCount": 4,
+        "plannedTrialCount": 720,
+        "trialsPerCondition": 30,
+        "maximumInputMiBRead": 26.05728149414062,
+        "maximumInputBytesRead": 27323040,
+        "unsupportedTrialCount": 0
+      }
+    },
+    {
+      "key": "track-a-csv",
+      "status": "CREATED",
+      "estimatedAt": "2026-11-29T14:37:36.366Z",
+      "estimate": {
+        "configuration": {
+          "experimentPublicIds": [
+            "cmx1xzz9y0003pu202u4bzx9n",
+            "cmx1xzzbd0007pu20o9933nfk",
+            "cmx1xzzdd000bpu2080pmyebi"
+          ],
+          "methods": [
+            "BASELINE",
+            "REED_SOLOMON"
+          ],
+          "conditions": [
+            {
+              "conditionKey": "SUBSTITUTION:0",
+              "channelType": "SUBSTITUTION",
+              "requestedRate": 0,
+              "requestedRatePercent": 0,
+              "label": "substitution 0%"
+            },
+            {
+              "conditionKey": "SUBSTITUTION:0.25",
+              "channelType": "SUBSTITUTION",
+              "requestedRate": 0.0025,
+              "requestedRatePercent": 0.25,
+              "label": "substitution 0.25%"
+            },
+            {
+              "conditionKey": "SUBSTITUTION:1",
+              "channelType": "SUBSTITUTION",
+              "requestedRate": 0.01,
+              "requestedRatePercent": 1,
+              "label": "substitution 1%"
+            },
+            {
+              "conditionKey": "SUBSTITUTION:5",
+              "channelType": "SUBSTITUTION",
+              "requestedRate": 0.05,
+              "requestedRatePercent": 5,
+              "label": "substitution 5%"
+            }
+          ],
+          "trialCount": 30,
+          "masterSeed": 20261129,
+          "options": {
+            "reedSolomonParityLength": 16,
+            "fountainSymbolSize": 64,
+            "fountainOverhead": 1.5,
+            "caarMinimumOverhead": 0.1,
+            "caarMaximumOverhead": 5,
+            "caarSafetyFactor": 1.5
+          },
+          "constraints": {
+            "minGcPercent": 40,
+            "maxGcPercent": 60,
+            "maxHomopolymerLength": 3
+          }
+        },
+        "workload": {
+          "datasetCount": 3,
+          "methodCount": 2,
+          "conditionCount": 4,
+          "trialsPerCondition": 30,
+          "plannedTrialCount": 720,
+          "unsupportedTrialCount": 0,
+          "maximumInputBytesRead": 27328320,
+          "maximumInputMiBRead": 26.06231689453125
+        }
+      },
+      "createdAt": "2026-11-29T14:37:36.778Z",
+      "evaluationPublicId": "cmx1y17de000fpu20mvlmff6y",
+      "evaluationStatus": "PENDING",
+      "plannedTrialCount": 720,
+      "unsupportedCount": 0
+    },
+    {
+      "key": "track-b-txt-1k",
+      "status": "CREATED",
+      "estimatedAt": "2026-11-29T14:37:36.795Z",
+      "estimate": {
+        "configuration": {
+          "experimentPublicIds": [
+            "cmx1xzz8s0001pu209wowwmrj"
+          ],
+          "methods": [
+            "BASELINE",
+            "FOUNTAIN",
+            "CAAR"
+          ],
+          "conditions": [
+            {
+              "conditionKey": "DROPOUT:0",
+              "channelType": "DROPOUT",
+              "requestedRate": 0,
+              "requestedRatePercent": 0,
+              "label": "dropout 0%"
+            },
+            {
+              "conditionKey": "DROPOUT:5",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.05,
+              "requestedRatePercent": 5,
+              "label": "dropout 5%"
+            },
+            {
+              "conditionKey": "DROPOUT:20",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.2,
+              "requestedRatePercent": 20,
+              "label": "dropout 20%"
+            },
+            {
+              "conditionKey": "DROPOUT:50",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.5,
+              "requestedRatePercent": 50,
+              "label": "dropout 50%"
+            }
+          ],
+          "trialCount": 30,
+          "masterSeed": 20261129,
+          "options": {
+            "reedSolomonParityLength": 16,
+            "fountainSymbolSize": 64,
+            "fountainOverhead": 1.5,
+            "caarMinimumOverhead": 0.1,
+            "caarMaximumOverhead": 5,
+            "caarSafetyFactor": 1.5
+          },
+          "constraints": {
+            "minGcPercent": 40,
+            "maxGcPercent": 60,
+            "maxHomopolymerLength": 3
+          }
+        },
+        "workload": {
+          "datasetCount": 1,
+          "methodCount": 3,
+          "conditionCount": 4,
+          "trialsPerCondition": 30,
+          "plannedTrialCount": 360,
+          "unsupportedTrialCount": 0,
+          "maximumInputBytesRead": 385200,
+          "maximumInputMiBRead": 0.3673553466796875
+        }
+      },
+      "createdAt": "2026-11-29T14:54:01.525Z",
+      "evaluationPublicId": "cmx1ymbb7000hpu20lhtwgbj0",
+      "evaluationStatus": "PENDING",
+      "plannedTrialCount": 360,
+      "unsupportedCount": 0
+    },
+    {
+      "key": "track-b-csv-1k",
+      "status": "CREATED",
+      "estimatedAt": "2026-11-29T14:54:01.542Z",
+      "estimate": {
+        "configuration": {
+          "experimentPublicIds": [
+            "cmx1xzz9y0003pu202u4bzx9n"
+          ],
+          "methods": [
+            "BASELINE",
+            "FOUNTAIN",
+            "CAAR"
+          ],
+          "conditions": [
+            {
+              "conditionKey": "DROPOUT:0",
+              "channelType": "DROPOUT",
+              "requestedRate": 0,
+              "requestedRatePercent": 0,
+              "label": "dropout 0%"
+            },
+            {
+              "conditionKey": "DROPOUT:5",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.05,
+              "requestedRatePercent": 5,
+              "label": "dropout 5%"
+            },
+            {
+              "conditionKey": "DROPOUT:20",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.2,
+              "requestedRatePercent": 20,
+              "label": "dropout 20%"
+            },
+            {
+              "conditionKey": "DROPOUT:50",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.5,
+              "requestedRatePercent": 50,
+              "label": "dropout 50%"
+            }
+          ],
+          "trialCount": 30,
+          "masterSeed": 20261129,
+          "options": {
+            "reedSolomonParityLength": 16,
+            "fountainSymbolSize": 64,
+            "fountainOverhead": 1.5,
+            "caarMinimumOverhead": 0.1,
+            "caarMaximumOverhead": 5,
+            "caarSafetyFactor": 1.5
+          },
+          "constraints": {
+            "minGcPercent": 40,
+            "maxGcPercent": 60,
+            "maxHomopolymerLength": 3
+          }
+        },
+        "workload": {
+          "datasetCount": 1,
+          "methodCount": 3,
+          "conditionCount": 4,
+          "trialsPerCondition": 30,
+          "plannedTrialCount": 360,
+          "unsupportedTrialCount": 0,
+          "maximumInputBytesRead": 388440,
+          "maximumInputMiBRead": 0.37044525146484375
+        }
+      },
+      "createdAt": "2026-11-29T14:54:01.749Z",
+      "evaluationPublicId": "cmx1ymbhg000jpu205zis66f1",
+      "evaluationStatus": "PENDING",
+      "plannedTrialCount": 360,
+      "unsupportedCount": 0
+    },
+    {
+      "key": "track-b-txt-10k",
+      "status": "CREATED",
+      "estimatedAt": "2026-11-29T14:54:01.766Z",
+      "estimate": {
+        "configuration": {
+          "experimentPublicIds": [
+            "cmx1xzzao0005pu20lcss9mkl"
+          ],
+          "methods": [
+            "BASELINE",
+            "FOUNTAIN",
+            "CAAR"
+          ],
+          "conditions": [
+            {
+              "conditionKey": "DROPOUT:0",
+              "channelType": "DROPOUT",
+              "requestedRate": 0,
+              "requestedRatePercent": 0,
+              "label": "dropout 0%"
+            },
+            {
+              "conditionKey": "DROPOUT:5",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.05,
+              "requestedRatePercent": 5,
+              "label": "dropout 5%"
+            },
+            {
+              "conditionKey": "DROPOUT:20",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.2,
+              "requestedRatePercent": 20,
+              "label": "dropout 20%"
+            },
+            {
+              "conditionKey": "DROPOUT:50",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.5,
+              "requestedRatePercent": 50,
+              "label": "dropout 50%"
+            }
+          ],
+          "trialCount": 30,
+          "masterSeed": 20261129,
+          "options": {
+            "reedSolomonParityLength": 16,
+            "fountainSymbolSize": 64,
+            "fountainOverhead": 1.5,
+            "caarMinimumOverhead": 0.1,
+            "caarMaximumOverhead": 5,
+            "caarSafetyFactor": 1.5
+          },
+          "constraints": {
+            "minGcPercent": 40,
+            "maxGcPercent": 60,
+            "maxHomopolymerLength": 3
+          }
+        },
+        "workload": {
+          "datasetCount": 1,
+          "methodCount": 3,
+          "conditionCount": 4,
+          "trialsPerCondition": 30,
+          "plannedTrialCount": 360,
+          "unsupportedTrialCount": 0,
+          "maximumInputBytesRead": 3704400,
+          "maximumInputMiBRead": 3.5327911376953125
+        }
+      },
+      "createdAt": "2026-11-29T14:54:01.947Z",
+      "evaluationPublicId": "cmx1ymbn1000lpu20839poyby",
+      "evaluationStatus": "PENDING",
+      "plannedTrialCount": 360,
+      "unsupportedCount": 0
+    },
+    {
+      "key": "track-b-csv-10k",
+      "status": "PENDING"
+    },
+    {
+      "key": "track-b-txt-100k",
+      "status": "PENDING"
+    },
+    {
+      "key": "track-b-csv-100k",
+      "status": "PENDING"
+    },
+    {
+      "key": "track-b-csv-10k",
+      "status": "CREATED",
+      "estimatedAt": "2026-11-29T15:10:17.064Z",
+      "estimate": {
+        "configuration": {
+          "experimentPublicIds": [
+            "cmx1xzzbd0007pu20o9933nfk"
+          ],
+          "methods": [
+            "BASELINE",
+            "FOUNTAIN",
+            "CAAR"
+          ],
+          "conditions": [
+            {
+              "conditionKey": "DROPOUT:0",
+              "channelType": "DROPOUT",
+              "requestedRate": 0,
+              "requestedRatePercent": 0,
+              "label": "dropout 0%"
+            },
+            {
+              "conditionKey": "DROPOUT:5",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.05,
+              "requestedRatePercent": 5,
+              "label": "dropout 5%"
+            },
+            {
+              "conditionKey": "DROPOUT:20",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.2,
+              "requestedRatePercent": 20,
+              "label": "dropout 20%"
+            },
+            {
+              "conditionKey": "DROPOUT:50",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.5,
+              "requestedRatePercent": 50,
+              "label": "dropout 50%"
+            }
+          ],
+          "trialCount": 30,
+          "masterSeed": 20261129,
+          "options": {
+            "reedSolomonParityLength": 16,
+            "fountainSymbolSize": 64,
+            "fountainOverhead": 1.5,
+            "caarMinimumOverhead": 0.1,
+            "caarMaximumOverhead": 5,
+            "caarSafetyFactor": 1.5
+          },
+          "constraints": {
+            "minGcPercent": 40,
+            "maxGcPercent": 60,
+            "maxHomopolymerLength": 3
+          }
+        },
+        "workload": {
+          "datasetCount": 1,
+          "methodCount": 3,
+          "conditionCount": 4,
+          "trialsPerCondition": 30,
+          "plannedTrialCount": 360,
+          "unsupportedTrialCount": 0,
+          "maximumInputBytesRead": 3707280,
+          "maximumInputMiBRead": 3.5355377197265625
+        }
+      },
+      "createdAt": "2026-11-29T15:10:17.240Z",
+      "evaluationPublicId": "cmx1z786k000npu20t7d3rqob",
+      "evaluationStatus": "PENDING",
+      "plannedTrialCount": 360,
+      "unsupportedCount": 0
+    },
+    {
+      "key": "track-b-txt-100k",
+      "status": "CREATED",
+      "estimatedAt": "2026-11-29T15:10:17.249Z",
+      "estimate": {
+        "configuration": {
+          "experimentPublicIds": [
+            "cmx1xzzcd0009pu20kfyo4xmz"
+          ],
+          "methods": [
+            "BASELINE",
+            "FOUNTAIN",
+            "CAAR"
+          ],
+          "conditions": [
+            {
+              "conditionKey": "DROPOUT:0",
+              "channelType": "DROPOUT",
+              "requestedRate": 0,
+              "requestedRatePercent": 0,
+              "label": "dropout 0%"
+            },
+            {
+              "conditionKey": "DROPOUT:5",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.05,
+              "requestedRatePercent": 5,
+              "label": "dropout 5%"
+            },
+            {
+              "conditionKey": "DROPOUT:20",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.2,
+              "requestedRatePercent": 20,
+              "label": "dropout 20%"
+            },
+            {
+              "conditionKey": "DROPOUT:50",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.5,
+              "requestedRatePercent": 50,
+              "label": "dropout 50%"
+            }
+          ],
+          "trialCount": 30,
+          "masterSeed": 20261129,
+          "options": {
+            "reedSolomonParityLength": 16,
+            "fountainSymbolSize": 64,
+            "fountainOverhead": 1.5,
+            "caarMinimumOverhead": 0.1,
+            "caarMaximumOverhead": 5,
+            "caarSafetyFactor": 1.5
+          },
+          "constraints": {
+            "minGcPercent": 40,
+            "maxGcPercent": 60,
+            "maxHomopolymerLength": 3
+          }
+        },
+        "workload": {
+          "datasetCount": 1,
+          "methodCount": 3,
+          "conditionCount": 4,
+          "trialsPerCondition": 30,
+          "plannedTrialCount": 360,
+          "unsupportedTrialCount": 0,
+          "maximumInputBytesRead": 36894960,
+          "maximumInputMiBRead": 35.18577575683594
+        }
+      },
+      "createdAt": "2026-11-29T15:10:17.421Z",
+      "evaluationPublicId": "cmx1z78bn000ppu20qt4a32vt",
+      "evaluationStatus": "PENDING",
+      "plannedTrialCount": 360,
+      "unsupportedCount": 0
+    },
+    {
+      "key": "track-b-csv-100k",
+      "status": "CREATED",
+      "estimatedAt": "2026-11-30T05:33:52.691Z",
+      "estimate": {
+        "configuration": {
+          "experimentPublicIds": [
+            "cmx1xzzdd000bpu2080pmyebi"
+          ],
+          "methods": [
+            "BASELINE",
+            "FOUNTAIN",
+            "CAAR"
+          ],
+          "conditions": [
+            {
+              "conditionKey": "DROPOUT:0",
+              "channelType": "DROPOUT",
+              "requestedRate": 0,
+              "requestedRatePercent": 0,
+              "label": "dropout 0%"
+            },
+            {
+              "conditionKey": "DROPOUT:5",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.05,
+              "requestedRatePercent": 5,
+              "label": "dropout 5%"
+            },
+            {
+              "conditionKey": "DROPOUT:20",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.2,
+              "requestedRatePercent": 20,
+              "label": "dropout 20%"
+            },
+            {
+              "conditionKey": "DROPOUT:50",
+              "channelType": "DROPOUT",
+              "requestedRate": 0.5,
+              "requestedRatePercent": 50,
+              "label": "dropout 50%"
+            }
+          ],
+          "trialCount": 30,
+          "masterSeed": 20261129,
+          "options": {
+            "reedSolomonParityLength": 16,
+            "fountainSymbolSize": 64,
+            "fountainOverhead": 1.5,
+            "caarMinimumOverhead": 0.1,
+            "caarMaximumOverhead": 5,
+            "caarSafetyFactor": 1.5
+          },
+          "constraints": {
+            "minGcPercent": 40,
+            "maxGcPercent": 60,
+            "maxHomopolymerLength": 3
+          }
+        },
+        "workload": {
+          "datasetCount": 1,
+          "methodCount": 3,
+          "conditionCount": 4,
+          "trialsPerCondition": 30,
+          "plannedTrialCount": 360,
+          "unsupportedTrialCount": 0,
+          "maximumInputBytesRead": 36896760,
+          "maximumInputMiBRead": 35.18749237060547
+        }
+      },
+      "createdAt": "2026-11-30T05:33:52.963Z",
+      "evaluationPublicId": "cmx2u1tel0001g8vhh0f3h0oo",
+      "evaluationStatus": "PENDING",
+      "plannedTrialCount": 360,
+      "unsupportedCount": 0
+    }
+  ],
+  "note": "Each evaluation is estimated before creation; the 5-request/15-minute API limit is observed."
+}

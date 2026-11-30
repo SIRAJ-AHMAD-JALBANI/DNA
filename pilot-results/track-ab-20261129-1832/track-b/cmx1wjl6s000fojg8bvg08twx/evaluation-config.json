@@ -1,0 +1,76 @@
+{
+  "evaluationPublicId": "cmx1wjl6s000fojg8bvg08twx",
+  "configuration": {
+    "methods": [
+      "BASELINE",
+      "FOUNTAIN",
+      "CAAR"
+    ],
+    "options": {
+      "caarSafetyFactor": 1.5,
+      "fountainOverhead": 1.5,
+      "fountainSymbolSize": 64,
+      "caarMaximumOverhead": 5,
+      "caarMinimumOverhead": 0.1,
+      "reedSolomonParityLength": 16
+    },
+    "conditions": [
+      {
+        "label": "dropout 0%",
+        "channelType": "DROPOUT",
+        "conditionKey": "DROPOUT:0",
+        "requestedRate": 0,
+        "requestedRatePercent": 0
+      },
+      {
+        "label": "dropout 5%",
+        "channelType": "DROPOUT",
+        "conditionKey": "DROPOUT:5",
+        "requestedRate": 0.05,
+        "requestedRatePercent": 5
+      },
+      {
+        "label": "dropout 20%",
+        "channelType": "DROPOUT",
+        "conditionKey": "DROPOUT:20",
+        "requestedRate": 0.2,
+        "requestedRatePercent": 20
+      },
+      {
+        "label": "dropout 50%",
+        "channelType": "DROPOUT",
+        "conditionKey": "DROPOUT:50",
+        "requestedRate": 0.5,
+        "requestedRatePercent": 50
+      }
+    ],
+    "masterSeed": 20261129,
+    "trialCount": 30,
+    "constraints": {
+      "maxGcPercent": 60,
+      "minGcPercent": 40,
+      "maxHomopolymerLength": 3
+    },
+    "experimentPublicIds": [
+      "cmx1vuz5s0007ojg8s1pyhtrs"
+    ]
+  },
+  "workload": {
+    "methodCount": 3,
+    "datasetCount": 1,
+    "conditionCount": 4,
+    "plannedTrialCount": 360,
+    "trialsPerCondition": 30,
+    "maximumInputMiBRead": 0.3515625,
+    "maximumInputBytesRead": 368640,
+    "unsupportedTrialCount": 0
+  },
+  "datasets": [
+    {
+      "path": "csv-1k.csv",
+      "experimentPublicId": "cmx1vuz5s0007ojg8s1pyhtrs",
+      "sizeBytes": 1024,
+      "sha256": "dfc2ed097d065f35c927ca8eede9fe4abe265789e919e30b256a0aafee06e3a0"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "generatedAt": "2026-11-30T07:01:07.617Z",
+  "dataset": {
+    "createdAt": "2026-11-30T06:40:42.621Z",
+    "fixturePath": "diagnostic-1k.txt",
+    "experimentPublicId": "cmx2wfrdo0001l5hysmexf3or",
+    "uploadName": "diagnostic-micro-20261130-txt-1k.txt",
+    "sizeBytes": 1091,
+    "sha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+    "mimeType": "text/plain",
+    "uploadStatus": 201
+  },
+  "worker": {
+    "monitorLog": "worker-monitor.jsonl",
+    "workerStopped": true,
+    "terminalAttempts": {
+      "fountain": {
+        "evaluationId": "cmx2wgevp0003l5hyyd8j20pv",
+        "status": "COMPLETED",
+        "planned": 20,
+        "completed": 20,
+        "failed": 0,
+        "unsupported": 0,
+        "methodReports": {
+          "BASELINE": {
+            "trialCount": 10,
+            "attemptCounts": [
+              1
+            ],
+            "exactReconstructionCount": 10,
+            "decodeCompletionCount": 10,
+            "realizedLossCount": 0
+          },
+          "FOUNTAIN": {
+            "trialCount": 10,
+            "attemptCounts": [
+              1
+            ],
+            "exactReconstructionCount": 10,
+            "decodeCompletionCount": 10,
+            "realizedLossCount": 0,
+            "diagnosticCounts": {
+              "{\"source\":18,\"encoded\":45,\"received\":45,\"recovered\":18,\"unresolved\":0,\"peeling\":true,\"truncated\":false}": 10
+            }
+          }
+        }
+      },
+      "caar": {
+        "evaluationId": "cmx2x0aq70005l5hy3y3ikl08",
+        "status": "COMPLETED",
+        "planned": 20,
+        "completed": 20,
+        "failed": 0,
+        "unsupported": 0,
+        "methodReports": {
+          "BASELINE": {
+            "trialCount": 10,
+            "attemptCounts": [
+              1
+            ],
+            "exactReconstructionCount": 10,
+            "decodeCompletionCount": 10,
+            "realizedLossCount": 0
+          },
+          "CAAR": {
+            "trialCount": 10,
+            "attemptCounts": [
+              1
+            ],
+            "exactReconstructionCount": 0,
+            "decodeCompletionCount": 0,
+            "realizedLossCount": 0,
+            "pairedOutcomes": {
+              "sampleCount": 10,
+              "adaptiveOnly": 0,
+              "fixedOnly": 9,
+              "bothSuccessful": 0,
+              "bothFailed": 1
+            },
+            "variants": {
+              "adaptive": {
+                "overhead": [
+                  0.1
+                ],
+                "encodedSymbols": [
+                  20
+                ],
+                "receivedSymbols": [
+                  20
+                ],
+                "decodeCompletions": 0,
+                "recoveries": 0
+              },
+              "fixed": {
+                "overhead": [
+                  1.5
+                ],
+                "encodedSymbols": [
+                  45
+                ],
+                "receivedSymbols": [
+                  45
+                ],
+                "decodeCompletions": 9,
+                "recoveries": 9
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "results": {
+    "fountain": {
+      "evaluationId": "cmx2wgevp0003l5hyyd8j20pv",
+      "status": "COMPLETED",
+      "planned": 20,
+      "completed": 20,
+      "failed": 0,
+      "unsupported": 0,
+      "methodReports": {
+        "BASELINE": {
+          "trialCount": 10,
+          "attemptCounts": [
+            1
+          ],
+          "exactReconstructionCount": 10,
+          "decodeCompletionCount": 10,
+          "realizedLossCount": 0
+        },
+        "FOUNTAIN": {
+          "trialCount": 10,
+          "attemptCounts": [
+            1
+          ],
+          "exactReconstructionCount": 10,
+          "decodeCompletionCount": 10,
+          "realizedLossCount": 0,
+          "diagnosticCounts": {
+            "{\"source\":18,\"encoded\":45,\"received\":45,\"recovered\":18,\"unresolved\":0,\"peeling\":true,\"truncated\":false}": 10
+          }
+        }
+      }
+    },
+    "caar": {
+      "evaluationId": "cmx2x0aq70005l5hy3y3ikl08",
+      "status": "COMPLETED",
+      "planned": 20,
+      "completed": 20,
+      "failed": 0,
+      "unsupported": 0,
+      "methodReports": {
+        "BASELINE": {
+          "trialCount": 10,
+          "attemptCounts": [
+            1
+          ],
+          "exactReconstructionCount": 10,
+          "decodeCompletionCount": 10,
+          "realizedLossCount": 0
+        },
+        "CAAR": {
+          "trialCount": 10,
+          "attemptCounts": [
+            1
+          ],
+          "exactReconstructionCount": 0,
+          "decodeCompletionCount": 0,
+          "realizedLossCount": 0,
+          "pairedOutcomes": {
+            "sampleCount": 10,
+            "adaptiveOnly": 0,
+            "fixedOnly": 9,
+            "bothSuccessful": 0,
+            "bothFailed": 1
+          },
+          "variants": {
+            "adaptive": {
+              "overhead": [
+                0.1
+              ],
+              "encodedSymbols": [
+                20
+              ],
+              "receivedSymbols": [
+                20
+              ],
+              "decodeCompletions": 0,
+              "recoveries": 0
+            },
+            "fixed": {
+              "overhead": [
+                1.5
+              ],
+              "encodedSymbols": [
+                45
+              ],
+              "receivedSymbols": [
+                45
+              ],
+              "decodeCompletions": 9,
+              "recoveries": 9
+            }
+          }
+        }
+      }
+    }
+  },
+  "disposition": {
+    "fountainAnomalyReproduced": false,
+    "explanation": "All 10 Fountain trials exactly reconstructed; all received 45/45 encoded symbols and recovered 18/18 source symbols with zero unresolved indices. This small pilot does not rule out the earlier 6/180 failures.",
+    "caarAdaptivePatternReproduced": true,
+    "explanationCaar": "All 10 adaptive CAAR decoders failed to complete at selected overhead 0.1 (20 symbols received for 18 source symbols); fixed overhead 1.5 completed and exactly recovered in 9/10 trials. One fixed trial also failed despite receiving all 45 symbols. These observations are consistent with decoder variability at this small symbol count, but do not establish a root cause or superiority."
+  }
+}

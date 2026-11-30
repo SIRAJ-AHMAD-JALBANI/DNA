@@ -1,0 +1,1064 @@
+{
+  "evaluationPublicId": "cmx1v65d300031155ktssix9o",
+  "datasetPublicId": "cmx1v5uhj00011155yeu0vfdm",
+  "datasetSha256": "e7245590d3ad53a67b11e2efa624d6c1fe84bb0af63e166aa2023cf32c5db987",
+  "replay": {
+    "completedTrials": 40,
+    "nonTimingMismatchCount": 0,
+    "mismatches": [],
+    "comparison": "All deterministic metrics, hashes, and CAAR details; excluded encode/decode/recovery timings and process-wide heap/RSS deltas; numeric tolerance 1e-12 relative."
+  },
+  "wilsonRecalculation": {
+    "checks": 42,
+    "failures": []
+  },
+  "exports": {
+    "rawCsvJsonParity": true,
+    "dashboardSummaryParity": true,
+    "aggregateCsvJsonParity": true,
+    "problems": []
+  },
+  "zeroRateExactReconstructionFailures": [],
+  "byMethodCondition": [
+    {
+      "method": "BASELINE",
+      "conditionKey": "SUBSTITUTION:0",
+      "planned": 5,
+      "attempted": 5,
+      "failed": 0,
+      "unsupported": 0,
+      "exactSuccessCount": 5,
+      "exactSampleCount": 5,
+      "exactRate": 1,
+      "exactWilson95": {
+        "lower": 0.5655175352168251,
+        "upper": 1,
+        "confidenceLevel": 0.95,
+        "method": "WILSON_SCORE"
+      },
+      "realizedErrorCount": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "realizedErrorRate": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "dnaBitEquivalentStorageOverhead": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "codingRedundancyOverhead": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodingTimeMs": {
+        "xMean": 0.24991559999999996,
+        "n": 5,
+        "ci95": {
+          "lower": -0.10755626426954784,
+          "upper": 0.6073874642695478,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "decodingTimeMs": {
+        "xMean": 0.20001280000000002,
+        "n": 5,
+        "ci95": {
+          "lower": -0.11774924744084422,
+          "upper": 0.5177748474408442,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "recoveryTimeMs": {
+        "xMean": 1.2661618000000001,
+        "n": 5,
+        "ci95": {
+          "lower": -0.7045472946547031,
+          "upper": 3.2368708946547033,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptive": null,
+      "caarFixed": null,
+      "caarPairedTrialCount": 0
+    },
+    {
+      "method": "BASELINE",
+      "conditionKey": "SUBSTITUTION:1",
+      "planned": 5,
+      "attempted": 5,
+      "failed": 0,
+      "unsupported": 0,
+      "exactSuccessCount": 1,
+      "exactSampleCount": 5,
+      "exactRate": 0.2,
+      "exactWilson95": {
+        "lower": 0.03622410863243014,
+        "upper": 0.6244653702374747,
+        "confidenceLevel": 0.95,
+        "method": "WILSON_SCORE"
+      },
+      "realizedErrorCount": {
+        "xMean": 1.2,
+        "n": 5,
+        "ci95": {
+          "lower": -0.15995670519322047,
+          "upper": 2.5599567051932204,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "realizedErrorRate": {
+        "xMean": 0.00625,
+        "n": 5,
+        "ci95": {
+          "lower": -0.0008331078395480218,
+          "upper": 0.013333107839548022,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "dnaBitEquivalentStorageOverhead": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "codingRedundancyOverhead": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodingTimeMs": {
+        "xMean": 0.1043164,
+        "n": 5,
+        "ci95": {
+          "lower": 0.057596054585134185,
+          "upper": 0.15103674541486584,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "decodingTimeMs": {
+        "xMean": 0.0851432,
+        "n": 5,
+        "ci95": {
+          "lower": 0.06248179470410814,
+          "upper": 0.10780460529589186,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "recoveryTimeMs": {
+        "xMean": 0.521802,
+        "n": 5,
+        "ci95": {
+          "lower": 0.3223686001115728,
+          "upper": 0.7212353998884271,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptive": null,
+      "caarFixed": null,
+      "caarPairedTrialCount": 0
+    },
+    {
+      "method": "BASELINE",
+      "conditionKey": "SUBSTITUTION:5",
+      "planned": 5,
+      "attempted": 5,
+      "failed": 0,
+      "unsupported": 0,
+      "exactSuccessCount": 0,
+      "exactSampleCount": 5,
+      "exactRate": 0,
+      "exactWilson95": {
+        "lower": 0,
+        "upper": 0.43448246478317476,
+        "confidenceLevel": 0.95,
+        "method": "WILSON_SCORE"
+      },
+      "realizedErrorCount": {
+        "xMean": 9.4,
+        "n": 5,
+        "ci95": {
+          "lower": 7.517225196684427,
+          "upper": 11.282774803315574,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "realizedErrorRate": {
+        "xMean": 0.048958333333333326,
+        "n": 5,
+        "ci95": {
+          "lower": 0.039152214566064714,
+          "upper": 0.05876445210060194,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "dnaBitEquivalentStorageOverhead": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "codingRedundancyOverhead": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodingTimeMs": {
+        "xMean": 0.092838,
+        "n": 5,
+        "ci95": {
+          "lower": 0.0408834122322093,
+          "upper": 0.1447925877677907,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "decodingTimeMs": {
+        "xMean": 0.08029519999999998,
+        "n": 5,
+        "ci95": {
+          "lower": 0.035651917440422426,
+          "upper": 0.12493848255957754,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "recoveryTimeMs": {
+        "xMean": 0.368735,
+        "n": 5,
+        "ci95": {
+          "lower": 0.22555122611410397,
+          "upper": 0.511918773885896,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptive": null,
+      "caarFixed": null,
+      "caarPairedTrialCount": 0
+    },
+    {
+      "method": "CAAR",
+      "conditionKey": "SUBSTITUTION:0",
+      "planned": 5,
+      "attempted": 5,
+      "failed": 0,
+      "unsupported": 0,
+      "exactSuccessCount": 5,
+      "exactSampleCount": 5,
+      "exactRate": 1,
+      "exactWilson95": {
+        "lower": 0.5655175352168251,
+        "upper": 1,
+        "confidenceLevel": 0.95,
+        "method": "WILSON_SCORE"
+      },
+      "realizedErrorCount": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "realizedErrorRate": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "dnaBitEquivalentStorageOverhead": {
+        "xMean": 166.6666666666667,
+        "n": 5,
+        "ci95": {
+          "lower": 166.6666666666667,
+          "upper": 166.6666666666667,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "codingRedundancyOverhead": {
+        "xMean": 166.6666666666667,
+        "n": 5,
+        "ci95": {
+          "lower": 166.6666666666667,
+          "upper": 166.6666666666667,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodingTimeMs": {
+        "xMean": 0.0640998,
+        "n": 5,
+        "ci95": {
+          "lower": 0.0317390744818289,
+          "upper": 0.0964605255181711,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "decodingTimeMs": {
+        "xMean": 0.058025799999999995,
+        "n": 5,
+        "ci95": {
+          "lower": -0.0019271524538745366,
+          "upper": 0.11797875245387453,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "recoveryTimeMs": {
+        "xMean": 1.5641048,
+        "n": 5,
+        "ci95": {
+          "lower": 0.5816751421386307,
+          "upper": 2.546534457861369,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptive": {
+        "successCount": 5,
+        "sampleCount": 5,
+        "rate": 1,
+        "wilson95": {
+          "lower": 0.5655175352168251,
+          "upper": 1,
+          "confidenceLevel": 0.95,
+          "method": "WILSON_SCORE"
+        },
+        "overhead": {
+          "xMean": 166.6666666666667,
+          "n": 5,
+          "ci95": {
+            "lower": 166.6666666666667,
+            "upper": 166.6666666666667,
+            "confidenceLevel": 0.95,
+            "method": "STUDENT_T_MEAN"
+          }
+        },
+        "dnaOverhead": {
+          "xMean": 166.6666666666667,
+          "n": 5,
+          "ci95": {
+            "lower": 166.6666666666667,
+            "upper": 166.6666666666667,
+            "confidenceLevel": 0.95,
+            "method": "STUDENT_T_MEAN"
+          }
+        }
+      },
+      "caarFixed": {
+        "successCount": 5,
+        "sampleCount": 5,
+        "rate": 1,
+        "wilson95": {
+          "lower": 0.5655175352168251,
+          "upper": 1,
+          "confidenceLevel": 0.95,
+          "method": "WILSON_SCORE"
+        },
+        "overhead": {
+          "xMean": 300,
+          "n": 5,
+          "ci95": {
+            "lower": 300,
+            "upper": 300,
+            "confidenceLevel": 0.95,
+            "method": "STUDENT_T_MEAN"
+          }
+        },
+        "dnaOverhead": {
+          "xMean": 300,
+          "n": 5,
+          "ci95": {
+            "lower": 300,
+            "upper": 300,
+            "confidenceLevel": 0.95,
+            "method": "STUDENT_T_MEAN"
+          }
+        }
+      },
+      "caarPairedTrialCount": 5
+    },
+    {
+      "method": "CAAR",
+      "conditionKey": "SUBSTITUTION:1",
+      "planned": 5,
+      "attempted": 0,
+      "failed": 0,
+      "unsupported": 5,
+      "exactSuccessCount": 0,
+      "exactSampleCount": 0,
+      "exactRate": null,
+      "exactWilson95": null,
+      "realizedErrorCount": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "realizedErrorRate": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "dnaBitEquivalentStorageOverhead": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "codingRedundancyOverhead": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "encodingTimeMs": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "decodingTimeMs": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "recoveryTimeMs": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "caarAdaptive": {
+        "successCount": 0,
+        "sampleCount": 0,
+        "rate": null,
+        "wilson95": null,
+        "overhead": {
+          "xMean": null,
+          "n": 0,
+          "ci95": null
+        },
+        "dnaOverhead": {
+          "xMean": null,
+          "n": 0,
+          "ci95": null
+        }
+      },
+      "caarFixed": {
+        "successCount": 0,
+        "sampleCount": 0,
+        "rate": null,
+        "wilson95": null,
+        "overhead": {
+          "xMean": null,
+          "n": 0,
+          "ci95": null
+        },
+        "dnaOverhead": {
+          "xMean": null,
+          "n": 0,
+          "ci95": null
+        }
+      },
+      "caarPairedTrialCount": 0
+    },
+    {
+      "method": "CAAR",
+      "conditionKey": "SUBSTITUTION:5",
+      "planned": 5,
+      "attempted": 0,
+      "failed": 0,
+      "unsupported": 5,
+      "exactSuccessCount": 0,
+      "exactSampleCount": 0,
+      "exactRate": null,
+      "exactWilson95": null,
+      "realizedErrorCount": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "realizedErrorRate": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "dnaBitEquivalentStorageOverhead": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "codingRedundancyOverhead": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "encodingTimeMs": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "decodingTimeMs": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "recoveryTimeMs": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "caarAdaptive": {
+        "successCount": 0,
+        "sampleCount": 0,
+        "rate": null,
+        "wilson95": null,
+        "overhead": {
+          "xMean": null,
+          "n": 0,
+          "ci95": null
+        },
+        "dnaOverhead": {
+          "xMean": null,
+          "n": 0,
+          "ci95": null
+        }
+      },
+      "caarFixed": {
+        "successCount": 0,
+        "sampleCount": 0,
+        "rate": null,
+        "wilson95": null,
+        "overhead": {
+          "xMean": null,
+          "n": 0,
+          "ci95": null
+        },
+        "dnaOverhead": {
+          "xMean": null,
+          "n": 0,
+          "ci95": null
+        }
+      },
+      "caarPairedTrialCount": 0
+    },
+    {
+      "method": "FOUNTAIN",
+      "conditionKey": "SUBSTITUTION:0",
+      "planned": 5,
+      "attempted": 5,
+      "failed": 0,
+      "unsupported": 0,
+      "exactSuccessCount": 5,
+      "exactSampleCount": 5,
+      "exactRate": 1,
+      "exactWilson95": {
+        "lower": 0.5655175352168251,
+        "upper": 1,
+        "confidenceLevel": 0.95,
+        "method": "WILSON_SCORE"
+      },
+      "realizedErrorCount": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "realizedErrorRate": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "dnaBitEquivalentStorageOverhead": {
+        "xMean": 300,
+        "n": 5,
+        "ci95": {
+          "lower": 300,
+          "upper": 300,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "codingRedundancyOverhead": {
+        "xMean": 300,
+        "n": 5,
+        "ci95": {
+          "lower": 300,
+          "upper": 300,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodingTimeMs": {
+        "xMean": 0.1838514,
+        "n": 5,
+        "ci95": {
+          "lower": -0.08449321148523103,
+          "upper": 0.45219601148523103,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "decodingTimeMs": {
+        "xMean": 0.1720214,
+        "n": 5,
+        "ci95": {
+          "lower": -0.16042731687143935,
+          "upper": 0.5044701168714394,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "recoveryTimeMs": {
+        "xMean": 1.1926294000000002,
+        "n": 5,
+        "ci95": {
+          "lower": 0.03943583028859221,
+          "upper": 2.345822969711408,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptive": null,
+      "caarFixed": null,
+      "caarPairedTrialCount": 0
+    },
+    {
+      "method": "FOUNTAIN",
+      "conditionKey": "SUBSTITUTION:1",
+      "planned": 5,
+      "attempted": 0,
+      "failed": 0,
+      "unsupported": 5,
+      "exactSuccessCount": 0,
+      "exactSampleCount": 0,
+      "exactRate": null,
+      "exactWilson95": null,
+      "realizedErrorCount": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "realizedErrorRate": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "dnaBitEquivalentStorageOverhead": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "codingRedundancyOverhead": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "encodingTimeMs": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "decodingTimeMs": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "recoveryTimeMs": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "caarAdaptive": null,
+      "caarFixed": null,
+      "caarPairedTrialCount": 0
+    },
+    {
+      "method": "FOUNTAIN",
+      "conditionKey": "SUBSTITUTION:5",
+      "planned": 5,
+      "attempted": 0,
+      "failed": 0,
+      "unsupported": 5,
+      "exactSuccessCount": 0,
+      "exactSampleCount": 0,
+      "exactRate": null,
+      "exactWilson95": null,
+      "realizedErrorCount": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "realizedErrorRate": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "dnaBitEquivalentStorageOverhead": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "codingRedundancyOverhead": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "encodingTimeMs": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "decodingTimeMs": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "recoveryTimeMs": {
+        "xMean": null,
+        "n": 0,
+        "ci95": null
+      },
+      "caarAdaptive": null,
+      "caarFixed": null,
+      "caarPairedTrialCount": 0
+    },
+    {
+      "method": "REED_SOLOMON",
+      "conditionKey": "SUBSTITUTION:0",
+      "planned": 5,
+      "attempted": 5,
+      "failed": 0,
+      "unsupported": 0,
+      "exactSuccessCount": 5,
+      "exactSampleCount": 5,
+      "exactRate": 1,
+      "exactWilson95": {
+        "lower": 0.5655175352168251,
+        "upper": 1,
+        "confidenceLevel": 0.95,
+        "method": "WILSON_SCORE"
+      },
+      "realizedErrorCount": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "realizedErrorRate": {
+        "xMean": 0,
+        "n": 5,
+        "ci95": {
+          "lower": 0,
+          "upper": 0,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "dnaBitEquivalentStorageOverhead": {
+        "xMean": 33.33333333333333,
+        "n": 5,
+        "ci95": {
+          "lower": 33.33333333333333,
+          "upper": 33.33333333333333,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "codingRedundancyOverhead": {
+        "xMean": 33.33333333333333,
+        "n": 5,
+        "ci95": {
+          "lower": 33.33333333333333,
+          "upper": 33.33333333333333,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodingTimeMs": {
+        "xMean": 0.2947766,
+        "n": 5,
+        "ci95": {
+          "lower": -0.029054405680797535,
+          "upper": 0.6186076056807975,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "decodingTimeMs": {
+        "xMean": 0.29280300000000004,
+        "n": 5,
+        "ci95": {
+          "lower": -0.2179023502721663,
+          "upper": 0.8035083502721664,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "recoveryTimeMs": {
+        "xMean": 1.5337864,
+        "n": 5,
+        "ci95": {
+          "lower": -0.6171289734849312,
+          "upper": 3.6847017734849317,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptive": null,
+      "caarFixed": null,
+      "caarPairedTrialCount": 0
+    },
+    {
+      "method": "REED_SOLOMON",
+      "conditionKey": "SUBSTITUTION:1",
+      "planned": 5,
+      "attempted": 5,
+      "failed": 0,
+      "unsupported": 0,
+      "exactSuccessCount": 5,
+      "exactSampleCount": 5,
+      "exactRate": 1,
+      "exactWilson95": {
+        "lower": 0.5655175352168251,
+        "upper": 1,
+        "confidenceLevel": 0.95,
+        "method": "WILSON_SCORE"
+      },
+      "realizedErrorCount": {
+        "xMean": 1.6,
+        "n": 5,
+        "ci95": {
+          "lower": -0.8200606934537813,
+          "upper": 4.0200606934537815,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "realizedErrorRate": {
+        "xMean": 0.00625,
+        "n": 5,
+        "ci95": {
+          "lower": -0.003203362083803833,
+          "upper": 0.015703362083803834,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "dnaBitEquivalentStorageOverhead": {
+        "xMean": 33.33333333333333,
+        "n": 5,
+        "ci95": {
+          "lower": 33.33333333333333,
+          "upper": 33.33333333333333,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "codingRedundancyOverhead": {
+        "xMean": 33.33333333333333,
+        "n": 5,
+        "ci95": {
+          "lower": 33.33333333333333,
+          "upper": 33.33333333333333,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodingTimeMs": {
+        "xMean": 0.07754639999999999,
+        "n": 5,
+        "ci95": {
+          "lower": 0.02443128632825086,
+          "upper": 0.1306615136717491,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "decodingTimeMs": {
+        "xMean": 0.3006852,
+        "n": 5,
+        "ci95": {
+          "lower": 0.08530209121216348,
+          "upper": 0.5160683087878365,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "recoveryTimeMs": {
+        "xMean": 0.8594142,
+        "n": 5,
+        "ci95": {
+          "lower": 0.39610168172648214,
+          "upper": 1.3227267182735178,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptive": null,
+      "caarFixed": null,
+      "caarPairedTrialCount": 0
+    },
+    {
+      "method": "REED_SOLOMON",
+      "conditionKey": "SUBSTITUTION:5",
+      "planned": 5,
+      "attempted": 5,
+      "failed": 0,
+      "unsupported": 0,
+      "exactSuccessCount": 0,
+      "exactSampleCount": 5,
+      "exactRate": 0,
+      "exactWilson95": {
+        "lower": 0,
+        "upper": 0.43448246478317476,
+        "confidenceLevel": 0.95,
+        "method": "WILSON_SCORE"
+      },
+      "realizedErrorCount": {
+        "xMean": 13.8,
+        "n": 5,
+        "ci95": {
+          "lower": 12.761315909431556,
+          "upper": 14.838684090568446,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "realizedErrorRate": {
+        "xMean": 0.05390625,
+        "n": 5,
+        "ci95": {
+          "lower": 0.049848890271217014,
+          "upper": 0.05796360972878299,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "dnaBitEquivalentStorageOverhead": {
+        "xMean": 33.33333333333333,
+        "n": 5,
+        "ci95": {
+          "lower": 33.33333333333333,
+          "upper": 33.33333333333333,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "codingRedundancyOverhead": {
+        "xMean": 33.33333333333333,
+        "n": 5,
+        "ci95": {
+          "lower": 33.33333333333333,
+          "upper": 33.33333333333333,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "encodingTimeMs": {
+        "xMean": 0.04146,
+        "n": 5,
+        "ci95": {
+          "lower": 0.037487875931128435,
+          "upper": 0.04543212406887156,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "decodingTimeMs": {
+        "xMean": 0.12042800000000001,
+        "n": 5,
+        "ci95": {
+          "lower": 0.10250612634901737,
+          "upper": 0.13834987365098264,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "recoveryTimeMs": {
+        "xMean": 0.4634138,
+        "n": 5,
+        "ci95": {
+          "lower": 0.3961189923157409,
+          "upper": 0.5307086076842591,
+          "confidenceLevel": 0.95,
+          "method": "STUDENT_T_MEAN"
+        }
+      },
+      "caarAdaptive": null,
+      "caarFixed": null,
+      "caarPairedTrialCount": 0
+    }
+  ]
+}

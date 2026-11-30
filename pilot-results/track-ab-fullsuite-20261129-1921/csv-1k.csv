@@ -1,0 +1,6 @@
+record_id,site,sample_type,collection_day,measurement,observer_note
+R0000000,river_lab,sensor_log,2026-01-01,414.41,morning reading was compared with a retained control; observer 00 noted survey context
+R0000001,field_station,sensor_log,2026-02-02,64.92,sample remained stable during the review; observer 01 noted variable context
+R0000002,river_lab,research_tube,2026-03-03,918.32,separate calibration note was attached; observer 02 noted protocol context
+R0000003,dry_store,reference_vial,2026-04-04,626.77,separate calibration note was attached; observer 03 noted transfer context
+R0000004,north_bench,control_water,2026-05-05,286.64,Final observation 0000004 records north_bench context and reference a1vs175ai5zgvaj2kn1csp3y0zz50ml4nibzv038zcx3vd2t2xxqk01k7t9mcm4chlygo80vffscrm5qen7dly7n4ctp46cauhvpnsl9znls3xw1v3shhhjpw8luwo32mk607tsnxdly60fr0qpjypl8fzn5d73ezh3dpu03aah2jx03nmkg5xj7wsbt4i9p76af9vaeo7hw0trdubze9eye9disbx6ksn9cckgysfzi8hccexcflagb03mokj9f4f4cnh9316tb2l1o91xrgdly3vwjpyni7sz8jowost5l6b3xqim07d8gfbsli.

@@ -1,0 +1,11 @@
+Research field notes on sample handling, measurement, and recovery.
+
+Entry 00001 at river sampling point logged control sample on 2026-01-01. Reading: storage humidity 56.64 percent; compared with the morning reading. Observer note: A retained control was checked during review.
+
+Entry 00002 at west storage room logged archive swab on 2026-02-02. Reading: sample clarity 15.21 score; compared with the morning reading. Observer note: The duplicate sample remains available.
+
+Entry 00003 at inland survey site logged soil sample on 2026-03-03. Reading: conductivity 68.63 mS/cm; compared with the site average. Observer note: The reading was repeated after calibration.
+
+Entry 00004 at central bench logged soil sample on 2026-04-04. Reading: storage humidity 79.76 percent; compared with the calibration record. Observer note: The reading was repeated after calibration.
+
+Entry 00005 at inland survey site logged surface water on 2026-05-05. Reading: sample clarity 28.02 score; compared with the prior field sheet. Observer note: The label matched the field notebook.

@@ -1,0 +1,180 @@
+{
+  "validatedAt": "2026-11-30T07:00:22.703Z",
+  "evaluationId": "cmx2wgevp0003l5hyyd8j20pv",
+  "status": "COMPLETED",
+  "plannedTrialCount": 20,
+  "persistedTrialCount": 20,
+  "completed": 20,
+  "failed": 0,
+  "unsupported": 0,
+  "dataset": {
+    "id": "cmx2wfrdo0001l5hysmexf3or",
+    "sizeBytes": 1091,
+    "sha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800"
+  },
+  "exportValidation": {
+    "rawCsvRows": 20,
+    "aggregateCsvMetricRows": 106,
+    "fullJsonRows": 20,
+    "csvJsonTrialsIdentical": true,
+    "detailAndFullJsonSummariesIdentical": true
+  },
+  "methods": {
+    "BASELINE": {
+      "trials": 10,
+      "exactReconstructions": 10,
+      "decodeCompletions": 10,
+      "realizedLosses": 0
+    },
+    "FOUNTAIN": {
+      "trials": 10,
+      "exactReconstructions": 10,
+      "decodeCompletions": 10,
+      "realizedLosses": 0,
+      "diagnostics": [
+        {
+          "trialIndex": 0,
+          "sourceSymbolCount": 18,
+          "encodedSymbolCount": 45,
+          "receivedSymbolCount": 45,
+          "peelingDecoderCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolCount": 0,
+          "unresolvedSourceSymbolIndices": [],
+          "unresolvedSourceSymbolIndicesTruncated": false,
+          "exactFileReconstruction": true,
+          "originalSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+          "recoveredSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800"
+        },
+        {
+          "trialIndex": 1,
+          "sourceSymbolCount": 18,
+          "encodedSymbolCount": 45,
+          "receivedSymbolCount": 45,
+          "peelingDecoderCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolCount": 0,
+          "unresolvedSourceSymbolIndices": [],
+          "unresolvedSourceSymbolIndicesTruncated": false,
+          "exactFileReconstruction": true,
+          "originalSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+          "recoveredSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800"
+        },
+        {
+          "trialIndex": 2,
+          "sourceSymbolCount": 18,
+          "encodedSymbolCount": 45,
+          "receivedSymbolCount": 45,
+          "peelingDecoderCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolCount": 0,
+          "unresolvedSourceSymbolIndices": [],
+          "unresolvedSourceSymbolIndicesTruncated": false,
+          "exactFileReconstruction": true,
+          "originalSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+          "recoveredSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800"
+        },
+        {
+          "trialIndex": 3,
+          "sourceSymbolCount": 18,
+          "encodedSymbolCount": 45,
+          "receivedSymbolCount": 45,
+          "peelingDecoderCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolCount": 0,
+          "unresolvedSourceSymbolIndices": [],
+          "unresolvedSourceSymbolIndicesTruncated": false,
+          "exactFileReconstruction": true,
+          "originalSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+          "recoveredSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800"
+        },
+        {
+          "trialIndex": 4,
+          "sourceSymbolCount": 18,
+          "encodedSymbolCount": 45,
+          "receivedSymbolCount": 45,
+          "peelingDecoderCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolCount": 0,
+          "unresolvedSourceSymbolIndices": [],
+          "unresolvedSourceSymbolIndicesTruncated": false,
+          "exactFileReconstruction": true,
+          "originalSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+          "recoveredSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800"
+        },
+        {
+          "trialIndex": 5,
+          "sourceSymbolCount": 18,
+          "encodedSymbolCount": 45,
+          "receivedSymbolCount": 45,
+          "peelingDecoderCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolCount": 0,
+          "unresolvedSourceSymbolIndices": [],
+          "unresolvedSourceSymbolIndicesTruncated": false,
+          "exactFileReconstruction": true,
+          "originalSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+          "recoveredSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800"
+        },
+        {
+          "trialIndex": 6,
+          "sourceSymbolCount": 18,
+          "encodedSymbolCount": 45,
+          "receivedSymbolCount": 45,
+          "peelingDecoderCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolCount": 0,
+          "unresolvedSourceSymbolIndices": [],
+          "unresolvedSourceSymbolIndicesTruncated": false,
+          "exactFileReconstruction": true,
+          "originalSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+          "recoveredSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800"
+        },
+        {
+          "trialIndex": 7,
+          "sourceSymbolCount": 18,
+          "encodedSymbolCount": 45,
+          "receivedSymbolCount": 45,
+          "peelingDecoderCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolCount": 0,
+          "unresolvedSourceSymbolIndices": [],
+          "unresolvedSourceSymbolIndicesTruncated": false,
+          "exactFileReconstruction": true,
+          "originalSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+          "recoveredSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800"
+        },
+        {
+          "trialIndex": 8,
+          "sourceSymbolCount": 18,
+          "encodedSymbolCount": 45,
+          "receivedSymbolCount": 45,
+          "peelingDecoderCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolCount": 0,
+          "unresolvedSourceSymbolIndices": [],
+          "unresolvedSourceSymbolIndicesTruncated": false,
+          "exactFileReconstruction": true,
+          "originalSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+          "recoveredSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800"
+        },
+        {
+          "trialIndex": 9,
+          "sourceSymbolCount": 18,
+          "encodedSymbolCount": 45,
+          "receivedSymbolCount": 45,
+          "peelingDecoderCompleted": true,
+          "recoveredSourceSymbolCount": 18,
+          "unresolvedSourceSymbolCount": 0,
+          "unresolvedSourceSymbolIndices": [],
+          "unresolvedSourceSymbolIndicesTruncated": false,
+          "exactFileReconstruction": true,
+          "originalSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800",
+          "recoveredSha256": "4f61afc859e4c2fc03b0ec2343635e23923907fee82ab643277e8d0f2381a800"
+        }
+      ]
+    }
+  },
+  "caarPairedOutcomeCounts": null,
+  "allTrialsZeroRealizedLoss": true
+}

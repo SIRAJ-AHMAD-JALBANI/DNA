@@ -1,0 +1,12 @@
+DNA-Store deterministic evaluation fixture v1
+Record 000000: topic=encoding; repeated-pattern=ACGTACGT; note=representative archive text.
+Record 000001: topic=sequencing; repeated-pattern=ACGTACGT; note=representative archive text.
+Record 000002: topic=recovery; repeated-pattern=ACGTACGT; note=representative archive text.
+Record 000003: topic=storage; repeated-pattern=ACGTACGT; note=representative archive text.
+Record 000004: topic=redundancy; repeated-pattern=ACGTACGT; note=representative archive text.
+Record 000005: topic=integrity; repeated-pattern=ACGTACGT; note=representative archive text.
+Record 000006: topic=encoding; repeated-pattern=ACGTACGT; note=representative archive text.
+Record 000007: topic=sequencing; repeated-pattern=ACGTACGT; note=representative archive text.
+Record 000008: topic=recovery; repeated-pattern=ACGTACGT; note=representative archive text.
+Record 000009: topic=storage; repeated-pattern=ACGTACGT; note=representative archive text.
+Repetitive fixture padding; Repetitive fixture paddin

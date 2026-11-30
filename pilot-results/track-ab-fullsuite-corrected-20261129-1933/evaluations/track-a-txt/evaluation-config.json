@@ -1,0 +1,152 @@
+{
+  "evaluationKey": "track-a-txt",
+  "evaluationPublicId": "cmx1y0k3o000dpu205u857mt2",
+  "track": "A",
+  "status": "PENDING",
+  "submittedRequest": {
+    "experimentPublicIds": [
+      "cmx1xzz8s0001pu209wowwmrj",
+      "cmx1xzzao0005pu20lcss9mkl",
+      "cmx1xzzcd0009pu20kfyo4xmz"
+    ],
+    "methods": [
+      "BASELINE",
+      "REED_SOLOMON"
+    ],
+    "channelTypes": [
+      "SUBSTITUTION"
+    ],
+    "errorRatesPercent": [
+      0,
+      0.25,
+      1,
+      5
+    ],
+    "trialCount": 30,
+    "seed": 20261129,
+    "options": {
+      "reedSolomonParityLength": 16,
+      "fountainSymbolSize": 64,
+      "fountainOverhead": 1.5,
+      "caarMinimumOverhead": 0.1,
+      "caarMaximumOverhead": 5,
+      "caarSafetyFactor": 1.5
+    },
+    "constraints": {
+      "minGcPercent": 40,
+      "maxGcPercent": 60,
+      "maxHomopolymerLength": 3
+    }
+  },
+  "normalizedConfiguration": {
+    "experimentPublicIds": [
+      "cmx1xzz8s0001pu209wowwmrj",
+      "cmx1xzzao0005pu20lcss9mkl",
+      "cmx1xzzcd0009pu20kfyo4xmz"
+    ],
+    "methods": [
+      "BASELINE",
+      "REED_SOLOMON"
+    ],
+    "conditions": [
+      {
+        "conditionKey": "SUBSTITUTION:0",
+        "channelType": "SUBSTITUTION",
+        "requestedRate": 0,
+        "requestedRatePercent": 0,
+        "label": "substitution 0%"
+      },
+      {
+        "conditionKey": "SUBSTITUTION:0.25",
+        "channelType": "SUBSTITUTION",
+        "requestedRate": 0.0025,
+        "requestedRatePercent": 0.25,
+        "label": "substitution 0.25%"
+      },
+      {
+        "conditionKey": "SUBSTITUTION:1",
+        "channelType": "SUBSTITUTION",
+        "requestedRate": 0.01,
+        "requestedRatePercent": 1,
+        "label": "substitution 1%"
+      },
+      {
+        "conditionKey": "SUBSTITUTION:5",
+        "channelType": "SUBSTITUTION",
+        "requestedRate": 0.05,
+        "requestedRatePercent": 5,
+        "label": "substitution 5%"
+      }
+    ],
+    "trialCount": 30,
+    "masterSeed": 20261129,
+    "options": {
+      "reedSolomonParityLength": 16,
+      "fountainSymbolSize": 64,
+      "fountainOverhead": 1.5,
+      "caarMinimumOverhead": 0.1,
+      "caarMaximumOverhead": 5,
+      "caarSafetyFactor": 1.5
+    },
+    "constraints": {
+      "minGcPercent": 40,
+      "maxGcPercent": 60,
+      "maxHomopolymerLength": 3
+    }
+  },
+  "workload": {
+    "methodCount": 2,
+    "datasetCount": 3,
+    "conditionCount": 4,
+    "plannedTrialCount": 720,
+    "trialsPerCondition": 30,
+    "maximumInputMiBRead": 26.05728149414062,
+    "maximumInputBytesRead": 27323040,
+    "unsupportedTrialCount": 0
+  },
+  "expected": {
+    "datasetCount": 3,
+    "methodCount": 2,
+    "conditionCount": 4,
+    "trialsPerCondition": 30,
+    "plannedTrialCount": 720,
+    "unsupportedTrialCount": 0
+  },
+  "datasets": [
+    {
+      "fixturePath": "txt-1k.txt",
+      "uploadName": "corrected-v2-txt-1k.txt",
+      "format": "TXT",
+      "experimentPublicId": "cmx1xzz8s0001pu209wowwmrj",
+      "sizeBytes": 1070,
+      "sha256": "9a6993fbea0bd826b701eaf4e84e03b98e74624ed6945a8584e35c9da0ec7f49",
+      "status": "PENDING",
+      "fixtureCopy": "fixtures/txt-1k.txt"
+    },
+    {
+      "fixturePath": "txt-10k.txt",
+      "uploadName": "corrected-v2-txt-10k.txt",
+      "format": "TXT",
+      "experimentPublicId": "cmx1xzzao0005pu20lcss9mkl",
+      "sizeBytes": 10290,
+      "sha256": "090425fa4090165ead48e8b554d6c39d839892775c4a200cccf3ba074f2be57a",
+      "status": "PENDING",
+      "fixtureCopy": "fixtures/txt-10k.txt"
+    },
+    {
+      "fixturePath": "txt-100k.txt",
+      "uploadName": "corrected-v2-txt-100k.txt",
+      "format": "TXT",
+      "experimentPublicId": "cmx1xzzcd0009pu20kfyo4xmz",
+      "sizeBytes": 102486,
+      "sha256": "c8a0065957825ddd6b549ffd01558e6d57bcf0b7be95a195fe9b864ce4c18d1d",
+      "status": "PENDING",
+      "fixtureCopy": "fixtures/txt-100k.txt"
+    }
+  ],
+  "seedStrategy": {
+    "masterSeed": 20261129,
+    "channelSeeds": "deterministic and paired across methods for the same dataset SHA-256, condition, and trial index",
+    "algorithmSeeds": "distinct deterministic per method/trial; preserved in raw trial exports"
+  }
+}

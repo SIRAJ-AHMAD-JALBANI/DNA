@@ -1,0 +1,65 @@
+{
+  "generator": "deterministic Python stdlib fixture generator v1",
+  "datasets": [
+    {
+      "format": "TXT",
+      "sizeLabel": "1k",
+      "targetSizeBytes": 1024,
+      "sizeBytes": 1024,
+      "sha256": "59f6eca8af804f18204f125fbf5b8437bac9b03cddbb251a79fa28e8c65cf448",
+      "path": "txt-1k.txt",
+      "profile": "representative records mixed with deterministic repeated patterns",
+      "experimentPublicId": "cmx1vuz2z0001ojg8ya6row36"
+    },
+    {
+      "format": "TXT",
+      "sizeLabel": "10k",
+      "targetSizeBytes": 10240,
+      "sizeBytes": 10240,
+      "sha256": "af8c1ab6a224aaf47178bd7a9755085f3bbc507bbd1c68137398da4507e3104a",
+      "path": "txt-10k.txt",
+      "profile": "representative records mixed with deterministic repeated patterns",
+      "experimentPublicId": "cmx1vuz410003ojg87rc76jhh"
+    },
+    {
+      "format": "TXT",
+      "sizeLabel": "100k",
+      "targetSizeBytes": 102400,
+      "sizeBytes": 102400,
+      "sha256": "da296235008148a49d298ade4147c28d546427633a74cd3e33cfb78bff6a509f",
+      "path": "txt-100k.txt",
+      "profile": "representative records mixed with deterministic repeated patterns",
+      "experimentPublicId": "cmx1vuz550005ojg8ifuj1w9i"
+    },
+    {
+      "format": "CSV",
+      "sizeLabel": "1k",
+      "targetSizeBytes": 1024,
+      "sizeBytes": 1024,
+      "sha256": "dfc2ed097d065f35c927ca8eede9fe4abe265789e919e30b256a0aafee06e3a0",
+      "path": "csv-1k.csv",
+      "profile": "representative records mixed with deterministic repeated patterns",
+      "experimentPublicId": "cmx1vuz5s0007ojg8s1pyhtrs"
+    },
+    {
+      "format": "CSV",
+      "sizeLabel": "10k",
+      "targetSizeBytes": 10240,
+      "sizeBytes": 10240,
+      "sha256": "7ce81aaa569bb73ad47ed08ce459266a08f531062e97188e53d3d991472813f5",
+      "path": "csv-10k.csv",
+      "profile": "representative records mixed with deterministic repeated patterns",
+      "experimentPublicId": "cmx1vuz6a0009ojg8z0y65qxk"
+    },
+    {
+      "format": "CSV",
+      "sizeLabel": "100k",
+      "targetSizeBytes": 102400,
+      "sizeBytes": 102400,
+      "sha256": "f93adb58b43aa64fd906bffa213f8a530a7a24fe891e5d89abc6bf4b235e21fe",
+      "path": "csv-100k.csv",
+      "profile": "representative records mixed with deterministic repeated patterns",
+      "experimentPublicId": "cmx1vuz77000bojg8dachwr3i"
+    }
+  ]
+}

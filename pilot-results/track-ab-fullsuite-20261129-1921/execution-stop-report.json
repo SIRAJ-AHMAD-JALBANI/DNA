@@ -1,0 +1,190 @@
+{
+  "stoppedAt": "2026-11-29T14:32:11.396Z",
+  "stopReason": "Manual content-quality review found opaque pseudorandom tail material in the newly uploaded fixtures; per the final safety rule no additional evaluations were created and no worker was started.",
+  "contentQualityAudit": {
+    "status": "FAILED_REVIEW",
+    "reviewedAt": "2026-11-29T14:32:11.395Z",
+    "reason": "All six fixtures pass UTF-8, MIME, size, and CSV structure checks, but the deterministic exact-size generator placed long opaque pseudorandom strings in the final TXT/CSV records. This does not satisfy the representative-content requirement with sufficient confidence.",
+    "datasetsAffected": [
+      "txt-1k.txt",
+      "csv-1k.csv",
+      "txt-10k.txt",
+      "csv-10k.csv",
+      "txt-100k.txt",
+      "csv-100k.csv"
+    ],
+    "noFixtureFilesModifiedAfterUpload": true
+  },
+  "uploadedDatasetCount": 6,
+  "existingDatasetRecordsAtStop": 13,
+  "priorEvaluationRecordsVerifiedUnchanged": 5,
+  "newEvaluations": [
+    {
+      "publicId": "cmx1xpyhq000d33q1kxirnfyy",
+      "status": "PENDING",
+      "plannedTrialCount": 720,
+      "completedTrialCount": 0,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "persistedTrialRows": 720,
+      "trialStatusCounts": {
+        "PENDING": 720
+      },
+      "attemptCounts": [
+        0
+      ],
+      "configuration": {
+        "methods": [
+          "BASELINE",
+          "REED_SOLOMON"
+        ],
+        "options": {
+          "caarSafetyFactor": 1.5,
+          "fountainOverhead": 1.5,
+          "fountainSymbolSize": 64,
+          "caarMaximumOverhead": 5,
+          "caarMinimumOverhead": 0.1,
+          "reedSolomonParityLength": 16
+        },
+        "conditions": [
+          {
+            "label": "substitution 0%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:0",
+            "requestedRate": 0,
+            "requestedRatePercent": 0
+          },
+          {
+            "label": "substitution 0.25%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:0.25",
+            "requestedRate": 0.0025,
+            "requestedRatePercent": 0.25
+          },
+          {
+            "label": "substitution 1%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:1",
+            "requestedRate": 0.01,
+            "requestedRatePercent": 1
+          },
+          {
+            "label": "substitution 5%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:5",
+            "requestedRate": 0.05,
+            "requestedRatePercent": 5
+          }
+        ],
+        "masterSeed": 20261129,
+        "trialCount": 30,
+        "constraints": {
+          "maxGcPercent": 60,
+          "minGcPercent": 40,
+          "maxHomopolymerLength": 3
+        },
+        "experimentPublicIds": [
+          "cmx1xnwrt000133q11ajfvd7a",
+          "cmx1xnwta000533q1k2n5hi59",
+          "cmx1xnwuq000933q1w6wxz6ll"
+        ]
+      },
+      "workload": {
+        "methodCount": 2,
+        "datasetCount": 3,
+        "conditionCount": 4,
+        "plannedTrialCount": 720,
+        "trialsPerCondition": 30,
+        "maximumInputMiBRead": 26.015625,
+        "maximumInputBytesRead": 27279360,
+        "unsupportedTrialCount": 0
+      }
+    },
+    {
+      "publicId": "cmx1xqtnl000f33q1o7t9k8m4",
+      "status": "PENDING",
+      "plannedTrialCount": 720,
+      "completedTrialCount": 0,
+      "failedTrialCount": 0,
+      "unsupportedCount": 0,
+      "persistedTrialRows": 720,
+      "trialStatusCounts": {
+        "PENDING": 720
+      },
+      "attemptCounts": [
+        0
+      ],
+      "configuration": {
+        "methods": [
+          "BASELINE",
+          "REED_SOLOMON"
+        ],
+        "options": {
+          "caarSafetyFactor": 1.5,
+          "fountainOverhead": 1.5,
+          "fountainSymbolSize": 64,
+          "caarMaximumOverhead": 5,
+          "caarMinimumOverhead": 0.1,
+          "reedSolomonParityLength": 16
+        },
+        "conditions": [
+          {
+            "label": "substitution 0%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:0",
+            "requestedRate": 0,
+            "requestedRatePercent": 0
+          },
+          {
+            "label": "substitution 0.25%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:0.25",
+            "requestedRate": 0.0025,
+            "requestedRatePercent": 0.25
+          },
+          {
+            "label": "substitution 1%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:1",
+            "requestedRate": 0.01,
+            "requestedRatePercent": 1
+          },
+          {
+            "label": "substitution 5%",
+            "channelType": "SUBSTITUTION",
+            "conditionKey": "SUBSTITUTION:5",
+            "requestedRate": 0.05,
+            "requestedRatePercent": 5
+          }
+        ],
+        "masterSeed": 20261129,
+        "trialCount": 30,
+        "constraints": {
+          "maxGcPercent": 60,
+          "minGcPercent": 40,
+          "maxHomopolymerLength": 3
+        },
+        "experimentPublicIds": [
+          "cmx1xnwsl000333q1df8xjw5x",
+          "cmx1xnwtv000733q155ewsmk3",
+          "cmx1xnwvq000b33q1ehnvjnsh"
+        ]
+      },
+      "workload": {
+        "methodCount": 2,
+        "datasetCount": 3,
+        "conditionCount": 4,
+        "plannedTrialCount": 720,
+        "trialsPerCondition": 30,
+        "maximumInputMiBRead": 26.015625,
+        "maximumInputBytesRead": 27279360,
+        "unsupportedTrialCount": 0
+      }
+    }
+  ],
+  "workerStarted": false,
+  "applicationCodeModified": false,
+  "originalDatasetsOrEvaluationsDeletedOrOverwritten": false,
+  "priorSmokeAndPilotEvidencePreserved": true,
+  "nextSafeAction": "Prepare a new, distinct fixture set with natural prose and semantically meaningful CSV rows throughout; upload as new datasets only after content validation, then estimate and create new evaluations. Leave these pending evaluations unchanged unless the owner explicitly directs otherwise."
+}

@@ -1,0 +1,820 @@
+record_id,collection_date,site,sample_type,measurement,unit,observer_note
+R000001,2026-01-01,central bench,soil_sample,87.42,score,Sequence quality noted: The sample stayed cool during transport.
+R000002,2026-02-02,coastal archive,reference_vial,37.46,ppt,Salinity noted: The label matched the field notebook.
+R000003,2026-03-03,coastal archive,river_water,57.97,seconds,Recovery time noted: The label matched the field notebook.
+R000004,2026-04-04,coastal archive,reference_vial,85.89,NTU,Turbidity noted: No visible change appeared during storage.
+R000005,2026-05-05,glasshouse station,sensor_record,65.15,degrees C,Temperature noted: The label matched the field notebook.
+R000006,2026-06-06,glasshouse station,reference_vial,56.06,NTU,Turbidity noted: The seal was intact before transfer.
+R000007,2026-07-07,north field station,soil_sample,92.54,percent,Storage humidity noted: The measurement was logged for later review.
+R000008,2026-08-08,central bench,reference_vial,10.68,degrees C,Temperature noted: A retained control was checked during review.
+R000009,2026-09-09,central bench,surface_water,99.84,seconds,Recovery time noted: A retained control was checked during review.
+R000010,2026-10-10,river sampling point,sealed_tube,32.81,score,Sample clarity noted: The seal was intact before transfer.
+R000011,2026-11-11,north field station,reference_vial,68.98,score,Sequence quality noted: A retained control was checked during review.
+R000012,2026-12-12,central bench,control_sample,62.10,degrees C,Temperature noted: The sample stayed cool during transport.
+R000013,2026-01-13,estuary laboratory,control_sample,3.31,seconds,Recovery time noted: The reading was repeated after calibration.
+R000014,2026-02-14,river sampling point,archive_swab,11.45,seconds,Recovery time noted: The reading was repeated after calibration.
+R000015,2026-03-15,central bench,sealed_tube,2.50,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000016,2026-04-16,inland survey site,sealed_tube,53.99,seconds,Recovery time noted: The sample stayed cool during transport.
+R000017,2026-05-17,north field station,river_water,59.77,NTU,Turbidity noted: The sample stayed cool during transport.
+R000018,2026-06-18,inland survey site,soil_sample,98.17,score,Sample clarity noted: The seal was intact before transfer.
+R000019,2026-07-19,north field station,sealed_tube,54.93,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000020,2026-08-20,central bench,soil_sample,79.61,mS/cm,Conductivity noted: The reading was repeated after calibration.
+R000021,2026-09-21,river sampling point,archive_swab,99.27,score,Sequence quality noted: The measurement was logged for later review.
+R000022,2026-10-22,inland survey site,reference_vial,46.25,seconds,Recovery time noted: The sample stayed cool during transport.
+R000023,2026-11-23,central bench,control_sample,73.34,degrees C,Temperature noted: The seal was intact before transfer.
+R000024,2026-12-24,estuary laboratory,sensor_record,78.93,seconds,Recovery time noted: No visible change appeared during storage.
+R000025,2026-01-25,central bench,soil_sample,13.13,ppt,Salinity noted: The duplicate sample remains available.
+R000026,2026-02-26,north field station,surface_water,51.62,NTU,Turbidity noted: No visible change appeared during storage.
+R000027,2026-03-27,inland survey site,control_sample,9.20,seconds,Recovery time noted: A retained control was checked during review.
+R000028,2026-04-01,coastal archive,soil_sample,11.33,mS/cm,Conductivity noted: The label matched the field notebook.
+R000029,2026-05-02,glasshouse station,reference_vial,91.07,degrees C,Temperature noted: The duplicate sample remains available.
+R000030,2026-06-03,coastal archive,sensor_record,4.90,degrees C,Temperature noted: The label matched the field notebook.
+R000031,2026-07-04,central bench,control_sample,71.60,NTU,Turbidity noted: The seal was intact before transfer.
+R000032,2026-08-05,inland survey site,reference_vial,66.76,score,Sequence quality noted: The sample stayed cool during transport.
+R000033,2026-09-06,central bench,sensor_record,89.13,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000034,2026-10-07,river sampling point,sealed_tube,16.36,percent,Storage humidity noted: The seal was intact before transfer.
+R000035,2026-11-08,glasshouse station,archive_swab,19.31,NTU,Turbidity noted: The label matched the field notebook.
+R000036,2026-12-09,north field station,sealed_tube,50.78,score,Sequence quality noted: The reading was repeated after calibration.
+R000037,2026-01-10,coastal archive,surface_water,17.75,mS/cm,Conductivity noted: The reading was repeated after calibration.
+R000038,2026-02-11,coastal archive,control_sample,49.19,NTU,Turbidity noted: No visible change appeared during storage.
+R000039,2026-03-12,river sampling point,river_water,73.56,ppt,Salinity noted: The measurement was logged for later review.
+R000040,2026-04-13,coastal archive,river_water,26.98,percent,Storage humidity noted: The sample stayed cool during transport.
+R000041,2026-05-14,river sampling point,reference_vial,25.15,score,Sequence quality noted: The label matched the field notebook.
+R000042,2026-06-15,coastal archive,sensor_record,48.30,mS/cm,Conductivity noted: No visible change appeared during storage.
+R000043,2026-07-16,coastal archive,control_sample,58.34,NTU,Turbidity noted: The measurement was logged for later review.
+R000044,2026-08-17,inland survey site,river_water,68.58,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000045,2026-09-18,river sampling point,reference_vial,66.79,seconds,Recovery time noted: A retained control was checked during review.
+R000046,2026-10-19,west storage room,river_water,63.39,percent,Storage humidity noted: The sample stayed cool during transport.
+R000047,2026-11-20,west storage room,sealed_tube,71.64,NTU,Turbidity noted: A retained control was checked during review.
+R000048,2026-12-21,central bench,control_sample,59.84,score,Sample clarity noted: The sample stayed cool during transport.
+R000049,2026-01-22,central bench,sensor_record,38.39,NTU,Turbidity noted: The seal was intact before transfer.
+R000050,2026-02-23,river sampling point,control_sample,4.76,seconds,Recovery time noted: No visible change appeared during storage.
+R000051,2026-03-24,north field station,reference_vial,17.11,NTU,Turbidity noted: The duplicate sample remains available.
+R000052,2026-04-25,river sampling point,archive_swab,7.05,NTU,Turbidity noted: The duplicate sample remains available.
+R000053,2026-05-26,coastal archive,river_water,4.82,score,Sample clarity noted: A retained control was checked during review.
+R000054,2026-06-27,river sampling point,archive_swab,27.74,mS/cm,Conductivity noted: A retained control was checked during review.
+R000055,2026-07-01,glasshouse station,surface_water,76.12,score,Sequence quality noted: The seal was intact before transfer.
+R000056,2026-08-02,central bench,river_water,92.99,degrees C,Temperature noted: The duplicate sample remains available.
+R000057,2026-09-03,estuary laboratory,reference_vial,39.71,NTU,Turbidity noted: The seal was intact before transfer.
+R000058,2026-10-04,west storage room,surface_water,54.09,degrees C,Temperature noted: No visible change appeared during storage.
+R000059,2026-11-05,central bench,river_water,81.43,mS/cm,Conductivity noted: The reading was repeated after calibration.
+R000060,2026-12-06,central bench,control_sample,27.25,mS/cm,Conductivity noted: A retained control was checked during review.
+R000061,2026-01-07,estuary laboratory,soil_sample,35.16,ppt,Salinity noted: The seal was intact before transfer.
+R000062,2026-02-08,inland survey site,surface_water,62.11,degrees C,Temperature noted: A retained control was checked during review.
+R000063,2026-03-09,inland survey site,sensor_record,59.51,ppt,Salinity noted: The duplicate sample remains available.
+R000064,2026-04-10,west storage room,control_sample,51.64,percent,Storage humidity noted: The measurement was logged for later review.
+R000065,2026-05-11,central bench,sealed_tube,72.88,ppt,Salinity noted: The duplicate sample remains available.
+R000066,2026-06-12,river sampling point,sealed_tube,47.54,degrees C,Temperature noted: The reading was repeated after calibration.
+R000067,2026-07-13,glasshouse station,control_sample,94.36,percent,Storage humidity noted: The reading was repeated after calibration.
+R000068,2026-08-14,central bench,reference_vial,71.96,score,Sequence quality noted: The measurement was logged for later review.
+R000069,2026-09-15,west storage room,archive_swab,30.21,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000070,2026-10-16,river sampling point,sealed_tube,38.08,degrees C,Temperature noted: The measurement was logged for later review.
+R000071,2026-11-17,north field station,sealed_tube,39.76,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000072,2026-12-18,river sampling point,sealed_tube,1.83,seconds,Recovery time noted: The measurement was logged for later review.
+R000073,2026-01-19,coastal archive,archive_swab,67.30,percent,Storage humidity noted: The seal was intact before transfer.
+R000074,2026-02-20,north field station,sensor_record,41.54,score,Sample clarity noted: The reading was repeated after calibration.
+R000075,2026-03-21,coastal archive,sensor_record,52.85,ppt,Salinity noted: The measurement was logged for later review.
+R000076,2026-04-22,coastal archive,archive_swab,43.15,score,Sequence quality noted: The label matched the field notebook.
+R000077,2026-05-23,west storage room,surface_water,57.14,degrees C,Temperature noted: The label matched the field notebook.
+R000078,2026-06-24,north field station,archive_swab,3.70,ppt,Salinity noted: The label matched the field notebook.
+R000079,2026-07-25,coastal archive,reference_vial,2.73,seconds,Recovery time noted: The reading was repeated after calibration.
+R000080,2026-08-26,central bench,control_sample,53.21,percent,Storage humidity noted: The duplicate sample remains available.
+R000081,2026-09-27,river sampling point,soil_sample,76.24,score,Sample clarity noted: The measurement was logged for later review.
+R000082,2026-10-01,central bench,soil_sample,16.99,mS/cm,Conductivity noted: No visible change appeared during storage.
+R000083,2026-11-02,west storage room,soil_sample,65.12,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000084,2026-12-03,coastal archive,soil_sample,28.97,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000085,2026-01-04,estuary laboratory,sealed_tube,6.46,ppt,Salinity noted: The label matched the field notebook.
+R000086,2026-02-05,inland survey site,archive_swab,50.94,NTU,Turbidity noted: No visible change appeared during storage.
+R000087,2026-03-06,inland survey site,sealed_tube,81.93,score,Sample clarity noted: The label matched the field notebook.
+R000088,2026-04-07,central bench,sealed_tube,86.73,mS/cm,Conductivity noted: The measurement was logged for later review.
+R000089,2026-05-08,coastal archive,archive_swab,17.80,score,Sample clarity noted: No visible change appeared during storage.
+R000090,2026-06-09,river sampling point,surface_water,7.24,percent,Storage humidity noted: The seal was intact before transfer.
+R000091,2026-07-10,coastal archive,control_sample,3.74,score,Sequence quality noted: The reading was repeated after calibration.
+R000092,2026-08-11,coastal archive,river_water,2.65,degrees C,Temperature noted: The measurement was logged for later review.
+R000093,2026-09-12,river sampling point,archive_swab,13.98,percent,Storage humidity noted: The reading was repeated after calibration.
+R000094,2026-10-13,central bench,soil_sample,2.33,seconds,Recovery time noted: The label matched the field notebook.
+R000095,2026-11-14,north field station,sealed_tube,39.54,degrees C,Temperature noted: The reading was repeated after calibration.
+R000096,2026-12-15,estuary laboratory,sensor_record,33.30,percent,Storage humidity noted: The sample stayed cool during transport.
+R000097,2026-01-16,north field station,archive_swab,65.63,ppt,Salinity noted: The measurement was logged for later review.
+R000098,2026-02-17,coastal archive,sealed_tube,56.76,seconds,Recovery time noted: The duplicate sample remains available.
+R000099,2026-03-18,glasshouse station,soil_sample,48.04,seconds,Recovery time noted: The reading was repeated after calibration.
+R000100,2026-04-19,central bench,sensor_record,33.99,score,Sample clarity noted: The seal was intact before transfer.
+R000101,2026-05-20,coastal archive,soil_sample,59.92,percent,Storage humidity noted: The reading was repeated after calibration.
+R000102,2026-06-21,west storage room,soil_sample,32.96,score,Sample clarity noted: The duplicate sample remains available.
+R000103,2026-07-22,central bench,sealed_tube,52.49,seconds,Recovery time noted: The measurement was logged for later review.
+R000104,2026-08-23,west storage room,soil_sample,9.29,seconds,Recovery time noted: The duplicate sample remains available.
+R000105,2026-09-24,coastal archive,control_sample,18.99,ppt,Salinity noted: The seal was intact before transfer.
+R000106,2026-10-25,inland survey site,reference_vial,54.60,mS/cm,Conductivity noted: A retained control was checked during review.
+R000107,2026-11-26,river sampling point,sensor_record,34.45,score,Sample clarity noted: No visible change appeared during storage.
+R000108,2026-12-27,river sampling point,sealed_tube,23.75,score,Sequence quality noted: The seal was intact before transfer.
+R000109,2026-01-01,west storage room,archive_swab,35.97,score,Sample clarity noted: The reading was repeated after calibration.
+R000110,2026-02-02,north field station,control_sample,70.44,degrees C,Temperature noted: No visible change appeared during storage.
+R000111,2026-03-03,inland survey site,reference_vial,70.33,seconds,Recovery time noted: The sample stayed cool during transport.
+R000112,2026-04-04,north field station,control_sample,87.49,degrees C,Temperature noted: The sample stayed cool during transport.
+R000113,2026-05-05,river sampling point,surface_water,72.83,seconds,Recovery time noted: The reading was repeated after calibration.
+R000114,2026-06-06,coastal archive,reference_vial,34.60,percent,Storage humidity noted: No visible change appeared during storage.
+R000115,2026-07-07,north field station,surface_water,66.69,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000116,2026-08-08,north field station,sealed_tube,6.72,seconds,Recovery time noted: No visible change appeared during storage.
+R000117,2026-09-09,coastal archive,soil_sample,43.91,ppt,Salinity noted: The duplicate sample remains available.
+R000118,2026-10-10,central bench,reference_vial,76.13,mS/cm,Conductivity noted: The label matched the field notebook.
+R000119,2026-11-11,north field station,sensor_record,31.18,seconds,Recovery time noted: A retained control was checked during review.
+R000120,2026-12-12,glasshouse station,surface_water,49.44,ppt,Salinity noted: The reading was repeated after calibration.
+R000121,2026-01-13,estuary laboratory,river_water,56.14,score,Sequence quality noted: The measurement was logged for later review.
+R000122,2026-02-14,inland survey site,control_sample,11.96,NTU,Turbidity noted: No visible change appeared during storage.
+R000123,2026-03-15,glasshouse station,surface_water,53.74,seconds,Recovery time noted: No visible change appeared during storage.
+R000124,2026-04-16,river sampling point,archive_swab,81.94,NTU,Turbidity noted: The reading was repeated after calibration.
+R000125,2026-05-17,glasshouse station,soil_sample,57.20,score,Sample clarity noted: The sample stayed cool during transport.
+R000126,2026-06-18,river sampling point,surface_water,61.97,degrees C,Temperature noted: The label matched the field notebook.
+R000127,2026-07-19,west storage room,control_sample,21.84,NTU,Turbidity noted: The label matched the field notebook.
+R000128,2026-08-20,river sampling point,control_sample,89.57,NTU,Turbidity noted: The measurement was logged for later review.
+R000129,2026-09-21,inland survey site,soil_sample,64.10,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000130,2026-10-22,estuary laboratory,sensor_record,78.72,score,Sample clarity noted: No visible change appeared during storage.
+R000131,2026-11-23,inland survey site,soil_sample,12.53,degrees C,Temperature noted: The label matched the field notebook.
+R000132,2026-12-24,river sampling point,sealed_tube,28.10,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000133,2026-01-25,glasshouse station,soil_sample,11.07,ppt,Salinity noted: No visible change appeared during storage.
+R000134,2026-02-26,central bench,reference_vial,72.40,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000135,2026-03-27,glasshouse station,soil_sample,61.47,score,Sequence quality noted: The sample stayed cool during transport.
+R000136,2026-04-01,inland survey site,control_sample,25.91,percent,Storage humidity noted: The sample stayed cool during transport.
+R000137,2026-05-02,coastal archive,soil_sample,75.59,score,Sample clarity noted: A retained control was checked during review.
+R000138,2026-06-03,north field station,surface_water,88.88,score,Sequence quality noted: The sample stayed cool during transport.
+R000139,2026-07-04,estuary laboratory,river_water,19.48,degrees C,Temperature noted: No visible change appeared during storage.
+R000140,2026-08-05,estuary laboratory,soil_sample,2.70,score,Sample clarity noted: No visible change appeared during storage.
+R000141,2026-09-06,estuary laboratory,river_water,81.49,NTU,Turbidity noted: The seal was intact before transfer.
+R000142,2026-10-07,glasshouse station,surface_water,87.87,score,Sequence quality noted: The measurement was logged for later review.
+R000143,2026-11-08,coastal archive,sealed_tube,91.83,score,Sequence quality noted: The duplicate sample remains available.
+R000144,2026-12-09,west storage room,reference_vial,77.83,score,Sample clarity noted: The measurement was logged for later review.
+R000145,2026-01-10,inland survey site,sensor_record,5.97,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000146,2026-02-11,estuary laboratory,soil_sample,14.66,seconds,Recovery time noted: A retained control was checked during review.
+R000147,2026-03-12,coastal archive,sealed_tube,96.44,score,Sample clarity noted: No visible change appeared during storage.
+R000148,2026-04-13,estuary laboratory,river_water,57.56,score,Sequence quality noted: No visible change appeared during storage.
+R000149,2026-05-14,north field station,control_sample,62.17,seconds,Recovery time noted: The sample stayed cool during transport.
+R000150,2026-06-15,estuary laboratory,surface_water,15.45,NTU,Turbidity noted: A retained control was checked during review.
+R000151,2026-07-16,estuary laboratory,surface_water,3.44,ppt,Salinity noted: The label matched the field notebook.
+R000152,2026-08-17,inland survey site,sealed_tube,50.55,ppt,Salinity noted: The measurement was logged for later review.
+R000153,2026-09-18,west storage room,control_sample,86.51,score,Sample clarity noted: The duplicate sample remains available.
+R000154,2026-10-19,west storage room,sensor_record,95.67,score,Sample clarity noted: No visible change appeared during storage.
+R000155,2026-11-20,river sampling point,surface_water,5.43,NTU,Turbidity noted: The sample stayed cool during transport.
+R000156,2026-12-21,central bench,river_water,23.32,NTU,Turbidity noted: The seal was intact before transfer.
+R000157,2026-01-22,coastal archive,control_sample,28.02,score,Sequence quality noted: The label matched the field notebook.
+R000158,2026-02-23,coastal archive,reference_vial,61.59,NTU,Turbidity noted: A retained control was checked during review.
+R000159,2026-03-24,west storage room,surface_water,78.90,mS/cm,Conductivity noted: A retained control was checked during review.
+R000160,2026-04-25,glasshouse station,control_sample,65.91,percent,Storage humidity noted: The sample stayed cool during transport.
+R000161,2026-05-26,central bench,reference_vial,60.51,seconds,Recovery time noted: A retained control was checked during review.
+R000162,2026-06-27,glasshouse station,reference_vial,78.87,mS/cm,Conductivity noted: A retained control was checked during review.
+R000163,2026-07-01,north field station,soil_sample,41.96,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000164,2026-08-02,inland survey site,sealed_tube,91.31,degrees C,Temperature noted: The seal was intact before transfer.
+R000165,2026-09-03,north field station,surface_water,36.65,ppt,Salinity noted: The sample stayed cool during transport.
+R000166,2026-10-04,estuary laboratory,sealed_tube,56.20,NTU,Turbidity noted: The sample stayed cool during transport.
+R000167,2026-11-05,central bench,river_water,3.04,percent,Storage humidity noted: The measurement was logged for later review.
+R000168,2026-12-06,coastal archive,sensor_record,65.00,ppt,Salinity noted: A retained control was checked during review.
+R000169,2026-01-07,coastal archive,soil_sample,51.78,ppt,Salinity noted: The reading was repeated after calibration.
+R000170,2026-02-08,central bench,control_sample,64.92,score,Sequence quality noted: The seal was intact before transfer.
+R000171,2026-03-09,north field station,surface_water,62.57,percent,Storage humidity noted: The reading was repeated after calibration.
+R000172,2026-04-10,central bench,sealed_tube,39.86,seconds,Recovery time noted: A retained control was checked during review.
+R000173,2026-05-11,coastal archive,reference_vial,41.41,score,Sequence quality noted: The sample stayed cool during transport.
+R000174,2026-06-12,north field station,surface_water,25.34,seconds,Recovery time noted: A retained control was checked during review.
+R000175,2026-07-13,west storage room,sealed_tube,65.47,seconds,Recovery time noted: The seal was intact before transfer.
+R000176,2026-08-14,estuary laboratory,control_sample,49.33,percent,Storage humidity noted: The seal was intact before transfer.
+R000177,2026-09-15,west storage room,control_sample,67.65,NTU,Turbidity noted: The duplicate sample remains available.
+R000178,2026-10-16,central bench,archive_swab,59.90,mS/cm,Conductivity noted: The label matched the field notebook.
+R000179,2026-11-17,coastal archive,control_sample,35.10,NTU,Turbidity noted: The seal was intact before transfer.
+R000180,2026-12-18,glasshouse station,reference_vial,31.35,degrees C,Temperature noted: No visible change appeared during storage.
+R000181,2026-01-19,coastal archive,surface_water,88.76,score,Sequence quality noted: The duplicate sample remains available.
+R000182,2026-02-20,north field station,control_sample,5.12,degrees C,Temperature noted: The seal was intact before transfer.
+R000183,2026-03-21,glasshouse station,sensor_record,85.52,seconds,Recovery time noted: No visible change appeared during storage.
+R000184,2026-04-22,estuary laboratory,archive_swab,7.46,seconds,Recovery time noted: The seal was intact before transfer.
+R000185,2026-05-23,north field station,sensor_record,16.30,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000186,2026-06-24,north field station,soil_sample,47.39,mS/cm,Conductivity noted: The reading was repeated after calibration.
+R000187,2026-07-25,west storage room,sensor_record,8.95,ppt,Salinity noted: The label matched the field notebook.
+R000188,2026-08-26,west storage room,sensor_record,14.72,NTU,Turbidity noted: The sample stayed cool during transport.
+R000189,2026-09-27,north field station,surface_water,42.33,score,Sample clarity noted: No visible change appeared during storage.
+R000190,2026-10-01,estuary laboratory,soil_sample,12.66,score,Sample clarity noted: The label matched the field notebook.
+R000191,2026-11-02,coastal archive,surface_water,8.78,seconds,Recovery time noted: No visible change appeared during storage.
+R000192,2026-12-03,estuary laboratory,sensor_record,63.55,percent,Storage humidity noted: The label matched the field notebook.
+R000193,2026-01-04,coastal archive,sensor_record,54.28,ppt,Salinity noted: The sample stayed cool during transport.
+R000194,2026-02-05,inland survey site,control_sample,45.77,NTU,Turbidity noted: The measurement was logged for later review.
+R000195,2026-03-06,coastal archive,reference_vial,96.77,percent,Storage humidity noted: The reading was repeated after calibration.
+R000196,2026-04-07,west storage room,sealed_tube,38.79,score,Sample clarity noted: The seal was intact before transfer.
+R000197,2026-05-08,inland survey site,reference_vial,48.42,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000198,2026-06-09,coastal archive,control_sample,70.66,NTU,Turbidity noted: The seal was intact before transfer.
+R000199,2026-07-10,estuary laboratory,reference_vial,99.18,percent,Storage humidity noted: The duplicate sample remains available.
+R000200,2026-08-11,coastal archive,soil_sample,41.19,score,Sequence quality noted: A retained control was checked during review.
+R000201,2026-09-12,central bench,reference_vial,76.38,NTU,Turbidity noted: A retained control was checked during review.
+R000202,2026-10-13,central bench,soil_sample,3.10,score,Sample clarity noted: The seal was intact before transfer.
+R000203,2026-11-14,glasshouse station,sensor_record,52.33,NTU,Turbidity noted: The seal was intact before transfer.
+R000204,2026-12-15,river sampling point,surface_water,59.01,score,Sequence quality noted: The seal was intact before transfer.
+R000205,2026-01-16,estuary laboratory,sealed_tube,22.95,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000206,2026-02-17,glasshouse station,river_water,23.82,mS/cm,Conductivity noted: The measurement was logged for later review.
+R000207,2026-03-18,central bench,reference_vial,74.50,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000208,2026-04-19,glasshouse station,control_sample,71.24,score,Sample clarity noted: The seal was intact before transfer.
+R000209,2026-05-20,estuary laboratory,river_water,65.26,score,Sequence quality noted: The sample stayed cool during transport.
+R000210,2026-06-21,north field station,archive_swab,93.74,NTU,Turbidity noted: The seal was intact before transfer.
+R000211,2026-07-22,glasshouse station,sealed_tube,53.99,seconds,Recovery time noted: A retained control was checked during review.
+R000212,2026-08-23,estuary laboratory,reference_vial,10.12,percent,Storage humidity noted: The reading was repeated after calibration.
+R000213,2026-09-24,estuary laboratory,reference_vial,72.12,score,Sample clarity noted: The measurement was logged for later review.
+R000214,2026-10-25,coastal archive,sealed_tube,78.91,NTU,Turbidity noted: The sample stayed cool during transport.
+R000215,2026-11-26,west storage room,surface_water,35.08,mS/cm,Conductivity noted: The reading was repeated after calibration.
+R000216,2026-12-27,west storage room,reference_vial,63.83,NTU,Turbidity noted: No visible change appeared during storage.
+R000217,2026-01-01,estuary laboratory,sensor_record,69.74,score,Sample clarity noted: The sample stayed cool during transport.
+R000218,2026-02-02,central bench,soil_sample,93.20,degrees C,Temperature noted: The duplicate sample remains available.
+R000219,2026-03-03,central bench,control_sample,77.63,ppt,Salinity noted: The sample stayed cool during transport.
+R000220,2026-04-04,inland survey site,river_water,74.61,score,Sequence quality noted: The seal was intact before transfer.
+R000221,2026-05-05,inland survey site,river_water,38.89,degrees C,Temperature noted: The sample stayed cool during transport.
+R000222,2026-06-06,river sampling point,reference_vial,79.97,degrees C,Temperature noted: A retained control was checked during review.
+R000223,2026-07-07,inland survey site,surface_water,7.14,seconds,Recovery time noted: The reading was repeated after calibration.
+R000224,2026-08-08,inland survey site,surface_water,45.62,degrees C,Temperature noted: The measurement was logged for later review.
+R000225,2026-09-09,inland survey site,river_water,90.84,degrees C,Temperature noted: The label matched the field notebook.
+R000226,2026-10-10,central bench,control_sample,70.14,NTU,Turbidity noted: The sample stayed cool during transport.
+R000227,2026-11-11,river sampling point,soil_sample,1.38,score,Sample clarity noted: A retained control was checked during review.
+R000228,2026-12-12,north field station,soil_sample,15.38,score,Sample clarity noted: The seal was intact before transfer.
+R000229,2026-01-13,west storage room,river_water,13.64,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000230,2026-02-14,river sampling point,archive_swab,34.60,mS/cm,Conductivity noted: A retained control was checked during review.
+R000231,2026-03-15,north field station,surface_water,74.12,percent,Storage humidity noted: No visible change appeared during storage.
+R000232,2026-04-16,north field station,sensor_record,38.34,seconds,Recovery time noted: The measurement was logged for later review.
+R000233,2026-05-17,west storage room,sealed_tube,88.05,percent,Storage humidity noted: The seal was intact before transfer.
+R000234,2026-06-18,central bench,soil_sample,85.74,score,Sample clarity noted: No visible change appeared during storage.
+R000235,2026-07-19,inland survey site,archive_swab,62.86,percent,Storage humidity noted: The duplicate sample remains available.
+R000236,2026-08-20,glasshouse station,soil_sample,29.45,seconds,Recovery time noted: No visible change appeared during storage.
+R000237,2026-09-21,inland survey site,soil_sample,58.37,degrees C,Temperature noted: The duplicate sample remains available.
+R000238,2026-10-22,west storage room,sealed_tube,67.28,seconds,Recovery time noted: The label matched the field notebook.
+R000239,2026-11-23,central bench,surface_water,96.88,score,Sample clarity noted: The seal was intact before transfer.
+R000240,2026-12-24,central bench,river_water,62.71,score,Sequence quality noted: The seal was intact before transfer.
+R000241,2026-01-25,estuary laboratory,archive_swab,1.19,mS/cm,Conductivity noted: No visible change appeared during storage.
+R000242,2026-02-26,coastal archive,sensor_record,51.90,seconds,Recovery time noted: No visible change appeared during storage.
+R000243,2026-03-27,north field station,sensor_record,70.84,score,Sequence quality noted: The label matched the field notebook.
+R000244,2026-04-01,coastal archive,soil_sample,27.70,degrees C,Temperature noted: The measurement was logged for later review.
+R000245,2026-05-02,north field station,reference_vial,46.34,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000246,2026-06-03,river sampling point,archive_swab,35.63,ppt,Salinity noted: The duplicate sample remains available.
+R000247,2026-07-04,inland survey site,control_sample,49.45,ppt,Salinity noted: The label matched the field notebook.
+R000248,2026-08-05,north field station,control_sample,34.58,score,Sample clarity noted: The seal was intact before transfer.
+R000249,2026-09-06,river sampling point,surface_water,61.93,seconds,Recovery time noted: The measurement was logged for later review.
+R000250,2026-10-07,central bench,sealed_tube,45.08,seconds,Recovery time noted: The measurement was logged for later review.
+R000251,2026-11-08,west storage room,soil_sample,74.84,score,Sequence quality noted: The duplicate sample remains available.
+R000252,2026-12-09,central bench,archive_swab,85.13,ppt,Salinity noted: A retained control was checked during review.
+R000253,2026-01-10,river sampling point,sensor_record,57.73,ppt,Salinity noted: The duplicate sample remains available.
+R000254,2026-02-11,inland survey site,control_sample,61.82,seconds,Recovery time noted: The duplicate sample remains available.
+R000255,2026-03-12,estuary laboratory,surface_water,71.30,score,Sequence quality noted: No visible change appeared during storage.
+R000256,2026-04-13,estuary laboratory,archive_swab,97.15,seconds,Recovery time noted: No visible change appeared during storage.
+R000257,2026-05-14,glasshouse station,control_sample,98.59,degrees C,Temperature noted: A retained control was checked during review.
+R000258,2026-06-15,coastal archive,reference_vial,68.70,percent,Storage humidity noted: A retained control was checked during review.
+R000259,2026-07-16,inland survey site,archive_swab,45.57,ppt,Salinity noted: The sample stayed cool during transport.
+R000260,2026-08-17,inland survey site,archive_swab,68.13,ppt,Salinity noted: The reading was repeated after calibration.
+R000261,2026-09-18,estuary laboratory,soil_sample,57.97,NTU,Turbidity noted: The seal was intact before transfer.
+R000262,2026-10-19,inland survey site,sealed_tube,23.09,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000263,2026-11-20,estuary laboratory,sensor_record,2.34,mS/cm,Conductivity noted: The label matched the field notebook.
+R000264,2026-12-21,coastal archive,archive_swab,27.12,ppt,Salinity noted: The sample stayed cool during transport.
+R000265,2026-01-22,glasshouse station,control_sample,25.22,score,Sample clarity noted: A retained control was checked during review.
+R000266,2026-02-23,estuary laboratory,sensor_record,47.78,score,Sequence quality noted: The measurement was logged for later review.
+R000267,2026-03-24,west storage room,archive_swab,97.33,ppt,Salinity noted: The label matched the field notebook.
+R000268,2026-04-25,coastal archive,reference_vial,40.69,ppt,Salinity noted: The duplicate sample remains available.
+R000269,2026-05-26,inland survey site,reference_vial,62.32,degrees C,Temperature noted: A retained control was checked during review.
+R000270,2026-06-27,west storage room,river_water,73.05,mS/cm,Conductivity noted: The label matched the field notebook.
+R000271,2026-07-01,coastal archive,reference_vial,65.26,degrees C,Temperature noted: The measurement was logged for later review.
+R000272,2026-08-02,west storage room,reference_vial,75.21,percent,Storage humidity noted: The measurement was logged for later review.
+R000273,2026-09-03,estuary laboratory,river_water,86.63,degrees C,Temperature noted: A retained control was checked during review.
+R000274,2026-10-04,river sampling point,surface_water,9.48,ppt,Salinity noted: A retained control was checked during review.
+R000275,2026-11-05,glasshouse station,archive_swab,47.05,degrees C,Temperature noted: The measurement was logged for later review.
+R000276,2026-12-06,coastal archive,reference_vial,12.44,mS/cm,Conductivity noted: The reading was repeated after calibration.
+R000277,2026-01-07,inland survey site,archive_swab,56.51,degrees C,Temperature noted: The seal was intact before transfer.
+R000278,2026-02-08,west storage room,surface_water,97.71,score,Sequence quality noted: No visible change appeared during storage.
+R000279,2026-03-09,river sampling point,control_sample,19.84,percent,Storage humidity noted: The label matched the field notebook.
+R000280,2026-04-10,river sampling point,soil_sample,95.38,seconds,Recovery time noted: The sample stayed cool during transport.
+R000281,2026-05-11,north field station,sensor_record,77.05,percent,Storage humidity noted: The seal was intact before transfer.
+R000282,2026-06-12,central bench,sensor_record,58.88,NTU,Turbidity noted: No visible change appeared during storage.
+R000283,2026-07-13,inland survey site,archive_swab,11.30,mS/cm,Conductivity noted: The reading was repeated after calibration.
+R000284,2026-08-14,coastal archive,sealed_tube,73.89,score,Sample clarity noted: The reading was repeated after calibration.
+R000285,2026-09-15,central bench,sensor_record,50.68,percent,Storage humidity noted: No visible change appeared during storage.
+R000286,2026-10-16,estuary laboratory,river_water,82.68,score,Sample clarity noted: A retained control was checked during review.
+R000287,2026-11-17,glasshouse station,river_water,1.94,score,Sequence quality noted: The seal was intact before transfer.
+R000288,2026-12-18,coastal archive,surface_water,27.51,degrees C,Temperature noted: The sample stayed cool during transport.
+R000289,2026-01-19,coastal archive,control_sample,38.49,NTU,Turbidity noted: The duplicate sample remains available.
+R000290,2026-02-20,west storage room,reference_vial,76.17,mS/cm,Conductivity noted: A retained control was checked during review.
+R000291,2026-03-21,river sampling point,reference_vial,64.75,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000292,2026-04-22,inland survey site,sealed_tube,59.51,score,Sequence quality noted: The sample stayed cool during transport.
+R000293,2026-05-23,glasshouse station,surface_water,61.73,ppt,Salinity noted: The seal was intact before transfer.
+R000294,2026-06-24,estuary laboratory,surface_water,33.52,degrees C,Temperature noted: No visible change appeared during storage.
+R000295,2026-07-25,glasshouse station,archive_swab,48.59,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000296,2026-08-26,river sampling point,archive_swab,98.31,seconds,Recovery time noted: The duplicate sample remains available.
+R000297,2026-09-27,glasshouse station,reference_vial,75.51,score,Sequence quality noted: No visible change appeared during storage.
+R000298,2026-10-01,estuary laboratory,sealed_tube,88.35,score,Sequence quality noted: The label matched the field notebook.
+R000299,2026-11-02,north field station,control_sample,51.81,ppt,Salinity noted: A retained control was checked during review.
+R000300,2026-12-03,river sampling point,sealed_tube,24.20,NTU,Turbidity noted: The reading was repeated after calibration.
+R000301,2026-01-04,coastal archive,surface_water,14.52,score,Sample clarity noted: The duplicate sample remains available.
+R000302,2026-02-05,west storage room,river_water,43.35,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000303,2026-03-06,north field station,sensor_record,49.86,percent,Storage humidity noted: The reading was repeated after calibration.
+R000304,2026-04-07,north field station,river_water,89.22,percent,Storage humidity noted: The sample stayed cool during transport.
+R000305,2026-05-08,west storage room,sealed_tube,28.27,score,Sample clarity noted: The reading was repeated after calibration.
+R000306,2026-06-09,west storage room,soil_sample,36.16,percent,Storage humidity noted: The seal was intact before transfer.
+R000307,2026-07-10,west storage room,sealed_tube,69.88,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000308,2026-08-11,estuary laboratory,reference_vial,5.82,degrees C,Temperature noted: The reading was repeated after calibration.
+R000309,2026-09-12,coastal archive,sensor_record,90.75,NTU,Turbidity noted: The sample stayed cool during transport.
+R000310,2026-10-13,estuary laboratory,archive_swab,15.85,seconds,Recovery time noted: A retained control was checked during review.
+R000311,2026-11-14,estuary laboratory,reference_vial,26.31,NTU,Turbidity noted: The seal was intact before transfer.
+R000312,2026-12-15,glasshouse station,control_sample,73.58,NTU,Turbidity noted: The reading was repeated after calibration.
+R000313,2026-01-16,glasshouse station,archive_swab,96.07,seconds,Recovery time noted: The sample stayed cool during transport.
+R000314,2026-02-17,river sampling point,surface_water,0.90,percent,Storage humidity noted: The measurement was logged for later review.
+R000315,2026-03-18,west storage room,surface_water,45.40,degrees C,Temperature noted: The reading was repeated after calibration.
+R000316,2026-04-19,estuary laboratory,archive_swab,13.12,score,Sample clarity noted: A retained control was checked during review.
+R000317,2026-05-20,west storage room,reference_vial,98.97,ppt,Salinity noted: A retained control was checked during review.
+R000318,2026-06-21,west storage room,archive_swab,26.54,score,Sequence quality noted: No visible change appeared during storage.
+R000319,2026-07-22,inland survey site,control_sample,93.70,seconds,Recovery time noted: The sample stayed cool during transport.
+R000320,2026-08-23,west storage room,sealed_tube,64.79,ppt,Salinity noted: No visible change appeared during storage.
+R000321,2026-09-24,central bench,sensor_record,20.46,degrees C,Temperature noted: The measurement was logged for later review.
+R000322,2026-10-25,central bench,sensor_record,51.40,percent,Storage humidity noted: The label matched the field notebook.
+R000323,2026-11-26,glasshouse station,sealed_tube,66.29,seconds,Recovery time noted: A retained control was checked during review.
+R000324,2026-12-27,river sampling point,soil_sample,98.88,score,Sequence quality noted: The label matched the field notebook.
+R000325,2026-01-01,north field station,control_sample,62.98,percent,Storage humidity noted: The seal was intact before transfer.
+R000326,2026-02-02,coastal archive,soil_sample,29.66,ppt,Salinity noted: No visible change appeared during storage.
+R000327,2026-03-03,river sampling point,surface_water,80.82,NTU,Turbidity noted: The reading was repeated after calibration.
+R000328,2026-04-04,estuary laboratory,archive_swab,61.98,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000329,2026-05-05,inland survey site,sealed_tube,78.82,NTU,Turbidity noted: No visible change appeared during storage.
+R000330,2026-06-06,north field station,control_sample,73.72,mS/cm,Conductivity noted: The label matched the field notebook.
+R000331,2026-07-07,inland survey site,surface_water,91.19,score,Sequence quality noted: A retained control was checked during review.
+R000332,2026-08-08,glasshouse station,control_sample,42.45,ppt,Salinity noted: No visible change appeared during storage.
+R000333,2026-09-09,inland survey site,reference_vial,45.91,score,Sample clarity noted: The measurement was logged for later review.
+R000334,2026-10-10,inland survey site,reference_vial,0.27,ppt,Salinity noted: No visible change appeared during storage.
+R000335,2026-11-11,central bench,surface_water,29.30,score,Sequence quality noted: No visible change appeared during storage.
+R000336,2026-12-12,estuary laboratory,river_water,74.87,degrees C,Temperature noted: A retained control was checked during review.
+R000337,2026-01-13,west storage room,river_water,26.47,score,Sequence quality noted: The duplicate sample remains available.
+R000338,2026-02-14,coastal archive,archive_swab,61.94,ppt,Salinity noted: A retained control was checked during review.
+R000339,2026-03-15,glasshouse station,sensor_record,49.97,percent,Storage humidity noted: The duplicate sample remains available.
+R000340,2026-04-16,estuary laboratory,river_water,79.05,score,Sample clarity noted: No visible change appeared during storage.
+R000341,2026-05-17,coastal archive,control_sample,33.27,score,Sequence quality noted: The sample stayed cool during transport.
+R000342,2026-06-18,glasshouse station,reference_vial,92.51,ppt,Salinity noted: The duplicate sample remains available.
+R000343,2026-07-19,glasshouse station,surface_water,84.00,NTU,Turbidity noted: No visible change appeared during storage.
+R000344,2026-08-20,coastal archive,control_sample,3.16,score,Sequence quality noted: The label matched the field notebook.
+R000345,2026-09-21,central bench,control_sample,29.89,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000346,2026-10-22,central bench,archive_swab,64.92,score,Sequence quality noted: The measurement was logged for later review.
+R000347,2026-11-23,coastal archive,archive_swab,64.18,mS/cm,Conductivity noted: The measurement was logged for later review.
+R000348,2026-12-24,glasshouse station,river_water,51.12,score,Sample clarity noted: The measurement was logged for later review.
+R000349,2026-01-25,central bench,sensor_record,89.85,ppt,Salinity noted: A retained control was checked during review.
+R000350,2026-02-26,inland survey site,river_water,4.95,score,Sequence quality noted: The seal was intact before transfer.
+R000351,2026-03-27,river sampling point,surface_water,93.24,degrees C,Temperature noted: The sample stayed cool during transport.
+R000352,2026-04-01,central bench,sensor_record,95.62,NTU,Turbidity noted: The seal was intact before transfer.
+R000353,2026-05-02,glasshouse station,river_water,25.50,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000354,2026-06-03,inland survey site,river_water,28.19,seconds,Recovery time noted: No visible change appeared during storage.
+R000355,2026-07-04,estuary laboratory,soil_sample,73.41,percent,Storage humidity noted: No visible change appeared during storage.
+R000356,2026-08-05,coastal archive,surface_water,47.34,score,Sample clarity noted: The measurement was logged for later review.
+R000357,2026-09-06,river sampling point,archive_swab,36.10,seconds,Recovery time noted: The duplicate sample remains available.
+R000358,2026-10-07,estuary laboratory,river_water,12.83,NTU,Turbidity noted: The seal was intact before transfer.
+R000359,2026-11-08,north field station,control_sample,55.80,NTU,Turbidity noted: No visible change appeared during storage.
+R000360,2026-12-09,inland survey site,archive_swab,96.36,degrees C,Temperature noted: The seal was intact before transfer.
+R000361,2026-01-10,estuary laboratory,reference_vial,13.75,percent,Storage humidity noted: No visible change appeared during storage.
+R000362,2026-02-11,estuary laboratory,surface_water,99.18,percent,Storage humidity noted: The seal was intact before transfer.
+R000363,2026-03-12,coastal archive,surface_water,3.81,NTU,Turbidity noted: The duplicate sample remains available.
+R000364,2026-04-13,north field station,river_water,66.81,seconds,Recovery time noted: The label matched the field notebook.
+R000365,2026-05-14,coastal archive,sensor_record,99.56,score,Sample clarity noted: The label matched the field notebook.
+R000366,2026-06-15,west storage room,archive_swab,2.56,mS/cm,Conductivity noted: No visible change appeared during storage.
+R000367,2026-07-16,coastal archive,control_sample,17.68,percent,Storage humidity noted: No visible change appeared during storage.
+R000368,2026-08-17,inland survey site,river_water,89.72,mS/cm,Conductivity noted: The label matched the field notebook.
+R000369,2026-09-18,coastal archive,surface_water,54.94,percent,Storage humidity noted: The seal was intact before transfer.
+R000370,2026-10-19,coastal archive,sealed_tube,93.08,ppt,Salinity noted: The reading was repeated after calibration.
+R000371,2026-11-20,north field station,control_sample,22.88,score,Sample clarity noted: The seal was intact before transfer.
+R000372,2026-12-21,north field station,river_water,41.44,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000373,2026-01-22,estuary laboratory,sensor_record,48.74,degrees C,Temperature noted: The duplicate sample remains available.
+R000374,2026-02-23,inland survey site,control_sample,12.14,score,Sample clarity noted: A retained control was checked during review.
+R000375,2026-03-24,central bench,river_water,32.34,NTU,Turbidity noted: A retained control was checked during review.
+R000376,2026-04-25,inland survey site,sealed_tube,70.63,ppt,Salinity noted: The measurement was logged for later review.
+R000377,2026-05-26,west storage room,reference_vial,59.89,ppt,Salinity noted: The reading was repeated after calibration.
+R000378,2026-06-27,inland survey site,reference_vial,63.20,score,Sample clarity noted: The measurement was logged for later review.
+R000379,2026-07-01,central bench,sealed_tube,25.51,percent,Storage humidity noted: The measurement was logged for later review.
+R000380,2026-08-02,coastal archive,river_water,76.70,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000381,2026-09-03,north field station,surface_water,76.84,score,Sample clarity noted: The duplicate sample remains available.
+R000382,2026-10-04,estuary laboratory,river_water,58.53,percent,Storage humidity noted: The sample stayed cool during transport.
+R000383,2026-11-05,estuary laboratory,river_water,67.98,mS/cm,Conductivity noted: The measurement was logged for later review.
+R000384,2026-12-06,central bench,sealed_tube,72.21,ppt,Salinity noted: A retained control was checked during review.
+R000385,2026-01-07,central bench,soil_sample,1.00,NTU,Turbidity noted: The seal was intact before transfer.
+R000386,2026-02-08,west storage room,sensor_record,56.36,score,Sequence quality noted: The measurement was logged for later review.
+R000387,2026-03-09,north field station,sealed_tube,98.57,seconds,Recovery time noted: The reading was repeated after calibration.
+R000388,2026-04-10,west storage room,sensor_record,36.42,percent,Storage humidity noted: No visible change appeared during storage.
+R000389,2026-05-11,river sampling point,control_sample,94.39,NTU,Turbidity noted: The reading was repeated after calibration.
+R000390,2026-06-12,coastal archive,soil_sample,52.66,score,Sample clarity noted: The reading was repeated after calibration.
+R000391,2026-07-13,central bench,soil_sample,7.21,seconds,Recovery time noted: The seal was intact before transfer.
+R000392,2026-08-14,west storage room,river_water,22.85,percent,Storage humidity noted: The sample stayed cool during transport.
+R000393,2026-09-15,estuary laboratory,reference_vial,10.08,degrees C,Temperature noted: The measurement was logged for later review.
+R000394,2026-10-16,west storage room,sensor_record,81.47,score,Sample clarity noted: The measurement was logged for later review.
+R000395,2026-11-17,west storage room,reference_vial,3.43,percent,Storage humidity noted: The measurement was logged for later review.
+R000396,2026-12-18,inland survey site,reference_vial,36.05,seconds,Recovery time noted: The reading was repeated after calibration.
+R000397,2026-01-19,north field station,soil_sample,27.48,mS/cm,Conductivity noted: The label matched the field notebook.
+R000398,2026-02-20,river sampling point,sensor_record,31.83,seconds,Recovery time noted: The seal was intact before transfer.
+R000399,2026-03-21,glasshouse station,surface_water,5.50,mS/cm,Conductivity noted: A retained control was checked during review.
+R000400,2026-04-22,inland survey site,surface_water,84.33,mS/cm,Conductivity noted: No visible change appeared during storage.
+R000401,2026-05-23,glasshouse station,river_water,63.04,score,Sequence quality noted: The measurement was logged for later review.
+R000402,2026-06-24,inland survey site,river_water,99.32,score,Sequence quality noted: No visible change appeared during storage.
+R000403,2026-07-25,central bench,archive_swab,56.55,degrees C,Temperature noted: A retained control was checked during review.
+R000404,2026-08-26,inland survey site,reference_vial,81.56,degrees C,Temperature noted: The reading was repeated after calibration.
+R000405,2026-09-27,inland survey site,control_sample,11.40,ppt,Salinity noted: The seal was intact before transfer.
+R000406,2026-10-01,glasshouse station,surface_water,87.78,ppt,Salinity noted: The sample stayed cool during transport.
+R000407,2026-11-02,west storage room,sensor_record,64.09,ppt,Salinity noted: The sample stayed cool during transport.
+R000408,2026-12-03,river sampling point,river_water,9.36,score,Sample clarity noted: The reading was repeated after calibration.
+R000409,2026-01-04,river sampling point,archive_swab,66.37,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000410,2026-02-05,central bench,archive_swab,20.09,score,Sample clarity noted: The duplicate sample remains available.
+R000411,2026-03-06,west storage room,soil_sample,90.85,percent,Storage humidity noted: A retained control was checked during review.
+R000412,2026-04-07,west storage room,river_water,2.88,percent,Storage humidity noted: A retained control was checked during review.
+R000413,2026-05-08,inland survey site,archive_swab,42.87,ppt,Salinity noted: No visible change appeared during storage.
+R000414,2026-06-09,central bench,surface_water,66.44,degrees C,Temperature noted: The reading was repeated after calibration.
+R000415,2026-07-10,central bench,control_sample,4.15,seconds,Recovery time noted: The reading was repeated after calibration.
+R000416,2026-08-11,inland survey site,archive_swab,17.78,percent,Storage humidity noted: The label matched the field notebook.
+R000417,2026-09-12,inland survey site,archive_swab,21.13,ppt,Salinity noted: The measurement was logged for later review.
+R000418,2026-10-13,west storage room,reference_vial,9.58,NTU,Turbidity noted: The measurement was logged for later review.
+R000419,2026-11-14,estuary laboratory,reference_vial,93.99,percent,Storage humidity noted: A retained control was checked during review.
+R000420,2026-12-15,coastal archive,reference_vial,42.61,degrees C,Temperature noted: The measurement was logged for later review.
+R000421,2026-01-16,glasshouse station,surface_water,86.92,NTU,Turbidity noted: No visible change appeared during storage.
+R000422,2026-02-17,glasshouse station,surface_water,20.03,NTU,Turbidity noted: No visible change appeared during storage.
+R000423,2026-03-18,glasshouse station,control_sample,3.34,ppt,Salinity noted: The sample stayed cool during transport.
+R000424,2026-04-19,inland survey site,reference_vial,63.10,degrees C,Temperature noted: No visible change appeared during storage.
+R000425,2026-05-20,glasshouse station,sealed_tube,66.40,score,Sample clarity noted: The seal was intact before transfer.
+R000426,2026-06-21,coastal archive,surface_water,99.03,seconds,Recovery time noted: The seal was intact before transfer.
+R000427,2026-07-22,north field station,sealed_tube,90.27,degrees C,Temperature noted: No visible change appeared during storage.
+R000428,2026-08-23,west storage room,control_sample,40.69,score,Sample clarity noted: The seal was intact before transfer.
+R000429,2026-09-24,central bench,river_water,22.46,score,Sequence quality noted: No visible change appeared during storage.
+R000430,2026-10-25,inland survey site,surface_water,4.89,ppt,Salinity noted: A retained control was checked during review.
+R000431,2026-11-26,north field station,sealed_tube,61.99,score,Sequence quality noted: The duplicate sample remains available.
+R000432,2026-12-27,river sampling point,soil_sample,14.01,score,Sample clarity noted: The label matched the field notebook.
+R000433,2026-01-01,river sampling point,archive_swab,33.49,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000434,2026-02-02,north field station,river_water,88.37,score,Sample clarity noted: The seal was intact before transfer.
+R000435,2026-03-03,glasshouse station,control_sample,81.13,degrees C,Temperature noted: The reading was repeated after calibration.
+R000436,2026-04-04,west storage room,reference_vial,25.18,NTU,Turbidity noted: The seal was intact before transfer.
+R000437,2026-05-05,estuary laboratory,surface_water,29.85,ppt,Salinity noted: The duplicate sample remains available.
+R000438,2026-06-06,inland survey site,sensor_record,11.88,degrees C,Temperature noted: The reading was repeated after calibration.
+R000439,2026-07-07,glasshouse station,sensor_record,28.39,score,Sequence quality noted: The duplicate sample remains available.
+R000440,2026-08-08,river sampling point,control_sample,38.59,percent,Storage humidity noted: The measurement was logged for later review.
+R000441,2026-09-09,west storage room,sealed_tube,80.41,ppt,Salinity noted: The duplicate sample remains available.
+R000442,2026-10-10,estuary laboratory,reference_vial,71.84,degrees C,Temperature noted: No visible change appeared during storage.
+R000443,2026-11-11,central bench,surface_water,41.27,NTU,Turbidity noted: The duplicate sample remains available.
+R000444,2026-12-12,north field station,sealed_tube,93.03,mS/cm,Conductivity noted: No visible change appeared during storage.
+R000445,2026-01-13,glasshouse station,soil_sample,24.15,ppt,Salinity noted: The reading was repeated after calibration.
+R000446,2026-02-14,inland survey site,sealed_tube,78.51,mS/cm,Conductivity noted: The measurement was logged for later review.
+R000447,2026-03-15,central bench,soil_sample,28.39,seconds,Recovery time noted: The measurement was logged for later review.
+R000448,2026-04-16,estuary laboratory,archive_swab,2.40,mS/cm,Conductivity noted: The reading was repeated after calibration.
+R000449,2026-05-17,estuary laboratory,archive_swab,73.52,percent,Storage humidity noted: The sample stayed cool during transport.
+R000450,2026-06-18,inland survey site,soil_sample,83.96,score,Sample clarity noted: The duplicate sample remains available.
+R000451,2026-07-19,inland survey site,control_sample,66.58,ppt,Salinity noted: The measurement was logged for later review.
+R000452,2026-08-20,north field station,sensor_record,37.35,score,Sequence quality noted: The sample stayed cool during transport.
+R000453,2026-09-21,west storage room,archive_swab,52.57,seconds,Recovery time noted: The seal was intact before transfer.
+R000454,2026-10-22,glasshouse station,sealed_tube,90.33,degrees C,Temperature noted: No visible change appeared during storage.
+R000455,2026-11-23,estuary laboratory,reference_vial,53.42,NTU,Turbidity noted: The measurement was logged for later review.
+R000456,2026-12-24,north field station,sensor_record,35.88,ppt,Salinity noted: The sample stayed cool during transport.
+R000457,2026-01-25,central bench,river_water,10.61,score,Sample clarity noted: The measurement was logged for later review.
+R000458,2026-02-26,inland survey site,soil_sample,94.05,score,Sequence quality noted: The measurement was logged for later review.
+R000459,2026-03-27,estuary laboratory,control_sample,56.36,seconds,Recovery time noted: The measurement was logged for later review.
+R000460,2026-04-01,inland survey site,river_water,93.85,score,Sequence quality noted: The reading was repeated after calibration.
+R000461,2026-05-02,river sampling point,soil_sample,54.48,mS/cm,Conductivity noted: No visible change appeared during storage.
+R000462,2026-06-03,estuary laboratory,reference_vial,8.85,NTU,Turbidity noted: The reading was repeated after calibration.
+R000463,2026-07-04,north field station,reference_vial,76.43,score,Sample clarity noted: A retained control was checked during review.
+R000464,2026-08-05,river sampling point,reference_vial,76.34,score,Sequence quality noted: The reading was repeated after calibration.
+R000465,2026-09-06,estuary laboratory,river_water,37.30,degrees C,Temperature noted: The sample stayed cool during transport.
+R000466,2026-10-07,coastal archive,reference_vial,45.81,score,Sequence quality noted: The label matched the field notebook.
+R000467,2026-11-08,estuary laboratory,control_sample,41.31,NTU,Turbidity noted: The reading was repeated after calibration.
+R000468,2026-12-09,inland survey site,archive_swab,13.05,degrees C,Temperature noted: The measurement was logged for later review.
+R000469,2026-01-10,west storage room,sensor_record,37.17,score,Sequence quality noted: The seal was intact before transfer.
+R000470,2026-02-11,estuary laboratory,archive_swab,16.57,ppt,Salinity noted: The reading was repeated after calibration.
+R000471,2026-03-12,west storage room,sealed_tube,83.26,degrees C,Temperature noted: No visible change appeared during storage.
+R000472,2026-04-13,inland survey site,sealed_tube,37.55,score,Sample clarity noted: The measurement was logged for later review.
+R000473,2026-05-14,central bench,soil_sample,2.79,percent,Storage humidity noted: The sample stayed cool during transport.
+R000474,2026-06-15,central bench,river_water,98.10,seconds,Recovery time noted: No visible change appeared during storage.
+R000475,2026-07-16,inland survey site,surface_water,74.28,NTU,Turbidity noted: The measurement was logged for later review.
+R000476,2026-08-17,coastal archive,reference_vial,62.69,score,Sequence quality noted: The reading was repeated after calibration.
+R000477,2026-09-18,west storage room,reference_vial,60.08,NTU,Turbidity noted: No visible change appeared during storage.
+R000478,2026-10-19,river sampling point,sensor_record,76.89,score,Sequence quality noted: No visible change appeared during storage.
+R000479,2026-11-20,glasshouse station,river_water,26.13,degrees C,Temperature noted: No visible change appeared during storage.
+R000480,2026-12-21,river sampling point,sealed_tube,65.69,score,Sample clarity noted: The seal was intact before transfer.
+R000481,2026-01-22,river sampling point,control_sample,78.04,ppt,Salinity noted: The sample stayed cool during transport.
+R000482,2026-02-23,estuary laboratory,sensor_record,95.81,NTU,Turbidity noted: The measurement was logged for later review.
+R000483,2026-03-24,glasshouse station,surface_water,59.64,seconds,Recovery time noted: The sample stayed cool during transport.
+R000484,2026-04-25,inland survey site,sealed_tube,29.15,score,Sample clarity noted: The measurement was logged for later review.
+R000485,2026-05-26,north field station,sealed_tube,17.06,seconds,Recovery time noted: A retained control was checked during review.
+R000486,2026-06-27,river sampling point,sensor_record,53.48,score,Sample clarity noted: The reading was repeated after calibration.
+R000487,2026-07-01,glasshouse station,soil_sample,36.51,score,Sample clarity noted: The label matched the field notebook.
+R000488,2026-08-02,estuary laboratory,reference_vial,78.40,percent,Storage humidity noted: The label matched the field notebook.
+R000489,2026-09-03,coastal archive,river_water,91.79,ppt,Salinity noted: A retained control was checked during review.
+R000490,2026-10-04,west storage room,control_sample,19.73,NTU,Turbidity noted: A retained control was checked during review.
+R000491,2026-11-05,river sampling point,control_sample,27.41,score,Sequence quality noted: The measurement was logged for later review.
+R000492,2026-12-06,north field station,soil_sample,36.07,score,Sequence quality noted: The measurement was logged for later review.
+R000493,2026-01-07,west storage room,control_sample,58.80,score,Sequence quality noted: The sample stayed cool during transport.
+R000494,2026-02-08,inland survey site,control_sample,7.58,percent,Storage humidity noted: The seal was intact before transfer.
+R000495,2026-03-09,river sampling point,river_water,67.99,score,Sample clarity noted: The label matched the field notebook.
+R000496,2026-04-10,west storage room,soil_sample,69.91,ppt,Salinity noted: The measurement was logged for later review.
+R000497,2026-05-11,estuary laboratory,river_water,52.21,score,Sample clarity noted: The seal was intact before transfer.
+R000498,2026-06-12,west storage room,sealed_tube,28.99,degrees C,Temperature noted: The reading was repeated after calibration.
+R000499,2026-07-13,north field station,river_water,12.14,NTU,Turbidity noted: The label matched the field notebook.
+R000500,2026-08-14,west storage room,soil_sample,53.25,ppt,Salinity noted: The duplicate sample remains available.
+R000501,2026-09-15,west storage room,surface_water,93.90,percent,Storage humidity noted: The duplicate sample remains available.
+R000502,2026-10-16,north field station,soil_sample,6.20,score,Sequence quality noted: A retained control was checked during review.
+R000503,2026-11-17,west storage room,soil_sample,57.74,ppt,Salinity noted: The label matched the field notebook.
+R000504,2026-12-18,central bench,control_sample,18.61,ppt,Salinity noted: The sample stayed cool during transport.
+R000505,2026-01-19,estuary laboratory,river_water,22.10,score,Sample clarity noted: The duplicate sample remains available.
+R000506,2026-02-20,glasshouse station,river_water,48.90,score,Sequence quality noted: The label matched the field notebook.
+R000507,2026-03-21,west storage room,reference_vial,66.69,ppt,Salinity noted: The reading was repeated after calibration.
+R000508,2026-04-22,west storage room,river_water,84.11,NTU,Turbidity noted: The reading was repeated after calibration.
+R000509,2026-05-23,west storage room,control_sample,57.45,degrees C,Temperature noted: The sample stayed cool during transport.
+R000510,2026-06-24,central bench,soil_sample,83.24,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000511,2026-07-25,inland survey site,sealed_tube,52.13,score,Sample clarity noted: The seal was intact before transfer.
+R000512,2026-08-26,inland survey site,sealed_tube,30.88,percent,Storage humidity noted: The duplicate sample remains available.
+R000513,2026-09-27,coastal archive,archive_swab,63.29,ppt,Salinity noted: The reading was repeated after calibration.
+R000514,2026-10-01,north field station,control_sample,36.75,score,Sample clarity noted: The duplicate sample remains available.
+R000515,2026-11-02,glasshouse station,sealed_tube,88.85,NTU,Turbidity noted: The label matched the field notebook.
+R000516,2026-12-03,glasshouse station,archive_swab,54.62,seconds,Recovery time noted: The duplicate sample remains available.
+R000517,2026-01-04,estuary laboratory,reference_vial,77.98,score,Sample clarity noted: The duplicate sample remains available.
+R000518,2026-02-05,central bench,sensor_record,52.87,NTU,Turbidity noted: The seal was intact before transfer.
+R000519,2026-03-06,central bench,sensor_record,62.03,degrees C,Temperature noted: The measurement was logged for later review.
+R000520,2026-04-07,north field station,sealed_tube,29.76,degrees C,Temperature noted: The label matched the field notebook.
+R000521,2026-05-08,inland survey site,river_water,52.24,seconds,Recovery time noted: The sample stayed cool during transport.
+R000522,2026-06-09,west storage room,control_sample,16.87,score,Sample clarity noted: A retained control was checked during review.
+R000523,2026-07-10,inland survey site,surface_water,30.97,seconds,Recovery time noted: The reading was repeated after calibration.
+R000524,2026-08-11,central bench,reference_vial,11.03,seconds,Recovery time noted: No visible change appeared during storage.
+R000525,2026-09-12,west storage room,archive_swab,6.97,mS/cm,Conductivity noted: The measurement was logged for later review.
+R000526,2026-10-13,inland survey site,reference_vial,85.48,score,Sequence quality noted: The reading was repeated after calibration.
+R000527,2026-11-14,river sampling point,sealed_tube,80.39,percent,Storage humidity noted: The reading was repeated after calibration.
+R000528,2026-12-15,estuary laboratory,river_water,76.46,score,Sample clarity noted: The reading was repeated after calibration.
+R000529,2026-01-16,river sampling point,sensor_record,13.24,seconds,Recovery time noted: The label matched the field notebook.
+R000530,2026-02-17,north field station,control_sample,24.52,degrees C,Temperature noted: The seal was intact before transfer.
+R000531,2026-03-18,inland survey site,surface_water,50.43,NTU,Turbidity noted: The reading was repeated after calibration.
+R000532,2026-04-19,glasshouse station,surface_water,15.19,degrees C,Temperature noted: The duplicate sample remains available.
+R000533,2026-05-20,river sampling point,soil_sample,34.20,score,Sequence quality noted: The seal was intact before transfer.
+R000534,2026-06-21,central bench,reference_vial,38.18,score,Sample clarity noted: The measurement was logged for later review.
+R000535,2026-07-22,inland survey site,sealed_tube,57.02,ppt,Salinity noted: No visible change appeared during storage.
+R000536,2026-08-23,north field station,river_water,85.27,score,Sequence quality noted: The label matched the field notebook.
+R000537,2026-09-24,west storage room,sealed_tube,65.07,score,Sample clarity noted: No visible change appeared during storage.
+R000538,2026-10-25,north field station,archive_swab,50.07,score,Sequence quality noted: No visible change appeared during storage.
+R000539,2026-11-26,river sampling point,control_sample,7.27,percent,Storage humidity noted: The reading was repeated after calibration.
+R000540,2026-12-27,north field station,archive_swab,17.38,ppt,Salinity noted: The seal was intact before transfer.
+R000541,2026-01-01,north field station,sealed_tube,44.99,score,Sequence quality noted: The reading was repeated after calibration.
+R000542,2026-02-02,central bench,surface_water,33.98,score,Sequence quality noted: The seal was intact before transfer.
+R000543,2026-03-03,estuary laboratory,archive_swab,62.54,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000544,2026-04-04,inland survey site,sealed_tube,60.78,mS/cm,Conductivity noted: No visible change appeared during storage.
+R000545,2026-05-05,north field station,surface_water,78.08,score,Sequence quality noted: The label matched the field notebook.
+R000546,2026-06-06,central bench,reference_vial,48.20,ppt,Salinity noted: A retained control was checked during review.
+R000547,2026-07-07,inland survey site,river_water,56.87,NTU,Turbidity noted: The label matched the field notebook.
+R000548,2026-08-08,river sampling point,soil_sample,80.34,score,Sequence quality noted: The seal was intact before transfer.
+R000549,2026-09-09,central bench,soil_sample,36.05,score,Sample clarity noted: A retained control was checked during review.
+R000550,2026-10-10,estuary laboratory,surface_water,8.34,score,Sample clarity noted: A retained control was checked during review.
+R000551,2026-11-11,west storage room,control_sample,66.67,percent,Storage humidity noted: The seal was intact before transfer.
+R000552,2026-12-12,inland survey site,river_water,65.31,mS/cm,Conductivity noted: A retained control was checked during review.
+R000553,2026-01-13,north field station,sensor_record,62.89,seconds,Recovery time noted: A retained control was checked during review.
+R000554,2026-02-14,river sampling point,sensor_record,16.10,ppt,Salinity noted: The sample stayed cool during transport.
+R000555,2026-03-15,north field station,surface_water,48.99,ppt,Salinity noted: The reading was repeated after calibration.
+R000556,2026-04-16,inland survey site,surface_water,40.15,degrees C,Temperature noted: The measurement was logged for later review.
+R000557,2026-05-17,west storage room,sensor_record,0.99,score,Sequence quality noted: The duplicate sample remains available.
+R000558,2026-06-18,central bench,reference_vial,32.10,percent,Storage humidity noted: The seal was intact before transfer.
+R000559,2026-07-19,north field station,river_water,9.01,score,Sequence quality noted: The label matched the field notebook.
+R000560,2026-08-20,central bench,reference_vial,18.24,degrees C,Temperature noted: A retained control was checked during review.
+R000561,2026-09-21,north field station,sensor_record,88.42,mS/cm,Conductivity noted: No visible change appeared during storage.
+R000562,2026-10-22,central bench,control_sample,32.79,ppt,Salinity noted: The sample stayed cool during transport.
+R000563,2026-11-23,inland survey site,reference_vial,48.13,percent,Storage humidity noted: The label matched the field notebook.
+R000564,2026-12-24,west storage room,river_water,50.50,score,Sequence quality noted: The sample stayed cool during transport.
+R000565,2026-01-25,west storage room,surface_water,97.47,NTU,Turbidity noted: The label matched the field notebook.
+R000566,2026-02-26,coastal archive,reference_vial,43.02,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000567,2026-03-27,estuary laboratory,control_sample,33.90,NTU,Turbidity noted: The sample stayed cool during transport.
+R000568,2026-04-01,coastal archive,soil_sample,98.36,seconds,Recovery time noted: The seal was intact before transfer.
+R000569,2026-05-02,river sampling point,sealed_tube,71.71,seconds,Recovery time noted: The label matched the field notebook.
+R000570,2026-06-03,river sampling point,soil_sample,5.88,mS/cm,Conductivity noted: The measurement was logged for later review.
+R000571,2026-07-04,coastal archive,control_sample,73.32,ppt,Salinity noted: A retained control was checked during review.
+R000572,2026-08-05,west storage room,river_water,79.64,score,Sequence quality noted: No visible change appeared during storage.
+R000573,2026-09-06,inland survey site,archive_swab,89.81,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000574,2026-10-07,glasshouse station,archive_swab,13.06,NTU,Turbidity noted: The sample stayed cool during transport.
+R000575,2026-11-08,inland survey site,soil_sample,95.97,seconds,Recovery time noted: The measurement was logged for later review.
+R000576,2026-12-09,glasshouse station,reference_vial,92.01,ppt,Salinity noted: The seal was intact before transfer.
+R000577,2026-01-10,north field station,archive_swab,63.07,seconds,Recovery time noted: The duplicate sample remains available.
+R000578,2026-02-11,north field station,sealed_tube,17.74,seconds,Recovery time noted: The reading was repeated after calibration.
+R000579,2026-03-12,river sampling point,sealed_tube,49.89,seconds,Recovery time noted: The duplicate sample remains available.
+R000580,2026-04-13,coastal archive,soil_sample,26.03,NTU,Turbidity noted: A retained control was checked during review.
+R000581,2026-05-14,glasshouse station,sealed_tube,30.54,score,Sample clarity noted: The sample stayed cool during transport.
+R000582,2026-06-15,central bench,control_sample,87.09,mS/cm,Conductivity noted: The reading was repeated after calibration.
+R000583,2026-07-16,inland survey site,reference_vial,43.04,score,Sample clarity noted: The sample stayed cool during transport.
+R000584,2026-08-17,west storage room,river_water,17.62,degrees C,Temperature noted: The sample stayed cool during transport.
+R000585,2026-09-18,north field station,sensor_record,38.10,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000586,2026-10-19,central bench,surface_water,77.54,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000587,2026-11-20,inland survey site,archive_swab,11.54,score,Sequence quality noted: No visible change appeared during storage.
+R000588,2026-12-21,central bench,sensor_record,54.18,score,Sequence quality noted: The measurement was logged for later review.
+R000589,2026-01-22,coastal archive,river_water,64.40,score,Sequence quality noted: The measurement was logged for later review.
+R000590,2026-02-23,glasshouse station,soil_sample,82.90,score,Sample clarity noted: The measurement was logged for later review.
+R000591,2026-03-24,central bench,sensor_record,80.42,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000592,2026-04-25,west storage room,reference_vial,63.30,degrees C,Temperature noted: The seal was intact before transfer.
+R000593,2026-05-26,glasshouse station,sensor_record,54.61,percent,Storage humidity noted: The duplicate sample remains available.
+R000594,2026-06-27,river sampling point,surface_water,18.41,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000595,2026-07-01,glasshouse station,river_water,96.48,score,Sequence quality noted: The measurement was logged for later review.
+R000596,2026-08-02,north field station,reference_vial,35.00,mS/cm,Conductivity noted: The measurement was logged for later review.
+R000597,2026-09-03,inland survey site,soil_sample,18.06,percent,Storage humidity noted: The sample stayed cool during transport.
+R000598,2026-10-04,north field station,archive_swab,47.81,ppt,Salinity noted: The duplicate sample remains available.
+R000599,2026-11-05,estuary laboratory,sensor_record,13.04,seconds,Recovery time noted: A retained control was checked during review.
+R000600,2026-12-06,north field station,sensor_record,83.86,NTU,Turbidity noted: A retained control was checked during review.
+R000601,2026-01-07,glasshouse station,soil_sample,58.78,ppt,Salinity noted: A retained control was checked during review.
+R000602,2026-02-08,river sampling point,control_sample,8.10,score,Sample clarity noted: The sample stayed cool during transport.
+R000603,2026-03-09,glasshouse station,sensor_record,44.03,seconds,Recovery time noted: No visible change appeared during storage.
+R000604,2026-04-10,inland survey site,archive_swab,21.42,ppt,Salinity noted: The duplicate sample remains available.
+R000605,2026-05-11,central bench,river_water,43.57,degrees C,Temperature noted: The measurement was logged for later review.
+R000606,2026-06-12,estuary laboratory,soil_sample,4.40,seconds,Recovery time noted: The duplicate sample remains available.
+R000607,2026-07-13,glasshouse station,reference_vial,57.90,degrees C,Temperature noted: The label matched the field notebook.
+R000608,2026-08-14,west storage room,reference_vial,10.29,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000609,2026-09-15,west storage room,archive_swab,58.31,NTU,Turbidity noted: The reading was repeated after calibration.
+R000610,2026-10-16,central bench,archive_swab,13.08,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000611,2026-11-17,west storage room,sensor_record,34.27,percent,Storage humidity noted: No visible change appeared during storage.
+R000612,2026-12-18,inland survey site,archive_swab,70.60,seconds,Recovery time noted: No visible change appeared during storage.
+R000613,2026-01-19,estuary laboratory,soil_sample,88.50,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000614,2026-02-20,coastal archive,sealed_tube,62.61,score,Sample clarity noted: No visible change appeared during storage.
+R000615,2026-03-21,river sampling point,reference_vial,41.67,NTU,Turbidity noted: The seal was intact before transfer.
+R000616,2026-04-22,central bench,river_water,30.22,degrees C,Temperature noted: A retained control was checked during review.
+R000617,2026-05-23,inland survey site,reference_vial,10.80,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000618,2026-06-24,river sampling point,sealed_tube,52.47,NTU,Turbidity noted: The label matched the field notebook.
+R000619,2026-07-25,coastal archive,surface_water,45.59,ppt,Salinity noted: The measurement was logged for later review.
+R000620,2026-08-26,river sampling point,sealed_tube,27.49,seconds,Recovery time noted: The seal was intact before transfer.
+R000621,2026-09-27,north field station,sensor_record,15.53,degrees C,Temperature noted: The reading was repeated after calibration.
+R000622,2026-10-01,coastal archive,reference_vial,39.18,percent,Storage humidity noted: The reading was repeated after calibration.
+R000623,2026-11-02,coastal archive,sealed_tube,59.41,percent,Storage humidity noted: The duplicate sample remains available.
+R000624,2026-12-03,estuary laboratory,soil_sample,86.66,ppt,Salinity noted: The sample stayed cool during transport.
+R000625,2026-01-04,estuary laboratory,archive_swab,26.11,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000626,2026-02-05,coastal archive,sensor_record,52.01,mS/cm,Conductivity noted: The label matched the field notebook.
+R000627,2026-03-06,coastal archive,sealed_tube,80.53,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000628,2026-04-07,west storage room,surface_water,92.68,seconds,Recovery time noted: No visible change appeared during storage.
+R000629,2026-05-08,river sampling point,surface_water,46.90,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000630,2026-06-09,inland survey site,sensor_record,14.29,score,Sample clarity noted: A retained control was checked during review.
+R000631,2026-07-10,glasshouse station,control_sample,66.19,percent,Storage humidity noted: No visible change appeared during storage.
+R000632,2026-08-11,coastal archive,archive_swab,90.38,NTU,Turbidity noted: A retained control was checked during review.
+R000633,2026-09-12,west storage room,reference_vial,58.32,mS/cm,Conductivity noted: The measurement was logged for later review.
+R000634,2026-10-13,west storage room,sensor_record,35.87,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000635,2026-11-14,river sampling point,soil_sample,92.50,score,Sample clarity noted: The seal was intact before transfer.
+R000636,2026-12-15,coastal archive,surface_water,62.84,score,Sequence quality noted: The seal was intact before transfer.
+R000637,2026-01-16,coastal archive,archive_swab,55.03,percent,Storage humidity noted: No visible change appeared during storage.
+R000638,2026-02-17,estuary laboratory,soil_sample,65.63,percent,Storage humidity noted: The sample stayed cool during transport.
+R000639,2026-03-18,central bench,archive_swab,94.85,mS/cm,Conductivity noted: A retained control was checked during review.
+R000640,2026-04-19,glasshouse station,river_water,41.17,seconds,Recovery time noted: The sample stayed cool during transport.
+R000641,2026-05-20,inland survey site,surface_water,99.20,mS/cm,Conductivity noted: A retained control was checked during review.
+R000642,2026-06-21,north field station,surface_water,61.37,score,Sequence quality noted: The seal was intact before transfer.
+R000643,2026-07-22,west storage room,archive_swab,25.35,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000644,2026-08-23,coastal archive,surface_water,86.99,seconds,Recovery time noted: The duplicate sample remains available.
+R000645,2026-09-24,north field station,surface_water,64.67,degrees C,Temperature noted: A retained control was checked during review.
+R000646,2026-10-25,north field station,river_water,13.23,ppt,Salinity noted: No visible change appeared during storage.
+R000647,2026-11-26,central bench,archive_swab,39.08,seconds,Recovery time noted: A retained control was checked during review.
+R000648,2026-12-27,central bench,control_sample,63.19,ppt,Salinity noted: The measurement was logged for later review.
+R000649,2026-01-01,river sampling point,sealed_tube,35.72,score,Sample clarity noted: The duplicate sample remains available.
+R000650,2026-02-02,west storage room,archive_swab,20.06,percent,Storage humidity noted: The measurement was logged for later review.
+R000651,2026-03-03,inland survey site,river_water,87.86,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000652,2026-04-04,river sampling point,control_sample,15.38,ppt,Salinity noted: The label matched the field notebook.
+R000653,2026-05-05,north field station,river_water,29.94,NTU,Turbidity noted: The measurement was logged for later review.
+R000654,2026-06-06,inland survey site,sensor_record,3.59,seconds,Recovery time noted: The measurement was logged for later review.
+R000655,2026-07-07,central bench,control_sample,97.79,NTU,Turbidity noted: The seal was intact before transfer.
+R000656,2026-08-08,inland survey site,archive_swab,38.93,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000657,2026-09-09,north field station,soil_sample,65.60,seconds,Recovery time noted: The sample stayed cool during transport.
+R000658,2026-10-10,glasshouse station,surface_water,98.41,seconds,Recovery time noted: The measurement was logged for later review.
+R000659,2026-11-11,glasshouse station,control_sample,91.99,NTU,Turbidity noted: The duplicate sample remains available.
+R000660,2026-12-12,glasshouse station,control_sample,44.21,NTU,Turbidity noted: The measurement was logged for later review.
+R000661,2026-01-13,river sampling point,reference_vial,70.56,degrees C,Temperature noted: No visible change appeared during storage.
+R000662,2026-02-14,west storage room,reference_vial,26.41,ppt,Salinity noted: The label matched the field notebook.
+R000663,2026-03-15,north field station,sensor_record,87.07,mS/cm,Conductivity noted: The duplicate sample remains available.
+R000664,2026-04-16,glasshouse station,surface_water,4.31,NTU,Turbidity noted: The seal was intact before transfer.
+R000665,2026-05-17,river sampling point,sealed_tube,16.92,ppt,Salinity noted: No visible change appeared during storage.
+R000666,2026-06-18,inland survey site,sealed_tube,30.83,seconds,Recovery time noted: A retained control was checked during review.
+R000667,2026-07-19,glasshouse station,sensor_record,3.71,seconds,Recovery time noted: The measurement was logged for later review.
+R000668,2026-08-20,west storage room,archive_swab,24.31,score,Sequence quality noted: The seal was intact before transfer.
+R000669,2026-09-21,west storage room,sealed_tube,40.73,score,Sequence quality noted: The label matched the field notebook.
+R000670,2026-10-22,river sampling point,sensor_record,69.36,score,Sequence quality noted: The reading was repeated after calibration.
+R000671,2026-11-23,west storage room,soil_sample,25.43,ppt,Salinity noted: The label matched the field notebook.
+R000672,2026-12-24,coastal archive,sealed_tube,42.23,ppt,Salinity noted: No visible change appeared during storage.
+R000673,2026-01-25,central bench,surface_water,12.66,percent,Storage humidity noted: The reading was repeated after calibration.
+R000674,2026-02-26,coastal archive,reference_vial,76.93,score,Sequence quality noted: The sample stayed cool during transport.
+R000675,2026-03-27,estuary laboratory,control_sample,20.58,ppt,Salinity noted: The measurement was logged for later review.
+R000676,2026-04-01,central bench,sensor_record,87.34,degrees C,Temperature noted: The label matched the field notebook.
+R000677,2026-05-02,inland survey site,sealed_tube,86.24,percent,Storage humidity noted: The label matched the field notebook.
+R000678,2026-06-03,central bench,surface_water,33.52,ppt,Salinity noted: No visible change appeared during storage.
+R000679,2026-07-04,river sampling point,surface_water,64.02,seconds,Recovery time noted: The sample stayed cool during transport.
+R000680,2026-08-05,river sampling point,reference_vial,41.95,mS/cm,Conductivity noted: No visible change appeared during storage.
+R000681,2026-09-06,inland survey site,archive_swab,24.86,degrees C,Temperature noted: The label matched the field notebook.
+R000682,2026-10-07,river sampling point,surface_water,91.92,ppt,Salinity noted: The reading was repeated after calibration.
+R000683,2026-11-08,coastal archive,sealed_tube,74.16,degrees C,Temperature noted: The reading was repeated after calibration.
+R000684,2026-12-09,north field station,soil_sample,21.49,NTU,Turbidity noted: The measurement was logged for later review.
+R000685,2026-01-10,north field station,soil_sample,66.97,NTU,Turbidity noted: A retained control was checked during review.
+R000686,2026-02-11,west storage room,river_water,81.10,score,Sample clarity noted: The reading was repeated after calibration.
+R000687,2026-03-12,glasshouse station,soil_sample,42.91,percent,Storage humidity noted: The reading was repeated after calibration.
+R000688,2026-04-13,west storage room,sensor_record,95.76,score,Sample clarity noted: The duplicate sample remains available.
+R000689,2026-05-14,north field station,archive_swab,62.30,score,Sequence quality noted: The measurement was logged for later review.
+R000690,2026-06-15,central bench,sealed_tube,23.33,score,Sequence quality noted: A retained control was checked during review.
+R000691,2026-07-16,estuary laboratory,soil_sample,34.95,degrees C,Temperature noted: The seal was intact before transfer.
+R000692,2026-08-17,north field station,archive_swab,29.52,NTU,Turbidity noted: The label matched the field notebook.
+R000693,2026-09-18,central bench,archive_swab,18.58,score,Sample clarity noted: The sample stayed cool during transport.
+R000694,2026-10-19,estuary laboratory,archive_swab,88.71,mS/cm,Conductivity noted: The reading was repeated after calibration.
+R000695,2026-11-20,coastal archive,soil_sample,48.66,NTU,Turbidity noted: The reading was repeated after calibration.
+R000696,2026-12-21,glasshouse station,river_water,43.88,NTU,Turbidity noted: The measurement was logged for later review.
+R000697,2026-01-22,north field station,archive_swab,73.76,degrees C,Temperature noted: The reading was repeated after calibration.
+R000698,2026-02-23,north field station,archive_swab,6.08,score,Sample clarity noted: No visible change appeared during storage.
+R000699,2026-03-24,inland survey site,control_sample,14.32,percent,Storage humidity noted: The reading was repeated after calibration.
+R000700,2026-04-25,central bench,surface_water,92.17,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000701,2026-05-26,estuary laboratory,sealed_tube,34.42,mS/cm,Conductivity noted: The measurement was logged for later review.
+R000702,2026-06-27,inland survey site,reference_vial,21.69,percent,Storage humidity noted: No visible change appeared during storage.
+R000703,2026-07-01,estuary laboratory,archive_swab,47.52,score,Sequence quality noted: The duplicate sample remains available.
+R000704,2026-08-02,inland survey site,archive_swab,16.06,score,Sequence quality noted: The seal was intact before transfer.
+R000705,2026-09-03,glasshouse station,river_water,4.17,seconds,Recovery time noted: The measurement was logged for later review.
+R000706,2026-10-04,inland survey site,sealed_tube,29.61,percent,Storage humidity noted: A retained control was checked during review.
+R000707,2026-11-05,estuary laboratory,sealed_tube,93.43,percent,Storage humidity noted: The duplicate sample remains available.
+R000708,2026-12-06,north field station,reference_vial,73.28,ppt,Salinity noted: A retained control was checked during review.
+R000709,2026-01-07,inland survey site,sensor_record,70.30,mS/cm,Conductivity noted: The seal was intact before transfer.
+R000710,2026-02-08,estuary laboratory,river_water,57.40,score,Sequence quality noted: The label matched the field notebook.
+R000711,2026-03-09,estuary laboratory,sealed_tube,32.31,seconds,Recovery time noted: The measurement was logged for later review.
+R000712,2026-04-10,north field station,archive_swab,71.76,percent,Storage humidity noted: A retained control was checked during review.
+R000713,2026-05-11,glasshouse station,reference_vial,67.88,percent,Storage humidity noted: The seal was intact before transfer.
+R000714,2026-06-12,north field station,control_sample,40.38,seconds,Recovery time noted: The duplicate sample remains available.
+R000715,2026-07-13,estuary laboratory,control_sample,74.87,ppt,Salinity noted: The seal was intact before transfer.
+R000716,2026-08-14,coastal archive,archive_swab,57.53,percent,Storage humidity noted: The duplicate sample remains available.
+R000717,2026-09-15,river sampling point,soil_sample,29.53,seconds,Recovery time noted: The sample stayed cool during transport.
+R000718,2026-10-16,north field station,surface_water,77.46,degrees C,Temperature noted: The label matched the field notebook.
+R000719,2026-11-17,estuary laboratory,soil_sample,96.58,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000720,2026-12-18,west storage room,sensor_record,61.58,percent,Storage humidity noted: The duplicate sample remains available.
+R000721,2026-01-19,west storage room,control_sample,82.21,NTU,Turbidity noted: No visible change appeared during storage.
+R000722,2026-02-20,estuary laboratory,sealed_tube,31.53,percent,Storage humidity noted: A retained control was checked during review.
+R000723,2026-03-21,inland survey site,sensor_record,64.69,degrees C,Temperature noted: The reading was repeated after calibration.
+R000724,2026-04-22,coastal archive,reference_vial,91.13,score,Sequence quality noted: No visible change appeared during storage.
+R000725,2026-05-23,inland survey site,sealed_tube,95.05,degrees C,Temperature noted: The sample stayed cool during transport.
+R000726,2026-06-24,glasshouse station,river_water,45.35,degrees C,Temperature noted: The label matched the field notebook.
+R000727,2026-07-25,inland survey site,surface_water,60.89,percent,Storage humidity noted: A retained control was checked during review.
+R000728,2026-08-26,north field station,archive_swab,65.16,percent,Storage humidity noted: The sample stayed cool during transport.
+R000729,2026-09-27,north field station,sensor_record,81.25,score,Sequence quality noted: The sample stayed cool during transport.
+R000730,2026-10-01,glasshouse station,river_water,22.69,score,Sample clarity noted: No visible change appeared during storage.
+R000731,2026-11-02,inland survey site,surface_water,26.91,seconds,Recovery time noted: The measurement was logged for later review.
+R000732,2026-12-03,river sampling point,river_water,94.58,ppt,Salinity noted: The seal was intact before transfer.
+R000733,2026-01-04,glasshouse station,soil_sample,75.91,mS/cm,Conductivity noted: The sample stayed cool during transport.
+R000734,2026-02-05,river sampling point,soil_sample,79.23,percent,Storage humidity noted: The reading was repeated after calibration.
+R000735,2026-03-06,coastal archive,soil_sample,45.60,seconds,Recovery time noted: The reading was repeated after calibration.
+R000736,2026-04-07,river sampling point,control_sample,36.22,mS/cm,Conductivity noted: No visible change appeared during storage.
+R000737,2026-05-08,inland survey site,sensor_record,81.86,degrees C,Temperature noted: The measurement was logged for later review.
+R000738,2026-06-09,north field station,sensor_record,35.65,NTU,Turbidity noted: A retained control was checked during review.
+R000739,2026-07-10,north field station,sealed_tube,16.72,ppt,Salinity noted: The seal was intact before transfer.
+R000740,2026-08-11,central bench,reference_vial,59.71,seconds,Recovery time noted: The sample stayed cool during transport.
+R000741,2026-09-12,coastal archive,surface_water,29.26,score,Sequence quality noted: The reading was repeated after calibration.
+R000742,2026-10-13,estuary laboratory,soil_sample,13.93,NTU,Turbidity noted: The measurement was logged for later review.
+R000743,2026-11-14,west storage room,control_sample,5.70,degrees C,Temperature noted: The label matched the field notebook.
+R000744,2026-12-15,estuary laboratory,sealed_tube,42.17,score,Sequence quality noted: A retained control was checked during review.
+R000745,2026-01-16,coastal archive,archive_swab,79.48,NTU,Turbidity noted: The reading was repeated after calibration.
+R000746,2026-02-17,river sampling point,soil_sample,37.56,NTU,Turbidity noted: The seal was intact before transfer.
+R000747,2026-03-18,central bench,soil_sample,70.02,NTU,Turbidity noted: The reading was repeated after calibration.
+R000748,2026-04-19,coastal archive,sensor_record,75.84,NTU,Turbidity noted: The measurement was logged for later review.
+R000749,2026-05-20,river sampling point,control_sample,58.31,mS/cm,Conductivity noted: The reading was repeated after calibration.
+R000750,2026-06-21,central bench,control_sample,33.91,score,Sample clarity noted: The measurement was logged for later review.
+R000751,2026-07-22,glasshouse station,river_water,98.58,score,Sample clarity noted: The reading was repeated after calibration.
+R000752,2026-08-23,inland survey site,surface_water,63.08,ppt,Salinity noted: The sample stayed cool during transport.
+R000753,2026-09-24,north field station,sensor_record,20.16,NTU,Turbidity noted: The sample stayed cool during transport.
+R000754,2026-10-25,glasshouse station,reference_vial,44.36,score,Sample clarity noted: The seal was intact before transfer.
+R000755,2026-11-26,central bench,river_water,91.53,score,Sequence quality noted: The label matched the field notebook.
+R000756,2026-12-27,central bench,archive_swab,22.93,score,Sequence quality noted: A retained control was checked during review.
+R000757,2026-01-01,coastal archive,sensor_record,74.97,NTU,Turbidity noted: The sample stayed cool during transport.
+R000758,2026-02-02,inland survey site,surface_water,79.36,score,Sequence quality noted: A retained control was checked during review.
+R000759,2026-03-03,river sampling point,surface_water,78.15,seconds,Recovery time noted: The measurement was logged for later review.
+R000760,2026-04-04,coastal archive,reference_vial,95.10,score,Sequence quality noted: The reading was repeated after calibration.
+R000761,2026-05-05,glasshouse station,soil_sample,0.40,ppt,Salinity noted: The seal was intact before transfer.
+R000762,2026-06-06,estuary laboratory,reference_vial,42.19,seconds,Recovery time noted: No visible change appeared during storage.
+R000763,2026-07-07,inland survey site,sealed_tube,77.21,degrees C,Temperature noted: The reading was repeated after calibration.
+R000764,2026-08-08,west storage room,archive_swab,53.65,NTU,Turbidity noted: No visible change appeared during storage.
+R000765,2026-09-09,central bench,control_sample,92.51,ppt,Salinity noted: The duplicate sample remains available.
+R000766,2026-10-10,west storage room,control_sample,41.27,score,Sample clarity noted: The seal was intact before transfer.
+R000767,2026-11-11,estuary laboratory,surface_water,82.46,seconds,Recovery time noted: The label matched the field notebook.
+R000768,2026-12-12,central bench,sealed_tube,62.31,NTU,Turbidity noted: No visible change appeared during storage.
+R000769,2026-01-13,river sampling point,sensor_record,10.93,seconds,Recovery time noted: No visible change appeared during storage.
+R000770,2026-02-14,west storage room,sealed_tube,23.29,score,Sequence quality noted: A retained control was checked during review.
+R000771,2026-03-15,estuary laboratory,surface_water,13.92,percent,Storage humidity noted: The label matched the field notebook.
+R000772,2026-04-16,west storage room,control_sample,0.52,ppt,Salinity noted: A retained control was checked during review.
+R000773,2026-05-17,coastal archive,soil_sample,0.59,score,Sequence quality noted: The duplicate sample remains available.
+R000774,2026-06-18,estuary laboratory,control_sample,20.08,ppt,Salinity noted: The duplicate sample remains available.
+R000775,2026-07-19,glasshouse station,river_water,37.94,score,Sample clarity noted: The measurement was logged for later review.
+R000776,2026-08-20,estuary laboratory,river_water,86.51,score,Sequence quality noted: The duplicate sample remains available.
+R000777,2026-09-21,central bench,archive_swab,19.65,score,Sample clarity noted: No visible change appeared during storage.
+R000778,2026-10-22,central bench,river_water,71.72,score,Sequence quality noted: The reading was repeated after calibration.
+R000779,2026-11-23,river sampling point,control_sample,69.52,score,Sequence quality noted: The sample stayed cool during transport.
+R000780,2026-12-24,river sampling point,control_sample,57.22,score,Sample clarity noted: No visible change appeared during storage.
+R000781,2026-01-25,river sampling point,soil_sample,4.71,score,Sequence quality noted: A retained control was checked during review.
+R000782,2026-02-26,inland survey site,sealed_tube,84.88,score,Sequence quality noted: The duplicate sample remains available.
+R000783,2026-03-27,west storage room,surface_water,38.69,degrees C,Temperature noted: The duplicate sample remains available.
+R000784,2026-04-01,inland survey site,sealed_tube,8.58,score,Sample clarity noted: The reading was repeated after calibration.
+R000785,2026-05-02,estuary laboratory,sealed_tube,57.58,NTU,Turbidity noted: The label matched the field notebook.
+R000786,2026-06-03,central bench,sensor_record,54.19,score,Sequence quality noted: The measurement was logged for later review.
+R000787,2026-07-04,glasshouse station,archive_swab,72.41,mS/cm,Conductivity noted: A retained control was checked during review.
+R000788,2026-08-05,glasshouse station,control_sample,6.47,score,Sample clarity noted: The seal was intact before transfer.
+R000789,2026-09-06,estuary laboratory,soil_sample,74.56,seconds,Recovery time noted: No visible change appeared during storage.
+R000790,2026-10-07,inland survey site,sensor_record,24.89,percent,Storage humidity noted: The measurement was logged for later review.
+R000791,2026-11-08,glasshouse station,soil_sample,24.55,ppt,Salinity noted: The sample stayed cool during transport.
+R000792,2026-12-09,north field station,sealed_tube,25.44,seconds,Recovery time noted: The reading was repeated after calibration.
+R000793,2026-01-10,river sampling point,surface_water,93.85,degrees C,Temperature noted: The duplicate sample remains available.
+R000794,2026-02-11,glasshouse station,control_sample,46.05,degrees C,Temperature noted: The label matched the field notebook.
+R000795,2026-03-12,glasshouse station,sensor_record,62.07,ppt,Salinity noted: A retained control was checked during review.
+R000796,2026-04-13,north field station,archive_swab,73.00,mS/cm,Conductivity noted: The reading was repeated after calibration.
+R000797,2026-05-14,inland survey site,surface_water,54.11,ppt,Salinity noted: The measurement was logged for later review.
+R000798,2026-06-15,west storage room,archive_swab,46.66,degrees C,Temperature noted: No visible change appeared during storage.
+R000799,2026-07-16,inland survey site,soil_sample,45.61,percent,Storage humidity noted: The label matched the field notebook.
+R000800,2026-08-17,coastal archive,sensor_record,66.95,percent,Storage humidity noted: The duplicate sample remains available.
+R000801,2026-09-18,west storage room,surface_water,54.33,ppt,Salinity noted: The label matched the field notebook.
+R000802,2026-10-19,north field station,sealed_tube,85.44,degrees C,Temperature noted: The label matched the field notebook.
+R000803,2026-11-20,glasshouse station,reference_vial,55.57,ppt,Salinity noted: The sample stayed cool during transport.
+R000804,2026-12-21,estuary laboratory,sensor_record,13.15,percent,Storage humidity noted: A retained control was checked during review.
+R000805,2026-01-22,estuary laboratory,surface_water,59.24,degrees C,Temperature noted: The sample stayed cool during transport.
+R000806,2026-02-23,inland survey site,reference_vial,26.15,percent,Storage humidity noted: No visible change appeared during storage.
+R000807,2026-03-24,glasshouse station,sealed_tube,24.11,NTU,Turbidity noted: The seal was intact before transfer.
+R000808,2026-04-25,glasshouse station,reference_vial,83.72,percent,Storage humidity noted: The seal was intact before transfer.
+R000809,2026-05-26,central bench,river_water,45.45,NTU,Turbidity noted: The label matched the field notebook.
+R000810,2026-06-27,west storage room,surface_water,11.72,score,Sequence quality noted: A retained control was checked during review.
+R000811,2026-07-01,north field station,sensor_record,27.63,percent,Storage humidity noted: The reading was repeated after calibration.
+R000812,2026-08-02,inland survey site,reference_vial,4.72,percent,Storage humidity noted: The measurement was logged for later review.
+R000813,2026-09-03,river sampling point,control_sample,33.74,percent,Storage humidity noted: The duplicate sample remains available.
+R000814,2026-10-04,central bench,surface_water,57.56,ppt,Salinity noted: The sample stayed cool during transport.
+R000815,2026-11-05,river sampling point,control_sample,39.62,percent,Storage humidity noted: A retained control was checked during review.
+R000816,2026-12-06,west storage room,surface_water,23.21,NTU,Turbidity noted: The sample stayed cool during transport.
+R000817,2026-01-07,north field station,sensor_record,0.77,ppt,Salinity noted: No visible change appeared during storage.
+R000818,2026-02-08,estuary laboratory,sealed_tube,96.96,score,Sample clarity noted: The sample stayed cool during transport.
+R000819,2026-03-09,central bench,sealed_tube,71.24,score,Sequence quality noted: The duplicate sample remains available.

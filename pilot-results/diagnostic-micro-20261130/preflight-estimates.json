@@ -1,0 +1,163 @@
+{
+  "capturedAt": "2026-11-30T06:40:56.968Z",
+  "estimates": [
+    {
+      "key": "fountain",
+      "request": {
+        "experimentPublicIds": [
+          "cmx2wfrdo0001l5hysmexf3or"
+        ],
+        "channelTypes": [
+          "DROPOUT"
+        ],
+        "errorRatesPercent": [
+          0
+        ],
+        "trialCount": 10,
+        "seed": 20261130,
+        "options": {
+          "reedSolomonParityLength": 16,
+          "fountainSymbolSize": 64,
+          "fountainOverhead": 1.5,
+          "caarMinimumOverhead": 0.1,
+          "caarMaximumOverhead": 5,
+          "caarSafetyFactor": 1.5
+        },
+        "constraints": {
+          "minGcPercent": 40,
+          "maxGcPercent": 60,
+          "maxHomopolymerLength": 3
+        },
+        "methods": [
+          "BASELINE",
+          "FOUNTAIN"
+        ]
+      },
+      "response": {
+        "configuration": {
+          "experimentPublicIds": [
+            "cmx2wfrdo0001l5hysmexf3or"
+          ],
+          "methods": [
+            "BASELINE",
+            "FOUNTAIN"
+          ],
+          "conditions": [
+            {
+              "conditionKey": "DROPOUT:0",
+              "channelType": "DROPOUT",
+              "requestedRate": 0,
+              "requestedRatePercent": 0,
+              "label": "dropout 0%"
+            }
+          ],
+          "trialCount": 10,
+          "masterSeed": 20261130,
+          "options": {
+            "reedSolomonParityLength": 16,
+            "fountainSymbolSize": 64,
+            "fountainOverhead": 1.5,
+            "caarMinimumOverhead": 0.1,
+            "caarMaximumOverhead": 5,
+            "caarSafetyFactor": 1.5
+          },
+          "constraints": {
+            "minGcPercent": 40,
+            "maxGcPercent": 60,
+            "maxHomopolymerLength": 3
+          }
+        },
+        "workload": {
+          "datasetCount": 1,
+          "methodCount": 2,
+          "conditionCount": 1,
+          "trialsPerCondition": 10,
+          "plannedTrialCount": 20,
+          "unsupportedTrialCount": 0,
+          "maximumInputBytesRead": 21820,
+          "maximumInputMiBRead": 0.020809173583984375
+        }
+      },
+      "validated": true
+    },
+    {
+      "key": "caar",
+      "request": {
+        "experimentPublicIds": [
+          "cmx2wfrdo0001l5hysmexf3or"
+        ],
+        "channelTypes": [
+          "DROPOUT"
+        ],
+        "errorRatesPercent": [
+          0
+        ],
+        "trialCount": 10,
+        "seed": 20261130,
+        "options": {
+          "reedSolomonParityLength": 16,
+          "fountainSymbolSize": 64,
+          "fountainOverhead": 1.5,
+          "caarMinimumOverhead": 0.1,
+          "caarMaximumOverhead": 5,
+          "caarSafetyFactor": 1.5
+        },
+        "constraints": {
+          "minGcPercent": 40,
+          "maxGcPercent": 60,
+          "maxHomopolymerLength": 3
+        },
+        "methods": [
+          "BASELINE",
+          "CAAR"
+        ]
+      },
+      "response": {
+        "configuration": {
+          "experimentPublicIds": [
+            "cmx2wfrdo0001l5hysmexf3or"
+          ],
+          "methods": [
+            "BASELINE",
+            "CAAR"
+          ],
+          "conditions": [
+            {
+              "conditionKey": "DROPOUT:0",
+              "channelType": "DROPOUT",
+              "requestedRate": 0,
+              "requestedRatePercent": 0,
+              "label": "dropout 0%"
+            }
+          ],
+          "trialCount": 10,
+          "masterSeed": 20261130,
+          "options": {
+            "reedSolomonParityLength": 16,
+            "fountainSymbolSize": 64,
+            "fountainOverhead": 1.5,
+            "caarMinimumOverhead": 0.1,
+            "caarMaximumOverhead": 5,
+            "caarSafetyFactor": 1.5
+          },
+          "constraints": {
+            "minGcPercent": 40,
+            "maxGcPercent": 60,
+            "maxHomopolymerLength": 3
+          }
+        },
+        "workload": {
+          "datasetCount": 1,
+          "methodCount": 2,
+          "conditionCount": 1,
+          "trialsPerCondition": 10,
+          "plannedTrialCount": 20,
+          "unsupportedTrialCount": 0,
+          "maximumInputBytesRead": 21820,
+          "maximumInputMiBRead": 0.020809173583984375
+        }
+      },
+      "validated": true
+    }
+  ]
+}

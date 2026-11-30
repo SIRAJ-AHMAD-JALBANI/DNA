@@ -1,0 +1,98 @@
+{
+  "allDatasetsValidated": true,
+  "datasets": [
+    {
+      "path": "txt-1k.txt",
+      "format": "TXT",
+      "sizeBytes": 1024,
+      "sha256": "59f6eca8af804f18204f125fbf5b8437bac9b03cddbb251a79fa28e8c65cf448",
+      "validUtf8": true,
+      "validText": true,
+      "lineCount": 12,
+      "uploadedThroughAuthenticatedApi": true,
+      "apiPublicId": "cmx1vuz2z0001ojg8ya6row36",
+      "apiHashAndSizeMatched": true
+    },
+    {
+      "path": "txt-10k.txt",
+      "format": "TXT",
+      "sizeBytes": 10240,
+      "sha256": "af8c1ab6a224aaf47178bd7a9755085f3bbc507bbd1c68137398da4507e3104a",
+      "validUtf8": true,
+      "validText": true,
+      "lineCount": 111,
+      "uploadedThroughAuthenticatedApi": true,
+      "apiPublicId": "cmx1vuz410003ojg87rc76jhh",
+      "apiHashAndSizeMatched": true
+    },
+    {
+      "path": "txt-100k.txt",
+      "format": "TXT",
+      "sizeBytes": 102400,
+      "sha256": "da296235008148a49d298ade4147c28d546427633a74cd3e33cfb78bff6a509f",
+      "validUtf8": true,
+      "validText": true,
+      "lineCount": 1106,
+      "uploadedThroughAuthenticatedApi": true,
+      "apiPublicId": "cmx1vuz550005ojg8ifuj1w9i",
+      "apiHashAndSizeMatched": true
+    },
+    {
+      "path": "csv-1k.csv",
+      "format": "CSV",
+      "sizeBytes": 1024,
+      "sha256": "dfc2ed097d065f35c927ca8eede9fe4abe265789e919e30b256a0aafee06e3a0",
+      "validUtf8": true,
+      "validCsvRows": true,
+      "header": [
+        "record_id",
+        "category",
+        "payload_pattern",
+        "measurement",
+        "notes"
+      ],
+      "dataRowCount": 10,
+      "uploadedThroughAuthenticatedApi": true,
+      "apiPublicId": "cmx1vuz5s0007ojg8s1pyhtrs",
+      "apiHashAndSizeMatched": true
+    },
+    {
+      "path": "csv-10k.csv",
+      "format": "CSV",
+      "sizeBytes": 10240,
+      "sha256": "7ce81aaa569bb73ad47ed08ce459266a08f531062e97188e53d3d991472813f5",
+      "validUtf8": true,
+      "validCsvRows": true,
+      "header": [
+        "record_id",
+        "category",
+        "payload_pattern",
+        "measurement",
+        "notes"
+      ],
+      "dataRowCount": 109,
+      "uploadedThroughAuthenticatedApi": true,
+      "apiPublicId": "cmx1vuz6a0009ojg8z0y65qxk",
+      "apiHashAndSizeMatched": true
+    },
+    {
+      "path": "csv-100k.csv",
+      "format": "CSV",
+      "sizeBytes": 102400,
+      "sha256": "f93adb58b43aa64fd906bffa213f8a530a7a24fe891e5d89abc6bf4b235e21fe",
+      "validUtf8": true,
+      "validCsvRows": true,
+      "header": [
+        "record_id",
+        "category",
+        "payload_pattern",
+        "measurement",
+        "notes"
+      ],
+      "dataRowCount": 1094,
+      "uploadedThroughAuthenticatedApi": true,
+      "apiPublicId": "cmx1vuz77000bojg8dachwr3i",
+      "apiHashAndSizeMatched": true
+    }
+  ]
+}
