@@ -87,6 +87,9 @@ function buildDecodeResult({
   residualEquationCount = null,
   eliminationOperationCount = 0,
   eliminationMemoryBytes = 0,
+  coefficientEntryCount = null,
+  firstExceededResourceLimit = null,
+  eliminationAttempted = false,
 }) {
   const unresolved = getUnresolvedSymbols(recovered, sourceSymbolCount);
   return {
@@ -101,6 +104,9 @@ function buildDecodeResult({
     residualEquationCount,
     eliminationOperationCount,
     eliminationMemoryBytes,
+    coefficientEntryCount,
+    firstExceededResourceLimit,
+    eliminationAttempted,
   };
 }
 
@@ -308,6 +314,9 @@ function decodeLT(availableSymbols, metadata) {
     residualEquationCount = null,
     eliminationOperationCount = 0,
     eliminationMemoryBytes = 0,
+    coefficientEntryCount = null,
+    firstExceededResourceLimit = null,
+    eliminationAttempted = false,
   } = {}) => buildDecodeResult({
     status: 'RESOURCE_LIMIT_EXCEEDED',
     recovered,
@@ -316,10 +325,16 @@ function decodeLT(availableSymbols, metadata) {
     residualEquationCount,
     eliminationOperationCount,
     eliminationMemoryBytes,
+    coefficientEntryCount,
+    firstExceededResourceLimit,
+    eliminationAttempted,
   });
 
   if (unresolved.unresolvedSymbolCount > MAX_RESIDUAL_SOURCE_VARIABLES) {
-    return resourceLimitResult();
+    return resourceLimitResult({
+      firstExceededResourceLimit: 'MAX_RESIDUAL_SOURCE_VARIABLES',
+      residualVariableCount: unresolved.unresolvedSymbolCount,
+    });
   }
 
   const residualEquations = [];
@@ -330,6 +345,8 @@ function decodeLT(availableSymbols, metadata) {
           status: 'INCONSISTENT_SYSTEM',
           recovered,
           sourceSymbolCount: metadata.sourceSymbolCount,
+          coefficientEntryCount: equation.sourceIndices.size,
+          eliminationAttempted: true,
         });
       }
       continue;
@@ -339,6 +356,12 @@ function decodeLT(availableSymbols, metadata) {
   if (residualEquations.length > MAX_RESIDUAL_EQUATIONS) {
     return resourceLimitResult({
       residualEquationCount: residualEquations.length,
+      coefficientEntryCount: residualEquations.reduce(
+        (total, equation) => total + equation.sourceIndices.size,
+        0,
+      ),
+      firstExceededResourceLimit: 'MAX_RESIDUAL_EQUATIONS',
+      eliminationAttempted: true,
     });
   }
 
@@ -349,6 +372,9 @@ function decodeLT(availableSymbols, metadata) {
   if (coefficientEntries > MAX_RESIDUAL_COEFFICIENT_ENTRIES) {
     return resourceLimitResult({
       residualEquationCount: residualEquations.length,
+      coefficientEntryCount: coefficientEntries,
+      firstExceededResourceLimit: 'MAX_RESIDUAL_COEFFICIENT_ENTRIES',
+      eliminationAttempted: true,
     });
   }
 
@@ -369,6 +395,9 @@ function decodeLT(availableSymbols, metadata) {
     return resourceLimitResult({
       residualEquationCount: residualEquations.length,
       eliminationMemoryBytes,
+      coefficientEntryCount: coefficientEntries,
+      firstExceededResourceLimit: 'MAX_ELIMINATION_MEMORY_BYTES',
+      eliminationAttempted: true,
     });
   }
 
@@ -397,6 +426,9 @@ function decodeLT(availableSymbols, metadata) {
           residualEquationCount: rows.length,
           eliminationOperationCount,
           eliminationMemoryBytes,
+          coefficientEntryCount: coefficientEntries,
+          firstExceededResourceLimit: 'MAX_ELIMINATION_OPERATIONS',
+          eliminationAttempted: true,
         });
       }
       const coefficients = xorSortedIndices(row.coefficients, pivot.coefficients);
@@ -411,6 +443,11 @@ function decodeLT(availableSymbols, metadata) {
           residualEquationCount: rows.length,
           eliminationOperationCount,
           eliminationMemoryBytes,
+          coefficientEntryCount: nextCoefficientEntries,
+          firstExceededResourceLimit: nextCoefficientEntries > MAX_RESIDUAL_COEFFICIENT_ENTRIES
+            ? 'MAX_RESIDUAL_COEFFICIENT_ENTRIES'
+            : 'MAX_ELIMINATION_MEMORY_BYTES',
+          eliminationAttempted: true,
         });
       }
       xorInto(row.payload, pivot.payload);
@@ -428,6 +465,8 @@ function decodeLT(availableSymbols, metadata) {
         residualEquationCount: rows.length,
         eliminationOperationCount,
         eliminationMemoryBytes,
+        coefficientEntryCount: coefficientEntries,
+        eliminationAttempted: true,
       });
     }
   }
@@ -443,6 +482,8 @@ function decodeLT(availableSymbols, metadata) {
       residualEquationCount: rows.length,
       eliminationOperationCount,
       eliminationMemoryBytes,
+      coefficientEntryCount: coefficientEntries,
+      eliminationAttempted: true,
     });
   }
 
@@ -459,6 +500,8 @@ function decodeLT(availableSymbols, metadata) {
         residualEquationCount: rows.length,
         eliminationOperationCount,
         eliminationMemoryBytes,
+        coefficientEntryCount: coefficientEntries,
+        eliminationAttempted: true,
       });
     }
     const symbol = Buffer.from(row.payload);
@@ -474,6 +517,8 @@ function decodeLT(availableSymbols, metadata) {
           residualEquationCount: rows.length,
           eliminationOperationCount,
           eliminationMemoryBytes,
+          coefficientEntryCount: coefficientEntries,
+          eliminationAttempted: true,
         });
       }
       if (eliminationOperationCount >= MAX_ELIMINATION_OPERATIONS) {
@@ -481,6 +526,9 @@ function decodeLT(availableSymbols, metadata) {
           residualEquationCount: rows.length,
           eliminationOperationCount,
           eliminationMemoryBytes,
+          coefficientEntryCount: coefficientEntries,
+          firstExceededResourceLimit: 'MAX_ELIMINATION_OPERATIONS',
+          eliminationAttempted: true,
         });
       }
       xorInto(symbol, solved);
@@ -505,6 +553,8 @@ function decodeLT(availableSymbols, metadata) {
     residualEquationCount: rows.length,
     eliminationOperationCount,
     eliminationMemoryBytes,
+    coefficientEntryCount: coefficientEntries,
+    eliminationAttempted: true,
   });
 }
 

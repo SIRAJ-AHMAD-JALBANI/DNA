@@ -9,7 +9,11 @@ const {
   simulateSymbolDropout,
 } = require('./fountain');
 const { verifyRecovery } = require('./integrity');
-const { selectAdaptiveRedundancy } = require('./caar');
+const {
+  normalizeCaarCalibrationMode,
+  selectAdaptiveRedundancy,
+  selectDecoderAwareRedundancy,
+} = require('./caar');
 const { mapping, reverseMapping } = require('./dna');
 
 const MAX_PERSISTED_UNRESOLVED_SYMBOL_INDICES = 128;
@@ -70,6 +74,9 @@ function buildFountainDecoderDiagnostics(statistics) {
     residualEquationCount: statistics.residualEquationCount ?? null,
     eliminationOperationCount: statistics.eliminationOperationCount ?? null,
     eliminationMemoryBytes: statistics.eliminationMemoryBytes ?? null,
+    coefficientEntryCount: statistics.coefficientEntryCount ?? null,
+    firstExceededResourceLimit: statistics.firstExceededResourceLimit ?? null,
+    eliminationAttempted: statistics.eliminationAttempted ?? null,
     decoderCompleted: statistics.decoderCompleted ?? null,
     peelingDecoderCompleted: statistics.peelingDecoderCompleted ?? null,
   };
@@ -338,6 +345,9 @@ function runFountainExperiment(original, options = {}) {
       residualEquationCount: decoded.residualEquationCount,
       eliminationOperationCount: decoded.eliminationOperationCount,
       eliminationMemoryBytes: decoded.eliminationMemoryBytes,
+      coefficientEntryCount: decoded.coefficientEntryCount,
+      firstExceededResourceLimit: decoded.firstExceededResourceLimit,
+      eliminationAttempted: decoded.eliminationAttempted,
       decoderCompleted: decoded.success,
       peelingDecoderCompleted: decoded.peelingCompleted,
       decoderDiagnostics: buildFountainDecoderDiagnostics({
@@ -354,6 +364,9 @@ function runFountainExperiment(original, options = {}) {
         residualEquationCount: decoded.residualEquationCount,
         eliminationOperationCount: decoded.eliminationOperationCount,
         eliminationMemoryBytes: decoded.eliminationMemoryBytes,
+        coefficientEntryCount: decoded.coefficientEntryCount,
+        firstExceededResourceLimit: decoded.firstExceededResourceLimit,
+        eliminationAttempted: decoded.eliminationAttempted,
         decoderCompleted: decoded.success,
         peelingDecoderCompleted: decoded.peelingCompleted,
       }),
@@ -376,7 +389,34 @@ function runFountainExperiment(original, options = {}) {
 }
 
 function runCaarComparison(original, options = {}) {
-  const adaptation = selectAdaptiveRedundancy(options);
+  const calibrationMode = normalizeCaarCalibrationMode(options.caarCalibrationMode);
+  const adaptation = calibrationMode === 'DECODER_AWARE'
+    ? selectDecoderAwareRedundancy({
+        ...options,
+        fileSize: original.length,
+        calibrationMode,
+      })
+    : selectAdaptiveRedundancy(options);
+  if (adaptation.noFeasibleConfiguration) {
+    const error = new RangeError(
+      `CAAR decoder-aware calibration found no feasible configuration for ${adaptation.sourceSymbolCount} source symbols.`,
+    );
+    error.code = 'NO_FEASIBLE_CONFIGURATION';
+    error.caarCalibration = {
+      mode: calibrationMode,
+      selectedCandidate: adaptation.selectedCandidate,
+      fixedFallbackSelected: adaptation.fixedFallbackSelected,
+      sourceSymbolCount: adaptation.sourceSymbolCount,
+      candidates: adaptation.candidates,
+      assumptions: adaptation.assumptions,
+    };
+    throw error;
+  }
+  const selectedAdaptiveOverhead = adaptation.selectedOverhead;
+  const fixedBaselineOverhead = adaptation.fixedBaselineOverhead ??
+    adaptation.currentSelector?.fixedBaselineOverhead ??
+    options.fixedOverhead ??
+    1.5;
   const baseOptions = {
     symbolSize: options.symbolSize ?? 64,
     dropoutRate: options.dropoutRate ?? 0,
@@ -385,7 +425,7 @@ function runCaarComparison(original, options = {}) {
   };
   const adaptive = runFountainExperiment(original, {
     ...baseOptions,
-    overhead: adaptation.selectedOverhead,
+    overhead: selectedAdaptiveOverhead,
     onEncodedSequence: typeof options.onEncodedSequence === 'function'
       ? (sequence, index) => options.onEncodedSequence(sequence, index, 'ADAPTIVE')
       : undefined,
@@ -395,7 +435,7 @@ function runCaarComparison(original, options = {}) {
   });
   const fixed = runFountainExperiment(original, {
     ...baseOptions,
-    overhead: adaptation.fixedBaselineOverhead,
+    overhead: fixedBaselineOverhead,
     onEncodedSequence: typeof options.onEncodedSequence === 'function'
       ? (sequence, index) => options.onEncodedSequence(sequence, index, 'FIXED_BASELINE')
       : undefined,
@@ -409,14 +449,31 @@ function runCaarComparison(original, options = {}) {
     algorithmName: 'CAAR_ADAPTIVE_REDUNDANCY',
     configuration: {
       ...adaptive.configuration,
-      channelClass: adaptation.channelClass,
-      estimatedChannelReliability: adaptation.estimatedChannelReliability,
-      selectedAdaptiveOverhead: adaptation.selectedOverhead,
-      fixedBaselineOverhead: adaptation.fixedBaselineOverhead,
-      redundancyModel: adaptation.model,
-      minimumOverhead: adaptation.minimumOverhead,
-      maximumOverhead: adaptation.maximumOverhead,
-      safetyFactor: adaptation.safetyFactor,
+      channelClass: adaptation.channelClass ?? adaptation.currentSelector?.channelClass,
+      estimatedChannelReliability:
+        adaptation.estimatedChannelReliability ??
+        adaptation.currentSelector?.estimatedChannelReliability,
+      selectedAdaptiveOverhead,
+      fixedBaselineOverhead,
+      redundancyModel: calibrationMode === 'CURRENT'
+        ? adaptation.model
+        : adaptation.assumptions,
+      minimumOverhead: adaptation.minimumOverhead ??
+        adaptation.currentSelector?.minimumOverhead,
+      maximumOverhead: adaptation.maximumOverhead ??
+        adaptation.currentSelector?.maximumOverhead,
+      safetyFactor: adaptation.safetyFactor ??
+        adaptation.currentSelector?.safetyFactor,
+      caarCalibrationMode: calibrationMode,
+      caarCalibration: calibrationMode === 'DECODER_AWARE'
+        ? {
+            selectedCandidate: adaptation.selectedCandidate,
+            fixedFallbackSelected: adaptation.fixedFallbackSelected,
+            sourceSymbolCount: adaptation.sourceSymbolCount,
+            candidates: adaptation.candidates,
+            assumptions: adaptation.assumptions,
+          }
+        : null,
     },
     statistics: {
       ...adaptive.statistics,

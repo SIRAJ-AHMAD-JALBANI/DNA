@@ -155,6 +155,9 @@ test('hybrid decoding enforces residual variable, equation, and coefficient limi
   assert.equal(overVariableLimit.decoderStatus, 'RESOURCE_LIMIT_EXCEEDED');
   assert.equal(overVariableLimit.rank, null);
   assert.equal(overVariableLimit.residualVariableCount, variableCount);
+  assert.equal(overVariableLimit.firstExceededResourceLimit, 'MAX_RESIDUAL_SOURCE_VARIABLES');
+  assert.equal(overVariableLimit.eliminationAttempted, false);
+  assert.equal(overVariableLimit.coefficientEntryCount, null);
 
   const twoSymbols = Buffer.from([0x11, 0x42]);
   const tooManyEquations = Array.from({ length: 513 }, (_, symbolIndex) =>
@@ -166,6 +169,9 @@ test('hybrid decoding enforces residual variable, equation, and coefficient limi
   });
   assert.equal(overEquationLimit.decoderStatus, 'RESOURCE_LIMIT_EXCEEDED');
   assert.equal(overEquationLimit.residualEquationCount, 513);
+  assert.equal(overEquationLimit.firstExceededResourceLimit, 'MAX_RESIDUAL_EQUATIONS');
+  assert.equal(overEquationLimit.eliminationAttempted, true);
+  assert.equal(overEquationLimit.coefficientEntryCount, 1026);
 
   const denseSource = deterministicBuffer(FOUNTAIN_DECODER_LIMITS.maximumResidualSourceVariables);
   const denseIndices = Array.from(
@@ -183,6 +189,8 @@ test('hybrid decoding enforces residual variable, equation, and coefficient limi
   );
   assert.equal(overCoefficientLimit.decoderStatus, 'RESOURCE_LIMIT_EXCEEDED');
   assert.equal(overCoefficientLimit.rank, null);
+  assert.equal(overCoefficientLimit.firstExceededResourceLimit, 'MAX_RESIDUAL_COEFFICIENT_ENTRIES');
+  assert.equal(overCoefficientLimit.eliminationAttempted, true);
 
   const operationSource = deterministicBuffer(256);
   const random = createSeededRandom(16);
@@ -208,6 +216,8 @@ test('hybrid decoding enforces residual variable, equation, and coefficient limi
     FOUNTAIN_DECODER_LIMITS.maximumEliminationOperations,
   );
   assert.equal(operationLimited.rank, null);
+  assert.equal(operationLimited.firstExceededResourceLimit, 'MAX_ELIMINATION_OPERATIONS');
+  assert.equal(operationLimited.eliminationAttempted, true);
 });
 
 test('decoder indices are safely truncated while the unresolved count remains exact', () => {

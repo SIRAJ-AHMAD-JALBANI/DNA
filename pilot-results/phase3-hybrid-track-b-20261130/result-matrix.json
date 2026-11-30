@@ -1,0 +1,2056 @@
+{
+  "evaluationCount": 6,
+  "trialCount": 2160,
+  "evaluations": {
+    "TXT-1K": {
+      "id": "cmx2zk8ml0007l5hyu1spco2z",
+      "status": "COMPLETED",
+      "planned": 360,
+      "completed": 360,
+      "failed": 0,
+      "unsupported": 0,
+      "methods": {
+        "BASELINE": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 25,
+            "decode": 25,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 0.16666666666666666,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 23,
+            "decode": 23,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 0.26666666666666666,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 6,
+            "decode": 6,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 1.1,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        },
+        "FOUNTAIN": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 43,
+            "meanReceivedSymbols": 43,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 2.2333333333333334,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 43,
+            "meanReceivedSymbols": 40.766666666666666,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 23,
+              "ELIMINATION_RECOVERED": 7
+            },
+            "meanRealizedDroppedSymbols": 8,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 43,
+            "meanReceivedSymbols": 35,
+            "peeling": 23,
+            "elimination": 7,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 24,
+            "decode": 24,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 21,
+              "RANK_DEFICIENT": 6,
+              "PEELING_RECOVERED": 3
+            },
+            "meanRealizedDroppedSymbols": 21.833333333333332,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 43,
+            "meanReceivedSymbols": 21.166666666666668,
+            "peeling": 3,
+            "elimination": 21,
+            "rankDef": 6,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        },
+        "CAAR": {
+          "0": {
+            "trials": 30,
+            "exact": 19,
+            "decode": 19,
+            "statuses": {
+              "RANK_DEFICIENT": 11,
+              "ELIMINATION_RECOVERED": 18,
+              "PEELING_RECOVERED": 1
+            },
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 19,
+            "meanReceivedSymbols": 19,
+            "peeling": 1,
+            "elimination": 18,
+            "rankDef": 11,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 20,
+            "decode": 20,
+            "statuses": {
+              "RANK_DEFICIENT": 10,
+              "ELIMINATION_RECOVERED": 18,
+              "PEELING_RECOVERED": 2
+            },
+            "meanRealizedDroppedSymbols": 1.1666666666666667,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 21,
+            "meanReceivedSymbols": 19.833333333333332,
+            "peeling": 2,
+            "elimination": 18,
+            "rankDef": 10,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 27,
+            "decode": 27,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 24,
+              "PEELING_RECOVERED": 3,
+              "RANK_DEFICIENT": 3
+            },
+            "meanRealizedDroppedSymbols": 4.533333333333333,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 26,
+            "meanReceivedSymbols": 21.466666666666665,
+            "peeling": 3,
+            "elimination": 24,
+            "rankDef": 3,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 24,
+            "decode": 24,
+            "statuses": {
+              "PEELING_RECOVERED": 7,
+              "ELIMINATION_RECOVERED": 17,
+              "RANK_DEFICIENT": 6
+            },
+            "meanRealizedDroppedSymbols": 23.1,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 45,
+            "meanReceivedSymbols": 21.9,
+            "peeling": 7,
+            "elimination": 17,
+            "rankDef": 6,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        }
+      },
+      "caar": {
+        "0": {
+          "paired": 30,
+          "adaptiveSuccess": 19,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 11,
+          "both": 19,
+          "neither": 0,
+          "difference": -0.36666666666666664,
+          "adaptiveDecode": 19,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 19,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "RANK_DEFICIENT": 11,
+            "ELIMINATION_RECOVERED": 18,
+            "PEELING_RECOVERED": 1
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 26,
+            "ELIMINATION_RECOVERED": 4
+          },
+          "meanAdaptiveOverhead": 0.10000000000000005,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 19,
+          "meanAdaptiveReceived": 19,
+          "meanFixedEncoded": 43,
+          "meanFixedReceived": 43
+        },
+        "5": {
+          "paired": 30,
+          "adaptiveSuccess": 20,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 10,
+          "both": 20,
+          "neither": 0,
+          "difference": -0.3333333333333333,
+          "adaptiveDecode": 20,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 20,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "RANK_DEFICIENT": 10,
+            "ELIMINATION_RECOVERED": 18,
+            "PEELING_RECOVERED": 2
+          },
+          "fixedStatuses": {
+            "ELIMINATION_RECOVERED": 2,
+            "PEELING_RECOVERED": 28
+          },
+          "meanAdaptiveOverhead": 0.17889999999999995,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 21,
+          "meanAdaptiveReceived": 19.833333333333332,
+          "meanFixedEncoded": 43,
+          "meanFixedReceived": 40.766666666666666
+        },
+        "20": {
+          "paired": 30,
+          "adaptiveSuccess": 27,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 3,
+          "both": 27,
+          "neither": 0,
+          "difference": -0.1,
+          "adaptiveDecode": 27,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 27,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "ELIMINATION_RECOVERED": 24,
+            "PEELING_RECOVERED": 3,
+            "RANK_DEFICIENT": 3
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 20,
+            "ELIMINATION_RECOVERED": 10
+          },
+          "meanAdaptiveOverhead": 0.47499999999999976,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 26,
+          "meanAdaptiveReceived": 21.466666666666665,
+          "meanFixedEncoded": 43,
+          "meanFixedReceived": 35
+        },
+        "50": {
+          "paired": 30,
+          "adaptiveSuccess": 24,
+          "fixedSuccess": 20,
+          "aonly": 4,
+          "fonly": 0,
+          "both": 20,
+          "neither": 6,
+          "difference": 0.13333333333333333,
+          "adaptiveDecode": 24,
+          "fixedDecode": 20,
+          "adaptiveHashCount": 24,
+          "fixedHashCount": 20,
+          "adaptiveStatuses": {
+            "PEELING_RECOVERED": 7,
+            "ELIMINATION_RECOVERED": 17,
+            "RANK_DEFICIENT": 6
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 7,
+            "ELIMINATION_RECOVERED": 13,
+            "RANK_DEFICIENT": 10
+          },
+          "meanAdaptiveOverhead": 1.6000000000000008,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 45,
+          "meanAdaptiveReceived": 21.9,
+          "meanFixedEncoded": 43,
+          "meanFixedReceived": 21.166666666666668
+        }
+      }
+    },
+    "CSV-1K": {
+      "id": "cmx2zk92l0009l5hyqzfc72hf",
+      "status": "COMPLETED",
+      "planned": 360,
+      "completed": 360,
+      "failed": 0,
+      "unsupported": 0,
+      "methods": {
+        "BASELINE": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 26,
+            "decode": 26,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 0.13333333333333333,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 19,
+            "decode": 19,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 0.4,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 8,
+            "decode": 8,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 1.0333333333333334,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        },
+        "FOUNTAIN": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 28,
+              "ELIMINATION_RECOVERED": 2
+            },
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 43,
+            "meanReceivedSymbols": 43,
+            "peeling": 28,
+            "elimination": 2,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 29,
+              "ELIMINATION_RECOVERED": 1
+            },
+            "meanRealizedDroppedSymbols": 2.1666666666666665,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 43,
+            "meanReceivedSymbols": 40.833333333333336,
+            "peeling": 29,
+            "elimination": 1,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 8,
+              "PEELING_RECOVERED": 22
+            },
+            "meanRealizedDroppedSymbols": 8.566666666666666,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 43,
+            "meanReceivedSymbols": 34.43333333333333,
+            "peeling": 22,
+            "elimination": 8,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 24,
+            "decode": 24,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 17,
+              "RANK_DEFICIENT": 6,
+              "PEELING_RECOVERED": 7
+            },
+            "meanRealizedDroppedSymbols": 20.466666666666665,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 43,
+            "meanReceivedSymbols": 22.533333333333335,
+            "peeling": 7,
+            "elimination": 17,
+            "rankDef": 6,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        },
+        "CAAR": {
+          "0": {
+            "trials": 30,
+            "exact": 20,
+            "decode": 20,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 19,
+              "RANK_DEFICIENT": 10,
+              "PEELING_RECOVERED": 1
+            },
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 19,
+            "meanReceivedSymbols": 19,
+            "peeling": 1,
+            "elimination": 19,
+            "rankDef": 10,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 18,
+            "decode": 18,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 18,
+              "RANK_DEFICIENT": 12
+            },
+            "meanRealizedDroppedSymbols": 1.1666666666666667,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 21,
+            "meanReceivedSymbols": 19.833333333333332,
+            "peeling": 0,
+            "elimination": 18,
+            "rankDef": 12,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 21,
+            "decode": 21,
+            "statuses": {
+              "RANK_DEFICIENT": 9,
+              "ELIMINATION_RECOVERED": 19,
+              "PEELING_RECOVERED": 2
+            },
+            "meanRealizedDroppedSymbols": 5.033333333333333,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 26,
+            "meanReceivedSymbols": 20.966666666666665,
+            "peeling": 2,
+            "elimination": 19,
+            "rankDef": 9,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 27,
+            "decode": 27,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 20,
+              "PEELING_RECOVERED": 7,
+              "RANK_DEFICIENT": 3
+            },
+            "meanRealizedDroppedSymbols": 21.6,
+            "meanSourceSymbols": 17,
+            "meanEncodedSymbols": 45,
+            "meanReceivedSymbols": 23.4,
+            "peeling": 7,
+            "elimination": 20,
+            "rankDef": 3,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        }
+      },
+      "caar": {
+        "0": {
+          "paired": 30,
+          "adaptiveSuccess": 20,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 10,
+          "both": 20,
+          "neither": 0,
+          "difference": -0.3333333333333333,
+          "adaptiveDecode": 20,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 20,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "ELIMINATION_RECOVERED": 19,
+            "RANK_DEFICIENT": 10,
+            "PEELING_RECOVERED": 1
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 26,
+            "ELIMINATION_RECOVERED": 4
+          },
+          "meanAdaptiveOverhead": 0.10000000000000005,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 19,
+          "meanAdaptiveReceived": 19,
+          "meanFixedEncoded": 43,
+          "meanFixedReceived": 43
+        },
+        "5": {
+          "paired": 30,
+          "adaptiveSuccess": 18,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 12,
+          "both": 18,
+          "neither": 0,
+          "difference": -0.4,
+          "adaptiveDecode": 18,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 18,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "ELIMINATION_RECOVERED": 18,
+            "RANK_DEFICIENT": 12
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 28,
+            "ELIMINATION_RECOVERED": 2
+          },
+          "meanAdaptiveOverhead": 0.17889999999999995,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 21,
+          "meanAdaptiveReceived": 19.833333333333332,
+          "meanFixedEncoded": 43,
+          "meanFixedReceived": 40.833333333333336
+        },
+        "20": {
+          "paired": 30,
+          "adaptiveSuccess": 21,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 9,
+          "both": 21,
+          "neither": 0,
+          "difference": -0.3,
+          "adaptiveDecode": 21,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 21,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "RANK_DEFICIENT": 9,
+            "ELIMINATION_RECOVERED": 19,
+            "PEELING_RECOVERED": 2
+          },
+          "fixedStatuses": {
+            "ELIMINATION_RECOVERED": 8,
+            "PEELING_RECOVERED": 22
+          },
+          "meanAdaptiveOverhead": 0.47499999999999976,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 26,
+          "meanAdaptiveReceived": 20.966666666666665,
+          "meanFixedEncoded": 43,
+          "meanFixedReceived": 34.43333333333333
+        },
+        "50": {
+          "paired": 30,
+          "adaptiveSuccess": 27,
+          "fixedSuccess": 23,
+          "aonly": 4,
+          "fonly": 0,
+          "both": 23,
+          "neither": 3,
+          "difference": 0.13333333333333333,
+          "adaptiveDecode": 27,
+          "fixedDecode": 23,
+          "adaptiveHashCount": 27,
+          "fixedHashCount": 23,
+          "adaptiveStatuses": {
+            "ELIMINATION_RECOVERED": 20,
+            "PEELING_RECOVERED": 7,
+            "RANK_DEFICIENT": 3
+          },
+          "fixedStatuses": {
+            "ELIMINATION_RECOVERED": 19,
+            "RANK_DEFICIENT": 7,
+            "PEELING_RECOVERED": 4
+          },
+          "meanAdaptiveOverhead": 1.6000000000000008,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 45,
+          "meanAdaptiveReceived": 23.4,
+          "meanFixedEncoded": 43,
+          "meanFixedReceived": 22.533333333333335
+        }
+      }
+    },
+    "TXT-10K": {
+      "id": "cmx2zk99s000bl5hyol4jbkah",
+      "status": "COMPLETED",
+      "planned": 360,
+      "completed": 360,
+      "failed": 0,
+      "unsupported": 0,
+      "methods": {
+        "BASELINE": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 16,
+            "decode": 16,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 0.5666666666666667,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 1,
+            "decode": 1,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 2.033333333333333,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 5.766666666666667,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        },
+        "FOUNTAIN": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 403,
+            "meanReceivedSymbols": 403,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 19.566666666666666,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 403,
+            "meanReceivedSymbols": 383.43333333333334,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 79.73333333333333,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 403,
+            "meanReceivedSymbols": 323.26666666666665,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 29,
+            "decode": 29,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 27,
+              "PEELING_RECOVERED": 2,
+              "RANK_DEFICIENT": 1
+            },
+            "meanRealizedDroppedSymbols": 204.46666666666667,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 403,
+            "meanReceivedSymbols": 198.53333333333333,
+            "peeling": 2,
+            "elimination": 27,
+            "rankDef": 1,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        },
+        "CAAR": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 178,
+            "meanReceivedSymbols": 178,
+            "peeling": 0,
+            "elimination": 30,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 29,
+            "decode": 29,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 29,
+              "RANK_DEFICIENT": 1
+            },
+            "meanRealizedDroppedSymbols": 9.633333333333333,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 190,
+            "meanReceivedSymbols": 180.36666666666667,
+            "peeling": 0,
+            "elimination": 29,
+            "rankDef": 1,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 47.03333333333333,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 238,
+            "meanReceivedSymbols": 190.96666666666667,
+            "peeling": 0,
+            "elimination": 30,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 26,
+              "PEELING_RECOVERED": 4
+            },
+            "meanRealizedDroppedSymbols": 212.8,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 419,
+            "meanReceivedSymbols": 206.2,
+            "peeling": 4,
+            "elimination": 26,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        }
+      },
+      "caar": {
+        "0": {
+          "paired": 30,
+          "adaptiveSuccess": 30,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 0,
+          "both": 30,
+          "neither": 0,
+          "difference": 0,
+          "adaptiveDecode": 30,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 30,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "ELIMINATION_RECOVERED": 30
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 30
+          },
+          "meanAdaptiveOverhead": 0.10000000000000005,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 178,
+          "meanAdaptiveReceived": 178,
+          "meanFixedEncoded": 403,
+          "meanFixedReceived": 403
+        },
+        "5": {
+          "paired": 30,
+          "adaptiveSuccess": 29,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 1,
+          "both": 29,
+          "neither": 0,
+          "difference": -0.03333333333333333,
+          "adaptiveDecode": 29,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 29,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "ELIMINATION_RECOVERED": 29,
+            "RANK_DEFICIENT": 1
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 30
+          },
+          "meanAdaptiveOverhead": 0.17889999999999995,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 190,
+          "meanAdaptiveReceived": 180.36666666666667,
+          "meanFixedEncoded": 403,
+          "meanFixedReceived": 383.43333333333334
+        },
+        "20": {
+          "paired": 30,
+          "adaptiveSuccess": 30,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 0,
+          "both": 30,
+          "neither": 0,
+          "difference": 0,
+          "adaptiveDecode": 30,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 30,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "ELIMINATION_RECOVERED": 30
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 30
+          },
+          "meanAdaptiveOverhead": 0.47499999999999976,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 238,
+          "meanAdaptiveReceived": 190.96666666666667,
+          "meanFixedEncoded": 403,
+          "meanFixedReceived": 323.26666666666665
+        },
+        "50": {
+          "paired": 30,
+          "adaptiveSuccess": 30,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 0,
+          "both": 30,
+          "neither": 0,
+          "difference": 0,
+          "adaptiveDecode": 30,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 30,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "ELIMINATION_RECOVERED": 26,
+            "PEELING_RECOVERED": 4
+          },
+          "fixedStatuses": {
+            "ELIMINATION_RECOVERED": 27,
+            "PEELING_RECOVERED": 3
+          },
+          "meanAdaptiveOverhead": 1.6000000000000008,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 419,
+          "meanAdaptiveReceived": 206.2,
+          "meanFixedEncoded": 403,
+          "meanFixedReceived": 198.53333333333333
+        }
+      }
+    },
+    "CSV-10K": {
+      "id": "cmx2zk9iq000dl5hyc02pfqe6",
+      "status": "COMPLETED",
+      "planned": 360,
+      "completed": 360,
+      "failed": 0,
+      "unsupported": 0,
+      "methods": {
+        "BASELINE": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 14,
+            "decode": 14,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 0.7666666666666667,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 6,
+            "decode": 6,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 1.8,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 5.366666666666666,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        },
+        "FOUNTAIN": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 403,
+            "meanReceivedSymbols": 403,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 20.866666666666667,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 403,
+            "meanReceivedSymbols": 382.1333333333333,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 81.2,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 403,
+            "meanReceivedSymbols": 321.8,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 28,
+              "PEELING_RECOVERED": 2
+            },
+            "meanRealizedDroppedSymbols": 199.96666666666667,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 403,
+            "meanReceivedSymbols": 203.03333333333333,
+            "peeling": 2,
+            "elimination": 28,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        },
+        "CAAR": {
+          "0": {
+            "trials": 30,
+            "exact": 29,
+            "decode": 29,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 29,
+              "RANK_DEFICIENT": 1
+            },
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 178,
+            "meanReceivedSymbols": 178,
+            "peeling": 0,
+            "elimination": 29,
+            "rankDef": 1,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 29,
+            "decode": 29,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 29,
+              "RANK_DEFICIENT": 1
+            },
+            "meanRealizedDroppedSymbols": 9.966666666666667,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 190,
+            "meanReceivedSymbols": 180.03333333333333,
+            "peeling": 0,
+            "elimination": 29,
+            "rankDef": 1,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 48.03333333333333,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 238,
+            "meanReceivedSymbols": 189.96666666666667,
+            "peeling": 0,
+            "elimination": 30,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "ELIMINATION_RECOVERED": 26,
+              "PEELING_RECOVERED": 4
+            },
+            "meanRealizedDroppedSymbols": 207.83333333333334,
+            "meanSourceSymbols": 161,
+            "meanEncodedSymbols": 419,
+            "meanReceivedSymbols": 211.16666666666666,
+            "peeling": 4,
+            "elimination": 26,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        }
+      },
+      "caar": {
+        "0": {
+          "paired": 30,
+          "adaptiveSuccess": 29,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 1,
+          "both": 29,
+          "neither": 0,
+          "difference": -0.03333333333333333,
+          "adaptiveDecode": 29,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 29,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "ELIMINATION_RECOVERED": 29,
+            "RANK_DEFICIENT": 1
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 30
+          },
+          "meanAdaptiveOverhead": 0.10000000000000005,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 178,
+          "meanAdaptiveReceived": 178,
+          "meanFixedEncoded": 403,
+          "meanFixedReceived": 403
+        },
+        "5": {
+          "paired": 30,
+          "adaptiveSuccess": 29,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 1,
+          "both": 29,
+          "neither": 0,
+          "difference": -0.03333333333333333,
+          "adaptiveDecode": 29,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 29,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "ELIMINATION_RECOVERED": 29,
+            "RANK_DEFICIENT": 1
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 30
+          },
+          "meanAdaptiveOverhead": 0.17889999999999995,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 190,
+          "meanAdaptiveReceived": 180.03333333333333,
+          "meanFixedEncoded": 403,
+          "meanFixedReceived": 382.1333333333333
+        },
+        "20": {
+          "paired": 30,
+          "adaptiveSuccess": 30,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 0,
+          "both": 30,
+          "neither": 0,
+          "difference": 0,
+          "adaptiveDecode": 30,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 30,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "ELIMINATION_RECOVERED": 30
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 29,
+            "ELIMINATION_RECOVERED": 1
+          },
+          "meanAdaptiveOverhead": 0.47499999999999976,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 238,
+          "meanAdaptiveReceived": 189.96666666666667,
+          "meanFixedEncoded": 403,
+          "meanFixedReceived": 321.8
+        },
+        "50": {
+          "paired": 30,
+          "adaptiveSuccess": 30,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 0,
+          "both": 30,
+          "neither": 0,
+          "difference": 0,
+          "adaptiveDecode": 30,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 30,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "ELIMINATION_RECOVERED": 26,
+            "PEELING_RECOVERED": 4
+          },
+          "fixedStatuses": {
+            "ELIMINATION_RECOVERED": 28,
+            "PEELING_RECOVERED": 2
+          },
+          "meanAdaptiveOverhead": 1.6000000000000008,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 419,
+          "meanAdaptiveReceived": 211.16666666666666,
+          "meanFixedEncoded": 403,
+          "meanFixedReceived": 203.03333333333333
+        }
+      }
+    },
+    "TXT-100K": {
+      "id": "cmx303zdf000fl5hyjq0fq90k",
+      "status": "COMPLETED",
+      "planned": 360,
+      "completed": 360,
+      "failed": 0,
+      "unsupported": 0,
+      "methods": {
+        "BASELINE": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 5,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 20.033333333333335,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 49.5,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        },
+        "FOUNTAIN": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 4005,
+            "meanReceivedSymbols": 4005,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 196.46666666666667,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 4005,
+            "meanReceivedSymbols": 3808.5333333333333,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 800.4,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 4005,
+            "meanReceivedSymbols": 3204.6,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 18,
+            "decode": 18,
+            "statuses": {
+              "RESOURCE_LIMIT_EXCEEDED": 12,
+              "PEELING_RECOVERED": 18
+            },
+            "meanRealizedDroppedSymbols": 1999.7666666666667,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 4005,
+            "meanReceivedSymbols": 2005.2333333333333,
+            "peeling": 18,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 12,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        },
+        "CAAR": {
+          "0": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {
+              "RESOURCE_LIMIT_EXCEEDED": 30
+            },
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 1763,
+            "meanReceivedSymbols": 1763,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 30,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {
+              "RESOURCE_LIMIT_EXCEEDED": 30
+            },
+            "meanRealizedDroppedSymbols": 92.3,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 1889,
+            "meanReceivedSymbols": 1796.7,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 30,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {
+              "RESOURCE_LIMIT_EXCEEDED": 30
+            },
+            "meanRealizedDroppedSymbols": 471.8,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 2363,
+            "meanReceivedSymbols": 1891.2,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 30,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 28,
+            "decode": 28,
+            "statuses": {
+              "PEELING_RECOVERED": 28,
+              "RESOURCE_LIMIT_EXCEEDED": 2
+            },
+            "meanRealizedDroppedSymbols": 2081,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 4166,
+            "meanReceivedSymbols": 2085,
+            "peeling": 28,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 2,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        }
+      },
+      "caar": {
+        "0": {
+          "paired": 30,
+          "adaptiveSuccess": 0,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 30,
+          "both": 0,
+          "neither": 0,
+          "difference": -1,
+          "adaptiveDecode": 0,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 0,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "RESOURCE_LIMIT_EXCEEDED": 30
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 30
+          },
+          "meanAdaptiveOverhead": 0.10000000000000005,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 1763,
+          "meanAdaptiveReceived": 1763,
+          "meanFixedEncoded": 4005,
+          "meanFixedReceived": 4005
+        },
+        "5": {
+          "paired": 30,
+          "adaptiveSuccess": 0,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 30,
+          "both": 0,
+          "neither": 0,
+          "difference": -1,
+          "adaptiveDecode": 0,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 0,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "RESOURCE_LIMIT_EXCEEDED": 30
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 30
+          },
+          "meanAdaptiveOverhead": 0.17889999999999995,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 1889,
+          "meanAdaptiveReceived": 1796.7,
+          "meanFixedEncoded": 4005,
+          "meanFixedReceived": 3808.5333333333333
+        },
+        "20": {
+          "paired": 30,
+          "adaptiveSuccess": 0,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 30,
+          "both": 0,
+          "neither": 0,
+          "difference": -1,
+          "adaptiveDecode": 0,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 0,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "RESOURCE_LIMIT_EXCEEDED": 30
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 30
+          },
+          "meanAdaptiveOverhead": 0.47499999999999976,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 2363,
+          "meanAdaptiveReceived": 1891.2,
+          "meanFixedEncoded": 4005,
+          "meanFixedReceived": 3204.6
+        },
+        "50": {
+          "paired": 30,
+          "adaptiveSuccess": 28,
+          "fixedSuccess": 17,
+          "aonly": 11,
+          "fonly": 0,
+          "both": 17,
+          "neither": 2,
+          "difference": 0.36666666666666664,
+          "adaptiveDecode": 28,
+          "fixedDecode": 17,
+          "adaptiveHashCount": 28,
+          "fixedHashCount": 17,
+          "adaptiveStatuses": {
+            "PEELING_RECOVERED": 28,
+            "RESOURCE_LIMIT_EXCEEDED": 2
+          },
+          "fixedStatuses": {
+            "RESOURCE_LIMIT_EXCEEDED": 13,
+            "PEELING_RECOVERED": 17
+          },
+          "meanAdaptiveOverhead": 1.6000000000000008,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 4166,
+          "meanAdaptiveReceived": 2085,
+          "meanFixedEncoded": 4005,
+          "meanFixedReceived": 2005.2333333333333
+        }
+      }
+    },
+    "CSV-100K": {
+      "id": "cmx303zt5000hl5hyt3e6qksv",
+      "status": "COMPLETED",
+      "planned": 360,
+      "completed": 360,
+      "failed": 0,
+      "unsupported": 0,
+      "methods": {
+        "BASELINE": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 5.466666666666667,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 19.566666666666666,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {},
+            "meanRealizedDroppedSymbols": 50.166666666666664,
+            "meanSourceSymbols": 0,
+            "meanEncodedSymbols": 0,
+            "meanReceivedSymbols": 0,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        },
+        "FOUNTAIN": {
+          "0": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 4005,
+            "meanReceivedSymbols": 4005,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 196.6,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 4005,
+            "meanReceivedSymbols": 3808.4,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 799.9333333333333,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 4005,
+            "meanReceivedSymbols": 3205.0666666666666,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 17,
+            "decode": 17,
+            "statuses": {
+              "PEELING_RECOVERED": 17,
+              "RESOURCE_LIMIT_EXCEEDED": 13
+            },
+            "meanRealizedDroppedSymbols": 2003.9333333333334,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 4005,
+            "meanReceivedSymbols": 2001.0666666666666,
+            "peeling": 17,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 13,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        },
+        "CAAR": {
+          "0": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {
+              "RESOURCE_LIMIT_EXCEEDED": 30
+            },
+            "meanRealizedDroppedSymbols": 0,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 1763,
+            "meanReceivedSymbols": 1763,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 30,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "5": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {
+              "RESOURCE_LIMIT_EXCEEDED": 30
+            },
+            "meanRealizedDroppedSymbols": 93.26666666666667,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 1889,
+            "meanReceivedSymbols": 1795.7333333333333,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 30,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "20": {
+            "trials": 30,
+            "exact": 0,
+            "decode": 0,
+            "statuses": {
+              "RESOURCE_LIMIT_EXCEEDED": 30
+            },
+            "meanRealizedDroppedSymbols": 471.6333333333333,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 2363,
+            "meanReceivedSymbols": 1891.3666666666666,
+            "peeling": 0,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 30,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          },
+          "50": {
+            "trials": 30,
+            "exact": 30,
+            "decode": 30,
+            "statuses": {
+              "PEELING_RECOVERED": 30
+            },
+            "meanRealizedDroppedSymbols": 2085.5666666666666,
+            "meanSourceSymbols": 1602,
+            "meanEncodedSymbols": 4166,
+            "meanReceivedSymbols": 2080.4333333333334,
+            "peeling": 30,
+            "elimination": 0,
+            "rankDef": 0,
+            "resLimit": 0,
+            "inconsistent": 0,
+            "unresolvedStatus": 0
+          }
+        }
+      },
+      "caar": {
+        "0": {
+          "paired": 30,
+          "adaptiveSuccess": 0,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 30,
+          "both": 0,
+          "neither": 0,
+          "difference": -1,
+          "adaptiveDecode": 0,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 0,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "RESOURCE_LIMIT_EXCEEDED": 30
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 30
+          },
+          "meanAdaptiveOverhead": 0.10000000000000005,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 1763,
+          "meanAdaptiveReceived": 1763,
+          "meanFixedEncoded": 4005,
+          "meanFixedReceived": 4005
+        },
+        "5": {
+          "paired": 30,
+          "adaptiveSuccess": 0,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 30,
+          "both": 0,
+          "neither": 0,
+          "difference": -1,
+          "adaptiveDecode": 0,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 0,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "RESOURCE_LIMIT_EXCEEDED": 30
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 30
+          },
+          "meanAdaptiveOverhead": 0.17889999999999995,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 1889,
+          "meanAdaptiveReceived": 1795.7333333333333,
+          "meanFixedEncoded": 4005,
+          "meanFixedReceived": 3808.4
+        },
+        "20": {
+          "paired": 30,
+          "adaptiveSuccess": 0,
+          "fixedSuccess": 30,
+          "aonly": 0,
+          "fonly": 30,
+          "both": 0,
+          "neither": 0,
+          "difference": -1,
+          "adaptiveDecode": 0,
+          "fixedDecode": 30,
+          "adaptiveHashCount": 0,
+          "fixedHashCount": 30,
+          "adaptiveStatuses": {
+            "RESOURCE_LIMIT_EXCEEDED": 30
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 30
+          },
+          "meanAdaptiveOverhead": 0.47499999999999976,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 2363,
+          "meanAdaptiveReceived": 1891.3666666666666,
+          "meanFixedEncoded": 4005,
+          "meanFixedReceived": 3205.0666666666666
+        },
+        "50": {
+          "paired": 30,
+          "adaptiveSuccess": 30,
+          "fixedSuccess": 18,
+          "aonly": 12,
+          "fonly": 0,
+          "both": 18,
+          "neither": 0,
+          "difference": 0.4,
+          "adaptiveDecode": 30,
+          "fixedDecode": 18,
+          "adaptiveHashCount": 30,
+          "fixedHashCount": 18,
+          "adaptiveStatuses": {
+            "PEELING_RECOVERED": 30
+          },
+          "fixedStatuses": {
+            "PEELING_RECOVERED": 18,
+            "RESOURCE_LIMIT_EXCEEDED": 12
+          },
+          "meanAdaptiveOverhead": 1.6000000000000008,
+          "meanFixedOverhead": 1.5,
+          "meanAdaptiveEncoded": 4166,
+          "meanAdaptiveReceived": 2080.4333333333334,
+          "meanFixedEncoded": 4005,
+          "meanFixedReceived": 2001.0666666666666
+        }
+      }
+    }
+  }
+}

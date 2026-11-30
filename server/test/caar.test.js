@@ -1,6 +1,10 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { selectAdaptiveRedundancy } = require('../src/research/caar');
+const {
+  normalizeCaarCalibrationMode,
+  selectAdaptiveRedundancy,
+  selectDecoderAwareRedundancy,
+} = require('../src/research/caar');
 const { runCaarComparison } = require('../src/research/correction');
 
 test('CAAR selection increases redundancy with estimated dropout and classifies channel', () => {
@@ -47,4 +51,112 @@ test('CAAR executes adaptive and fixed fountain runs under identical configured 
   assert.equal(typeof result.statistics.adaptiveRun.success, 'boolean');
   assert.equal(typeof result.statistics.fixedBaselineRun.success, 'boolean');
   if (result.success) assert.deepEqual(result.recoveredBuffer, original);
+});
+
+test('decoder-aware CAAR retains the current candidate for small and medium payloads', () => {
+  for (const [fileSize, symbolSize] of [[1070, 64], [10290, 64]]) {
+    for (const dropoutRate of [0, 0.05, 0.20, 0.50]) {
+      const result = selectDecoderAwareRedundancy({
+        fileSize,
+        symbolSize,
+        dropoutRate,
+        fixedOverhead: 1.5,
+        minimumOverhead: 0.1,
+        maximumOverhead: 5,
+        safetyFactor: 1.5,
+        calibrationMode: 'DECODER_AWARE',
+      });
+      assert.equal(result.mode, 'DECODER_AWARE');
+      assert.equal(result.noFeasibleConfiguration, false);
+      assert.equal(result.selectedCandidate, 'CURRENT');
+      assert.ok(result.selectedOverhead >= 0.1);
+      assert.ok(result.candidates.every((candidate) => candidate.decoderMeasured === false));
+    }
+  }
+});
+
+test('decoder-aware CAAR uses fixed redundancy as a conservative fallback for large payloads', () => {
+  for (const dropoutRate of [0, 0.05, 0.20]) {
+    const result = selectDecoderAwareRedundancy({
+      fileSize: 102486,
+      symbolSize: 64,
+      dropoutRate,
+      fixedOverhead: 1.5,
+      minimumOverhead: 0.1,
+      maximumOverhead: 5,
+      safetyFactor: 1.5,
+      calibrationMode: 'DECODER_AWARE',
+    });
+    assert.equal(result.sourceSymbolCount, 1602);
+    assert.equal(result.selectedCandidate, 'FIXED_FALLBACK');
+    assert.equal(result.fixedFallbackSelected, true);
+    assert.equal(result.selectedOverhead, 1.5);
+  }
+});
+
+test('decoder-aware CAAR reports no feasible configuration and rejects malformed modes', () => {
+  const impossible = selectDecoderAwareRedundancy({
+    fileSize: 1024,
+    symbolSize: 64,
+    dropoutRate: 1,
+    fixedOverhead: 1.5,
+    minimumOverhead: 0.1,
+    maximumOverhead: 5,
+    safetyFactor: 1.5,
+    calibrationMode: 'DECODER_AWARE',
+  });
+  assert.equal(impossible.noFeasibleConfiguration, true);
+  assert.equal(impossible.selectedCandidate, 'NONE');
+  assert.equal(impossible.selectedOverhead, null);
+  assert.throws(() => normalizeCaarCalibrationMode('ADAPTIVE'), /CURRENT or DECODER_AWARE/);
+  assert.equal(normalizeCaarCalibrationMode(undefined), 'CURRENT');
+});
+
+test('decoder-aware CAAR selection is deterministic', () => {
+  const input = {
+    fileSize: 102486,
+    symbolSize: 64,
+    dropoutRate: 0.50,
+    fixedOverhead: 1.5,
+    minimumOverhead: 0.1,
+    maximumOverhead: 5,
+    safetyFactor: 1.5,
+    calibrationMode: 'DECODER_AWARE',
+  };
+  assert.deepEqual(
+    selectDecoderAwareRedundancy(input),
+    selectDecoderAwareRedundancy(input),
+  );
+});
+
+test('CURRENT mode preserves the existing selected overhead and DECODER_AWARE is opt-in', () => {
+  const original = Buffer.alloc(300, 0x5a);
+  const current = runCaarComparison(original, {
+    dropoutRate: 0,
+    fixedOverhead: 1.5,
+    minimumOverhead: 0.1,
+    maximumOverhead: 5,
+    safetyFactor: 1.5,
+    symbolSize: 1,
+    seed: 920,
+  });
+  assert.equal(current.configuration.caarCalibrationMode, 'CURRENT');
+  assert.equal(current.configuration.selectedAdaptiveOverhead, 0.1);
+
+  const decoderAware = runCaarComparison(original, {
+    dropoutRate: 0,
+    fixedOverhead: 1.5,
+    minimumOverhead: 0.1,
+    maximumOverhead: 5,
+    safetyFactor: 1.5,
+    symbolSize: 1,
+    seed: 920,
+    caarCalibrationMode: 'DECODER_AWARE',
+  });
+  assert.equal(decoderAware.configuration.caarCalibrationMode, 'DECODER_AWARE');
+  assert.equal(decoderAware.configuration.selectedAdaptiveOverhead, 1.5);
+  assert.equal(
+    decoderAware.configuration.caarCalibration.selectedCandidate,
+    'FIXED_FALLBACK',
+  );
 });

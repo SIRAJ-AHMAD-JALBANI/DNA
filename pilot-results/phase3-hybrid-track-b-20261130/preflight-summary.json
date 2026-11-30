@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "datasetCount": 6,
+  "masterSeed": 20261130,
+  "methodCount": 3,
+  "trialCountPerMethodRate": 30,
+  "plannedRowsPerEvaluation": 360
+}

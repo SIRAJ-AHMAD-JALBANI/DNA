@@ -35,6 +35,7 @@ function dataset(overrides = {}) {
 test('normalizes default trial count and validates constraint settings', () => {
   const config = normalizeEvaluationRequest(request());
   assert.equal(config.trialCount, 30);
+  assert.equal(config.options.caarCalibrationMode, 'CURRENT');
   assert.equal(config.constraints.minGcPercent, 40);
   assert.throws(() => normalizeEvaluationRequest(request({
     constraints: { minGcPercent: 70, maxGcPercent: 60 },
@@ -43,6 +44,9 @@ test('normalizes default trial count and validates constraint settings', () => {
   assert.throws(() => normalizeEvaluationRequest(request({
     options: { reedSolomonParityLength: 255 },
   })), /parity length/);
+  assert.throws(() => normalizeEvaluationRequest(request({
+    options: { caarCalibrationMode: 'ADAPTIVE' },
+  })), /CAAR calibration mode/);
 });
 
 test('plans paired channel seeds and retains unsupported planned trials', () => {
@@ -70,6 +74,23 @@ test('plans paired channel seeds and retains unsupported planned trials', () => 
   assert.notEqual(
     trialZero.find((trial) => trial.method === 'BASELINE').algorithmSeed,
     trialZero.find((trial) => trial.method === 'FOUNTAIN').algorithmSeed,
+  );
+
+  const decoderAwarePlan = buildEvaluationTrials(
+    normalizeEvaluationRequest(request({
+      methods: ['BASELINE', 'REED_SOLOMON', 'FOUNTAIN'],
+      channelTypes: ['DROPOUT'],
+      errorRatesPercent: [10],
+      trialCount: 2,
+      options: { caarCalibrationMode: 'DECODER_AWARE' },
+    })),
+    [dataset()],
+  );
+  assert.deepEqual(
+    plan.trials.map(({ method, trialIndex, channelSeed, algorithmSeed }) =>
+      [method, trialIndex, channelSeed, algorithmSeed]),
+    decoderAwarePlan.trials.map(({ method, trialIndex, channelSeed, algorithmSeed }) =>
+      [method, trialIndex, channelSeed, algorithmSeed]),
   );
 });
 
@@ -230,6 +251,9 @@ test('Fountain persists bounded decoder diagnostics for complete and incomplete 
     residualEquationCount: null,
     eliminationOperationCount: 0,
     eliminationMemoryBytes: 0,
+    coefficientEntryCount: null,
+    firstExceededResourceLimit: null,
+    eliminationAttempted: false,
     decoderCompleted: true,
     peelingDecoderCompleted: true,
   });
@@ -297,6 +321,8 @@ test('CAAR persists hashes and decode completion from each independent variant',
   );
   assert.equal(outcome.details.caar.adaptive.decoderDiagnostics.peelingDecoderCompleted, false);
   assert.equal(outcome.details.caar.fixed.decoderDiagnostics.peelingDecoderCompleted, true);
+  assert.equal(outcome.details.caar.calibrationMode, 'CURRENT');
+  assert.equal(outcome.details.caar.calibration, null);
 
   const failedBoth = runAlgorithmTrial({
     originalBuffer,
@@ -315,6 +341,31 @@ test('CAAR persists hashes and decode completion from each independent variant',
   assert.equal(failedBoth.metrics.caarFixedRecoveredSha256, null);
   assert.equal(failedBoth.metrics.caarAdaptiveDecodeCompletion, false);
   assert.equal(failedBoth.metrics.caarFixedDecodeCompletion, false);
+});
+
+test('preserves no-feasible CAAR calibration as a distinct failed trial outcome', () => {
+  const config = normalizeEvaluationRequest(request({
+    methods: ['CAAR', 'FOUNTAIN'],
+    channelTypes: ['DROPOUT'],
+    errorRatesPercent: [100],
+    trialCount: 2,
+    options: { caarCalibrationMode: 'DECODER_AWARE' },
+  }));
+  const trial = buildEvaluationTrials(config, [dataset()]).trials.find((item) =>
+    item.method === 'CAAR');
+  const outcome = runAlgorithmTrial({
+    originalBuffer: Buffer.from('tiny dataset'),
+    trial,
+    options: config.options,
+    constraints: config.constraints,
+  });
+
+  assert.equal(outcome.status, 'FAILED');
+  assert.equal(outcome.reasonCode, 'NO_FEASIBLE_CONFIGURATION');
+  assert.equal(outcome.recoveredSha256, null);
+  assert.equal(outcome.metrics, null);
+  assert.equal(outcome.details.caarCalibrationMode, 'DECODER_AWARE');
+  assert.equal(outcome.details.caarCalibration.selectedCandidate, 'NONE');
 });
 
 test('paired CAAR binary summaries report discordant and concordant outcomes without t intervals', () => {

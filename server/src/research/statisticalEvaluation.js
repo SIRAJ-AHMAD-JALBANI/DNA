@@ -93,7 +93,11 @@ function normalizeEvaluationRequest(input) {
     caarMinimumOverhead: input.options?.caarMinimumOverhead ?? 0.1,
     caarMaximumOverhead: input.options?.caarMaximumOverhead ?? 5,
     caarSafetyFactor: input.options?.caarSafetyFactor ?? 1.5,
+    caarCalibrationMode: input.options?.caarCalibrationMode ?? 'CURRENT',
   };
+  if (!['CURRENT', 'DECODER_AWARE'].includes(options.caarCalibrationMode)) {
+    throw invalidConfiguration('CAAR calibration mode must be CURRENT or DECODER_AWARE.');
+  }
   if (!Number.isSafeInteger(options.reedSolomonParityLength) ||
       options.reedSolomonParityLength < 1 ||
       options.reedSolomonParityLength > 254) {
@@ -723,22 +727,40 @@ function runAlgorithmTrial({ originalBuffer, trial, options, constraints }) {
   } else if (trial.method === 'CAAR') {
     const adaptiveConstraintAccumulator = createConstraintAccumulator(constraints);
     const fixedConstraintAccumulator = createConstraintAccumulator(constraints);
-    const algorithmResult = runCaarComparison(originalBuffer, {
-      symbolSize: options.fountainSymbolSize,
-      dropoutRate: condition.requestedRate,
-      seed: trial.algorithmSeed,
-      channelSeed: trial.channelSeed,
-      fixedOverhead: options.fountainOverhead,
-      minimumOverhead: options.caarMinimumOverhead,
-      maximumOverhead: options.caarMaximumOverhead,
-      safetyFactor: options.caarSafetyFactor,
-      onEncodedSequence: (sequence, index, variant) => {
-        const accumulator = variant === 'ADAPTIVE'
-          ? adaptiveConstraintAccumulator
-          : fixedConstraintAccumulator;
-        accumulator.add(sequence);
-      },
-    });
+    let algorithmResult;
+    try {
+      algorithmResult = runCaarComparison(originalBuffer, {
+        symbolSize: options.fountainSymbolSize,
+        dropoutRate: condition.requestedRate,
+        seed: trial.algorithmSeed,
+        channelSeed: trial.channelSeed,
+        fixedOverhead: options.fountainOverhead,
+        minimumOverhead: options.caarMinimumOverhead,
+        maximumOverhead: options.caarMaximumOverhead,
+        safetyFactor: options.caarSafetyFactor,
+        caarCalibrationMode: options.caarCalibrationMode,
+        onEncodedSequence: (sequence, index, variant) => {
+          const accumulator = variant === 'ADAPTIVE'
+            ? adaptiveConstraintAccumulator
+            : fixedConstraintAccumulator;
+          accumulator.add(sequence);
+        },
+      });
+    } catch (error) {
+      if (error.code !== 'NO_FEASIBLE_CONFIGURATION') throw error;
+      return {
+        status: 'FAILED',
+        reasonCode: error.code,
+        reasonMessage: error.message,
+        originalSha256: calculateSha256(originalBuffer),
+        recoveredSha256: null,
+        metrics: null,
+        details: {
+          caarCalibrationMode: options.caarCalibrationMode ?? 'CURRENT',
+          caarCalibration: error.caarCalibration,
+        },
+      };
+    }
     const adaptiveConstraintMetrics = adaptiveConstraintAccumulator.finish();
     const fixedConstraintMetrics = fixedConstraintAccumulator.finish();
     const channel = buildFountainChannelMetrics(algorithmResult);
@@ -799,6 +821,8 @@ function runAlgorithmTrial({ originalBuffer, trial, options, constraints }) {
       fixed,
       selectedAdaptiveOverhead: algorithmResult.configuration.selectedAdaptiveOverhead,
       fixedBaselineOverhead: algorithmResult.configuration.fixedBaselineOverhead,
+      calibrationMode: algorithmResult.configuration.caarCalibrationMode,
+      calibration: algorithmResult.configuration.caarCalibration,
     };
     result.fixedConstraintMetrics = fixedConstraintMetrics;
   } else {
@@ -865,6 +889,8 @@ function runAlgorithmTrial({ originalBuffer, trial, options, constraints }) {
           },
           selectedAdaptiveOverhead: result.caar.selectedAdaptiveOverhead,
           fixedBaselineOverhead: result.caar.fixedBaselineOverhead,
+          calibrationMode: result.caar.calibrationMode,
+          calibration: result.caar.calibration,
         }
         : null,
       fountainDecoderDiagnostics: trial.method === 'FOUNTAIN'

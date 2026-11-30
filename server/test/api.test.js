@@ -6,6 +6,13 @@ const bcrypt = require('bcryptjs');
 const path = require('path');
 const { spawn } = require('node:child_process');
 const { once } = require('node:events');
+require('dotenv').config({ path: path.resolve(__dirname, '../.env') });
+const testSchema = process.env.DATABASE_URL
+  ? new URL(process.env.DATABASE_URL).searchParams.get('schema')
+  : null;
+if (!testSchema?.startsWith('dna_test_')) {
+  throw new Error('API tests must run through npm test to use an isolated database schema.');
+}
 const { app, prisma } = require('../src/index');
 const { LocalFileStorage } = require('../src/research/storage');
 const { writeRecoveryAndPersist } = require('../src/research/router');
@@ -555,6 +562,7 @@ test('owner can estimate, run, inspect and export a paired statistical evaluatio
   });
   let publicId = null;
   let evaluationPublicId = null;
+  let currentEvaluationPublicId = null;
   let originalStorageKey = null;
   let outsider = null;
 
@@ -589,6 +597,7 @@ test('owner can estimate, run, inspect and export a paired statistical evaluatio
         caarMinimumOverhead: 0.1,
         caarMaximumOverhead: 5,
         caarSafetyFactor: 1.5,
+        caarCalibrationMode: 'DECODER_AWARE',
       },
     };
     const estimate = await supertest(app)
@@ -623,6 +632,7 @@ test('owner can estimate, run, inspect and export a paired statistical evaluatio
     assert.equal(created.status, 202);
     evaluationPublicId = created.body.evaluation.publicId;
     assert.equal(created.body.evaluation.plannedTrialCount, 16);
+    assert.equal(created.body.evaluation.configuration.options.caarCalibrationMode, 'DECODER_AWARE');
 
     let processedCount = 0;
     while (processedCount < 20 && await processNextEvaluationTrial(prisma)) {
@@ -660,6 +670,10 @@ test('owner can estimate, run, inspect and export a paired statistical evaluatio
         typeof trial.metrics.realizedErrorRate === 'number'));
     const caarTrials = trials.filter((trial) => trial.method === 'CAAR');
     assert.equal(caarTrials.length, 4);
+    assert.ok(caarTrials.every((trial) =>
+      trial.configuration.options.caarCalibrationMode === 'DECODER_AWARE' &&
+      trial.details.caar.calibrationMode === 'DECODER_AWARE' &&
+      trial.details.caar.calibration.selectedCandidate === 'CURRENT'));
     assert.ok(caarTrials.every((trial) =>
       typeof trial.metrics.caarAdaptiveRecoverySuccess === 'boolean' &&
       typeof trial.metrics.caarFixedRecoverySuccess === 'boolean' &&
@@ -738,6 +752,7 @@ test('owner can estimate, run, inspect and export a paired statistical evaluatio
     assert.equal(rawCsv.status, 200);
     assert.match(rawCsv.text, /datasetSha256,trialIndex,method,conditionKey,channelType/);
     assert.match(rawCsv.text, /evaluationAlgorithmConfigurationJson/);
+    assert.match(rawCsv.text, /caarCalibrationMode/);
     assert.match(rawCsv.text, /evaluationConstraintConfigurationJson/);
     assert.match(rawCsv.text, /trialConfigurationJson/);
     assert.match(rawCsv.text, /masterSeed,channelSeed,algorithmSeed/);
@@ -809,8 +824,13 @@ test('owner can estimate, run, inspect and export a paired statistical evaluatio
     );
     const csvTrials = parseCsv(rawCsv.text);
     const caarCsvTrial = csvTrials.find((trial) => trial.method === 'CAAR');
+    assert.equal(
+      JSON.parse(caarCsvTrial.evaluationAlgorithmConfigurationJson).options.caarCalibrationMode,
+      'DECODER_AWARE',
+    );
     assert.deepEqual(JSON.parse(caarCsvTrial.metricsJson), exportedCaarTrial.metrics);
     assert.deepEqual(JSON.parse(caarCsvTrial.detailsJson), exportedCaarTrial.details);
+    assert.equal(exportedCaarTrial.details.caar.calibrationMode, 'DECODER_AWARE');
     assert.equal(
       caarCsvTrial.caarAdaptiveRecoveredSha256,
       exportedCaarTrial.metrics.caarAdaptiveRecoveredSha256 ?? '',
@@ -826,6 +846,36 @@ test('owner can estimate, run, inspect and export a paired statistical evaluatio
       JSON.parse(fountainCsvTrial.fountainDecoderDiagnosticsJson),
       exportedFountainTrial.metrics.fountainDecoderDiagnostics,
     );
+
+    const currentConfiguration = {
+      ...configuration,
+      methods: ['BASELINE', 'CAAR'],
+      errorRatesPercent: [0],
+      trialCount: 2,
+      options: { ...configuration.options, caarCalibrationMode: 'CURRENT' },
+    };
+    const currentEstimate = await supertest(app)
+      .post('/api/research/evaluations/estimate')
+      .set('Cookie', cookie)
+      .send(currentConfiguration);
+    assert.equal(currentEstimate.status, 200);
+    assert.equal(currentEstimate.body.configuration.options.caarCalibrationMode, 'CURRENT');
+    const currentCreated = await supertest(app)
+      .post('/api/research/evaluations')
+      .set('Cookie', cookie)
+      .send(currentConfiguration);
+    assert.equal(currentCreated.status, 202);
+    currentEvaluationPublicId = currentCreated.body.evaluation.publicId;
+    assert.equal(
+      currentCreated.body.evaluation.configuration.options.caarCalibrationMode,
+      'CURRENT',
+    );
+    const currentTrials = await prisma.evaluationTrial.findMany({
+      where: { evaluation: { publicId: currentEvaluationPublicId } },
+    });
+    assert.equal(currentTrials.length, 4);
+    assert.ok(currentTrials.every((trial) =>
+      trial.configuration.options.caarCalibrationMode === 'CURRENT'));
 
     outsider = await prisma.user.create({
       data: {
@@ -851,6 +901,11 @@ test('owner can estimate, run, inspect and export a paired statistical evaluatio
     assert.equal(unauthorizedExport.status, 404);
 
   } finally {
+    if (currentEvaluationPublicId) {
+      await prisma.researchEvaluation.deleteMany({
+        where: { publicId: currentEvaluationPublicId },
+      });
+    }
     if (evaluationPublicId) {
       await prisma.researchEvaluation.deleteMany({ where: { publicId: evaluationPublicId } });
     }

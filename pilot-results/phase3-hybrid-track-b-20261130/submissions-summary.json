@@ -1,0 +1,41 @@
+{
+  "created": [
+    {
+      "key": "TXT-1K",
+      "evaluationPublicId": "cmx2zk8ml0007l5hyu1spco2z",
+      "status": "PENDING",
+      "plannedTrialCount": 360
+    },
+    {
+      "key": "CSV-1K",
+      "evaluationPublicId": "cmx2zk92l0009l5hyqzfc72hf",
+      "status": "PENDING",
+      "plannedTrialCount": 360
+    },
+    {
+      "key": "TXT-10K",
+      "evaluationPublicId": "cmx2zk99s000bl5hyol4jbkah",
+      "status": "PENDING",
+      "plannedTrialCount": 360
+    },
+    {
+      "key": "CSV-10K",
+      "evaluationPublicId": "cmx2zk9iq000dl5hyc02pfqe6",
+      "status": "PENDING",
+      "plannedTrialCount": 360
+    },
+    {
+      "key": "TXT-100K",
+      "evaluationPublicId": "cmx303zdf000fl5hyjq0fq90k",
+      "status": "PENDING",
+      "plannedTrialCount": 360
+    },
+    {
+      "key": "CSV-100K",
+      "evaluationPublicId": "cmx303zt5000hl5hyt3e6qksv",
+      "status": "PENDING",
+      "plannedTrialCount": 360
+    }
+  ],
+  "createdCount": 6
+}

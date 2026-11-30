@@ -130,7 +130,13 @@ function getAlgorithmRunRequest(body) {
       minimumOverhead: body.minimumOverhead ?? 0.1,
       maximumOverhead: body.maximumOverhead ?? 5,
       safetyFactor: body.safetyFactor ?? 1.5,
+      caarCalibrationMode: body.caarCalibrationMode ?? 'CURRENT',
     });
+    if (!['CURRENT', 'DECODER_AWARE'].includes(options.caarCalibrationMode)) {
+      const error = new Error('CAAR calibration mode must be CURRENT or DECODER_AWARE.');
+      error.status = 400;
+      throw error;
+    }
     try {
       selectAdaptiveRedundancy(options);
     } catch (error) {

@@ -1,0 +1,60 @@
+{
+  "evaluationPublicId": "cmx303zt5000hl5hyt3e6qksv",
+  "datasetPublicId": "cmx1xzzdd000bpu2080pmyebi",
+  "configuration": {
+    "methods": [
+      "BASELINE",
+      "FOUNTAIN",
+      "CAAR"
+    ],
+    "options": {
+      "caarSafetyFactor": 1.5,
+      "fountainOverhead": 1.5,
+      "fountainSymbolSize": 64,
+      "caarMaximumOverhead": 5,
+      "caarMinimumOverhead": 0.1,
+      "reedSolomonParityLength": 16
+    },
+    "conditions": [
+      {
+        "label": "dropout 0%",
+        "channelType": "DROPOUT",
+        "conditionKey": "DROPOUT:0",
+        "requestedRate": 0,
+        "requestedRatePercent": 0
+      },
+      {
+        "label": "dropout 5%",
+        "channelType": "DROPOUT",
+        "conditionKey": "DROPOUT:5",
+        "requestedRate": 0.05,
+        "requestedRatePercent": 5
+      },
+      {
+        "label": "dropout 20%",
+        "channelType": "DROPOUT",
+        "conditionKey": "DROPOUT:20",
+        "requestedRate": 0.2,
+        "requestedRatePercent": 20
+      },
+      {
+        "label": "dropout 50%",
+        "channelType": "DROPOUT",
+        "conditionKey": "DROPOUT:50",
+        "requestedRate": 0.5,
+        "requestedRatePercent": 50
+      }
+    ],
+    "masterSeed": 20261130,
+    "trialCount": 30,
+    "constraints": {
+      "maxGcPercent": 60,
+      "minGcPercent": 40,
+      "maxHomopolymerLength": 3
+    },
+    "experimentPublicIds": [
+      "cmx1xzzdd000bpu2080pmyebi"
+    ]
+  },
+  "masterSeed": 20261130
+}

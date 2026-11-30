@@ -1,0 +1,312 @@
+{
+  "passed": true,
+  "totals": {
+    "evaluations": 6,
+    "trials": 2160,
+    "failed": 0,
+    "unsupported": 0,
+    "nonterminal": 0,
+    "hashMismatch": 0,
+    "exactHashMismatch": 0
+  },
+  "evaluations": {
+    "TXT-1K": {
+      "ok": true,
+      "evaluationId": "cmx2zk8ml0007l5hyu1spco2z",
+      "status": "COMPLETED",
+      "planned": 360,
+      "completed": 360,
+      "failed": 0,
+      "unsupported": 0,
+      "fullJsonTrials": 360,
+      "rawCsvRows": 360,
+      "classifications": {
+        "RANK_DEFICIENT": 52,
+        "PEELING_RECOVERED": 266,
+        "ELIMINATION_RECOVERED": 162
+      },
+      "hashMismatch": 0,
+      "exactHashMismatch": 0,
+      "runtimesMs": {
+        "encoding": {
+          "median": 0.276774,
+          "maximum": 2.543576,
+          "minimum": 0.104956,
+          "sum": 160.11474900000002
+        },
+        "decoding": {
+          "median": 0.209664,
+          "maximum": 3.391424,
+          "minimum": 0.041986,
+          "sum": 110.32390999999996
+        },
+        "recovery": {
+          "median": 3.262529,
+          "maximum": 17.461661,
+          "minimum": 1.029983,
+          "sum": 1371.9926630000007
+        }
+      },
+      "processWideHeapUsedDeltaBytes": {
+        "median": 917144,
+        "maximum": 2193512,
+        "minimum": -3437600,
+        "sum": 380238456
+      },
+      "processWideRssDeltaBytes": {
+        "median": 0,
+        "maximum": 5693440,
+        "minimum": -970752,
+        "sum": 24903680
+      }
+    },
+    "CSV-1K": {
+      "ok": true,
+      "evaluationId": "cmx2zk92l0009l5hyqzfc72hf",
+      "status": "COMPLETED",
+      "planned": 360,
+      "completed": 360,
+      "failed": 0,
+      "unsupported": 0,
+      "fullJsonTrials": 360,
+      "rawCsvRows": 360,
+      "classifications": {
+        "ELIMINATION_RECOVERED": 165,
+        "PEELING_RECOVERED": 262,
+        "RANK_DEFICIENT": 53
+      },
+      "hashMismatch": 0,
+      "exactHashMismatch": 0,
+      "runtimesMs": {
+        "encoding": {
+          "median": 0.291819,
+          "maximum": 2.951448,
+          "minimum": 0.09853,
+          "sum": 151.76861600000004
+        },
+        "decoding": {
+          "median": 0.189349,
+          "maximum": 2.347683,
+          "minimum": 0.042122,
+          "sum": 89.25001700000006
+        },
+        "recovery": {
+          "median": 3.132921,
+          "maximum": 12.241743,
+          "minimum": 1.017498,
+          "sum": 1304.5985190000001
+        }
+      },
+      "processWideHeapUsedDeltaBytes": {
+        "median": 911128,
+        "maximum": 1933912,
+        "minimum": 173808,
+        "sum": 380732664
+      },
+      "processWideRssDeltaBytes": {
+        "median": 0,
+        "maximum": 1310720,
+        "minimum": 0,
+        "sum": 17301504
+      }
+    },
+    "TXT-10K": {
+      "ok": true,
+      "evaluationId": "cmx2zk99s000bl5hyol4jbkah",
+      "status": "COMPLETED",
+      "planned": 360,
+      "completed": 360,
+      "failed": 0,
+      "unsupported": 0,
+      "fullJsonTrials": 360,
+      "rawCsvRows": 360,
+      "classifications": {
+        "ELIMINATION_RECOVERED": 196,
+        "PEELING_RECOVERED": 281,
+        "RANK_DEFICIENT": 3
+      },
+      "hashMismatch": 0,
+      "exactHashMismatch": 0,
+      "runtimesMs": {
+        "encoding": {
+          "median": 6.389433,
+          "maximum": 14.656943,
+          "minimum": 2.613884,
+          "sum": 2205.465053
+        },
+        "decoding": {
+          "median": 2.529004,
+          "maximum": 10.046826,
+          "minimum": 0.080388,
+          "sum": 1000.1958610000004
+        },
+        "recovery": {
+          "median": 30.685029,
+          "maximum": 77.919136,
+          "minimum": 9.559886,
+          "sum": 11916.485417000002
+        }
+      },
+      "processWideHeapUsedDeltaBytes": {
+        "median": 8642880,
+        "maximum": 21290152,
+        "minimum": -51739400,
+        "sum": 2840051744
+      },
+      "processWideRssDeltaBytes": {
+        "median": 0,
+        "maximum": 14942208,
+        "minimum": -10117120,
+        "sum": 40484864
+      }
+    },
+    "CSV-10K": {
+      "ok": true,
+      "evaluationId": "cmx2zk9iq000dl5hyc02pfqe6",
+      "status": "COMPLETED",
+      "planned": 360,
+      "completed": 360,
+      "failed": 0,
+      "unsupported": 0,
+      "fullJsonTrials": 360,
+      "rawCsvRows": 360,
+      "classifications": {
+        "ELIMINATION_RECOVERED": 199,
+        "PEELING_RECOVERED": 279,
+        "RANK_DEFICIENT": 2
+      },
+      "hashMismatch": 0,
+      "exactHashMismatch": 0,
+      "runtimesMs": {
+        "encoding": {
+          "median": 6.648097,
+          "maximum": 30.908113,
+          "minimum": 2.59069,
+          "sum": 2427.6838169999974
+        },
+        "decoding": {
+          "median": 2.510911,
+          "maximum": 8.367059,
+          "minimum": 0.123501,
+          "sum": 998.3335780000003
+        },
+        "recovery": {
+          "median": 32.349773,
+          "maximum": 81.366487,
+          "minimum": 9.909294,
+          "sum": 12534.574389999996
+        }
+      },
+      "processWideHeapUsedDeltaBytes": {
+        "median": 8107128,
+        "maximum": 20804176,
+        "minimum": -51259976,
+        "sum": 2963760432
+      },
+      "processWideRssDeltaBytes": {
+        "median": 0,
+        "maximum": 0,
+        "minimum": -3424256,
+        "sum": -26451968
+      }
+    },
+    "TXT-100K": {
+      "ok": true,
+      "evaluationId": "cmx303zdf000fl5hyjq0fq90k",
+      "status": "COMPLETED",
+      "planned": 360,
+      "completed": 360,
+      "failed": 0,
+      "unsupported": 0,
+      "fullJsonTrials": 360,
+      "rawCsvRows": 360,
+      "classifications": {
+        "RESOURCE_LIMIT_EXCEEDED": 129,
+        "PEELING_RECOVERED": 351
+      },
+      "hashMismatch": 0,
+      "exactHashMismatch": 0,
+      "runtimesMs": {
+        "encoding": {
+          "median": 297.195691,
+          "maximum": 788.35133,
+          "minimum": 61.187683,
+          "sum": 111986.63570199999
+        },
+        "decoding": {
+          "median": 23.234662,
+          "maximum": 63.658723,
+          "minimum": 0.932657,
+          "sum": 6949.599507999999
+        },
+        "recovery": {
+          "median": 753.089037,
+          "maximum": 1797.864725,
+          "minimum": 103.742114,
+          "sum": 256444.59549000024
+        }
+      },
+      "processWideHeapUsedDeltaBytes": {
+        "median": 2777712,
+        "maximum": 66066680,
+        "minimum": -46804584,
+        "sum": 5030072568
+      },
+      "processWideRssDeltaBytes": {
+        "median": -364544,
+        "maximum": 2699264,
+        "minimum": -4644864,
+        "sum": -112623616
+      }
+    },
+    "CSV-100K": {
+      "ok": true,
+      "evaluationId": "cmx303zt5000hl5hyt3e6qksv",
+      "status": "COMPLETED",
+      "planned": 360,
+      "completed": 360,
+      "failed": 0,
+      "unsupported": 0,
+      "fullJsonTrials": 360,
+      "rawCsvRows": 360,
+      "classifications": {
+        "RESOURCE_LIMIT_EXCEEDED": 128,
+        "PEELING_RECOVERED": 352
+      },
+      "hashMismatch": 0,
+      "exactHashMismatch": 0,
+      "runtimesMs": {
+        "encoding": {
+          "median": 302.372457,
+          "maximum": 867.437603,
+          "minimum": 61.106075,
+          "sum": 112289.08888999993
+        },
+        "decoding": {
+          "median": 23.296566,
+          "maximum": 71.609945,
+          "minimum": 0.976849,
+          "sum": 6993.067438000003
+        },
+        "recovery": {
+          "median": 754.04505,
+          "maximum": 1783.730627,
+          "minimum": 100.268347,
+          "sum": 256752.30380499997
+        }
+      },
+      "processWideHeapUsedDeltaBytes": {
+        "median": 3481536,
+        "maximum": 67483800,
+        "minimum": -47172904,
+        "sum": 5483365424
+      },
+      "processWideRssDeltaBytes": {
+        "median": -397312,
+        "maximum": 872448,
+        "minimum": -1978368,
+        "sum": -132399104
+      }
+    }
+  }
+}

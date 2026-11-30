@@ -12,7 +12,7 @@
     "prisma:studio": "prisma studio",
     "admin:create": "node prisma/create-admin.js",
     "content:seed": "node prisma/seed-content.js",
-    "test": "node --test test/*.test.js"
+    "test": "node test/run-isolated-tests.js"
   },
   "keywords": [],
   "author": "",

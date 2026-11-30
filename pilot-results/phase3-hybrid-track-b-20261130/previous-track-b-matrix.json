@@ -1,0 +1,464 @@
+{
+  "track-b-txt-1k": {
+    "id": "cmx1ymbb7000hpu20lhtwgbj0",
+    "results": {
+      "BASELINE|0": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|20": {
+        "exact": 19,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|5": {
+        "exact": 29,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|50": {
+        "exact": 4,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "CAAR|0": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 28
+      },
+      "CAAR|20": {
+        "exact": 2,
+        "planned": 30,
+        "adaptive": 2,
+        "fixed": 23
+      },
+      "CAAR|5": {
+        "exact": 1,
+        "planned": 30,
+        "adaptive": 1,
+        "fixed": 26
+      },
+      "CAAR|50": {
+        "exact": 8,
+        "planned": 30,
+        "adaptive": 8,
+        "fixed": 7
+      },
+      "FOUNTAIN|0": {
+        "exact": 28,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|20": {
+        "exact": 28,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|5": {
+        "exact": 28,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|50": {
+        "exact": 4,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      }
+    }
+  },
+  "track-b-csv-1k": {
+    "id": "cmx1ymbhg000jpu205zis66f1",
+    "results": {
+      "BASELINE|0": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|20": {
+        "exact": 26,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|5": {
+        "exact": 29,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|50": {
+        "exact": 5,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "CAAR|0": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 27
+      },
+      "CAAR|20": {
+        "exact": 4,
+        "planned": 30,
+        "adaptive": 4,
+        "fixed": 22
+      },
+      "CAAR|5": {
+        "exact": 2,
+        "planned": 30,
+        "adaptive": 2,
+        "fixed": 29
+      },
+      "CAAR|50": {
+        "exact": 6,
+        "planned": 30,
+        "adaptive": 6,
+        "fixed": 5
+      },
+      "FOUNTAIN|0": {
+        "exact": 26,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|20": {
+        "exact": 23,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|5": {
+        "exact": 29,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|50": {
+        "exact": 4,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      }
+    }
+  },
+  "track-b-txt-10k": {
+    "id": "cmx1ymbn1000lpu20839poyby",
+    "results": {
+      "BASELINE|0": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|20": {
+        "exact": 1,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|5": {
+        "exact": 18,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|50": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "CAAR|0": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 30
+      },
+      "CAAR|20": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 30
+      },
+      "CAAR|5": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 30
+      },
+      "CAAR|50": {
+        "exact": 1,
+        "planned": 30,
+        "adaptive": 1,
+        "fixed": 1
+      },
+      "FOUNTAIN|0": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|20": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|5": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|50": {
+        "exact": 2,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      }
+    }
+  },
+  "track-b-csv-10k": {
+    "id": "cmx1z786k000npu20t7d3rqob",
+    "results": {
+      "BASELINE|0": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|20": {
+        "exact": 4,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|5": {
+        "exact": 15,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|50": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "CAAR|0": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 30
+      },
+      "CAAR|20": {
+        "exact": 1,
+        "planned": 30,
+        "adaptive": 1,
+        "fixed": 30
+      },
+      "CAAR|5": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 30
+      },
+      "CAAR|50": {
+        "exact": 6,
+        "planned": 30,
+        "adaptive": 6,
+        "fixed": 2
+      },
+      "FOUNTAIN|0": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|20": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|5": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|50": {
+        "exact": 2,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      }
+    }
+  },
+  "track-b-txt-100k": {
+    "id": "cmx1z78bn000ppu20qt4a32vt",
+    "results": {
+      "BASELINE|0": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|20": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|5": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|50": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "CAAR|0": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 30
+      },
+      "CAAR|20": {
+        "exact": 1,
+        "planned": 30,
+        "adaptive": 1,
+        "fixed": 30
+      },
+      "CAAR|5": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 30
+      },
+      "CAAR|50": {
+        "exact": 28,
+        "planned": 30,
+        "adaptive": 28,
+        "fixed": 17
+      },
+      "FOUNTAIN|0": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|20": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|5": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|50": {
+        "exact": 18,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      }
+    }
+  },
+  "track-b-csv-100k": {
+    "id": "cmx2u1tel0001g8vhh0f3h0oo",
+    "results": {
+      "BASELINE|0": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|20": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|5": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "BASELINE|50": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "CAAR|0": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 30
+      },
+      "CAAR|20": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 30
+      },
+      "CAAR|5": {
+        "exact": 0,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 30
+      },
+      "CAAR|50": {
+        "exact": 29,
+        "planned": 30,
+        "adaptive": 29,
+        "fixed": 20
+      },
+      "FOUNTAIN|0": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|20": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|5": {
+        "exact": 30,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      },
+      "FOUNTAIN|50": {
+        "exact": 24,
+        "planned": 30,
+        "adaptive": 0,
+        "fixed": 0
+      }
+    }
+  }
+}
